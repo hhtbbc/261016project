@@ -1,0 +1,304 @@
+[
+  {
+    "parameter_count": 1027,
+    "updates": 200,
+    "data": "D5",
+    "held_event": "quiet_20240329T00",
+    "training_events": [
+      "quiet_20211125T06",
+      "disturbed_20250915T00",
+      "disturbed_20210301T03",
+      "disturbed_20250529T00"
+    ],
+    "train_windows": 246,
+    "held_windows": 39,
+    "normalization_SHA256": "c98866088bc5009bc734012f0f12ccde056672c2230165e3b7a8bca90c5e2937",
+    "sequence_SHA256": "b1f16b0e2f9ca302afb0ed87d5ba2a164faf2c7437a05b74cc258c598f7beb5c",
+    "initialize_SHA256": "bd9f90b64e8d7822e3fb54498f12c42c383ca41a1cce1b3187b252b2cccedaf1",
+    "final_vector_SHA256": "86a19a31d83372899c64663eb6962a4c0a4b04b4f25493047838845748da4e3f",
+    "exposure": {
+      "quiet_20211125T06": 47,
+      "disturbed_20210301T03": 49,
+      "disturbed_20250915T00": 56,
+      "disturbed_20250529T00": 48
+    },
+    "checkpoint_SHA256": "43975cc6d6e67f4945a10c5b6a65192e6cdffc8e52121756c63112b4f805afde",
+    "packet_SHA256": "050938f74871843a979391a1f97dcb3730ced6977913816d8b4fabf30b43c51d",
+    "OOF_means": [
+      {
+        "lead": 1,
+        "Er2": 4.879635744196444e-05,
+        "Ec2": 9.034872710382712e-07,
+        "Erc": 1.7201223132065591e-06,
+        "remaining_MSE": 4.625960008658959e-05
+      },
+      {
+        "lead": 3,
+        "Er2": 0.0001458830879695872,
+        "Ec2": 1.2051916313125822e-07,
+        "Erc": -8.066998310516169e-07,
+        "remaining_MSE": 0.00014761700679482168
+      },
+      {
+        "lead": 6,
+        "Er2": 0.0002802678502745718,
+        "Ec2": 8.209332551008004e-07,
+        "Erc": -5.517327155582905e-06,
+        "remaining_MSE": 0.0002921234378408384
+      }
+    ],
+    "correction_SHA256": "d8beae1703918e98b4257fe0ad32b306e45c0506cd03c3c845c8d0fa4f5698be",
+    "working_s": 5.819882307201624,
+    "peak_self_RSS_KiB": 1096316,
+    "supervised_wall_s": 9.610451001673937,
+    "sampled_RSS_bytes": 848195584
+  },
+  {
+    "parameter_count": 1027,
+    "updates": 200,
+    "data": "D5",
+    "held_event": "quiet_20211125T06",
+    "training_events": [
+      "quiet_20240329T00",
+      "disturbed_20250915T00",
+      "disturbed_20210301T03",
+      "disturbed_20250529T00"
+    ],
+    "train_windows": 231,
+    "held_windows": 54,
+    "normalization_SHA256": "6f35d8d6e38625467f6ca9abff994efcf4904f6ffdb09a2ffebe2df076f80e55",
+    "sequence_SHA256": "62102bfe6c78f48059733cfb741e296e91c49e9b9cc1e24c1326fa6b1fb544d1",
+    "initialize_SHA256": "bd9f90b64e8d7822e3fb54498f12c42c383ca41a1cce1b3187b252b2cccedaf1",
+    "final_vector_SHA256": "c23a895c6691ea0d84b7168f57ef4c870099b0354b3c00d717432bff745c1362",
+    "exposure": {
+      "quiet_20240329T00": 47,
+      "disturbed_20210301T03": 49,
+      "disturbed_20250915T00": 56,
+      "disturbed_20250529T00": 48
+    },
+    "checkpoint_SHA256": "1851430ac0b825fdbe17102ec1174f6fc362189395bf16ac847dbe134e842f2e",
+    "packet_SHA256": "9c3ace526600691d5540b4e9a4e5278027a5e656323ac831599c74930f4bd23c",
+    "OOF_means": [
+      {
+        "lead": 1,
+        "Er2": 3.3966363679170776e-05,
+        "Ec2": 4.985173764626049e-07,
+        "Erc": 6.13889374894449e-08,
+        "remaining_MSE": 3.434210318065449e-05
+      },
+      {
+        "lead": 3,
+        "Er2": 9.777836420913798e-05,
+        "Ec2": 2.8036392474288204e-07,
+        "Erc": 8.028508892954379e-08,
+        "remaining_MSE": 9.789815795602179e-05
+      },
+      {
+        "lead": 6,
+        "Er2": 0.00018400821764595035,
+        "Ec2": 2.880184504570646e-06,
+        "Erc": 1.2525641657856614e-07,
+        "remaining_MSE": 0.0001866378893173638
+      }
+    ],
+    "correction_SHA256": "58fa740a84de0b30ff14c2e91012fdf41fd81b8b5c3bf1e7bbc04aa9f7eeadb9",
+    "working_s": 5.8421226143836975,
+    "peak_self_RSS_KiB": 1096316,
+    "supervised_wall_s": 9.842960134148598,
+    "sampled_RSS_bytes": 824864768
+  },
+  {
+    "parameter_count": 1027,
+    "updates": 200,
+    "data": "D5",
+    "held_event": "disturbed_20250915T00",
+    "training_events": [
+      "quiet_20240329T00",
+      "quiet_20211125T06",
+      "disturbed_20210301T03",
+      "disturbed_20250529T00"
+    ],
+    "train_windows": 279,
+    "held_windows": 6,
+    "normalization_SHA256": "c15815d29d65d1f327292923a15574d5dedb62bd1c051dc5711823b5245ec4f8",
+    "sequence_SHA256": "ee2a8e7beb669f8caf77df6c533b8e97ea9de32b1f83588344e5bcac35f4ec16",
+    "initialize_SHA256": "bd9f90b64e8d7822e3fb54498f12c42c383ca41a1cce1b3187b252b2cccedaf1",
+    "final_vector_SHA256": "2297fc1781afe61d3bd1d8136bc8a2c52bc0f0cedfa7a014500d36b0a64462e3",
+    "exposure": {
+      "quiet_20240329T00": 47,
+      "disturbed_20210301T03": 49,
+      "quiet_20211125T06": 56,
+      "disturbed_20250529T00": 48
+    },
+    "checkpoint_SHA256": "c16be6bb9b13ef0c249b0ecdf3f3d9f1baa08fa10d1b63326a72121e0d9635dd",
+    "packet_SHA256": "0651731a011e18f2968ecce18b8aa8d5c1a57ef6a226d2e9e0cb1e388004fd67",
+    "OOF_means": [
+      {
+        "lead": 1,
+        "Er2": 0.0008776639344808009,
+        "Ec2": 2.2814828562026418e-06,
+        "Erc": -1.3077959315870914e-05,
+        "remaining_MSE": 0.0009061013359687454
+      },
+      {
+        "lead": 3,
+        "Er2": 0.0017598968260288132,
+        "Ec2": 1.2483257186668916e-06,
+        "Erc": -1.4058711259403777e-05,
+        "remaining_MSE": 0.001789262574266288
+      },
+      {
+        "lead": 6,
+        "Er2": 0.002059733544725375,
+        "Ec2": 5.452750816493614e-06,
+        "Erc": -3.530764176798114e-05,
+        "remaining_MSE": 0.0021358015790778305
+      }
+    ],
+    "correction_SHA256": "4e344d128a49086ccd3e647639d6565228aaa064be316f60e4057f0fb1a6f6d0",
+    "working_s": 5.527043346315622,
+    "peak_self_RSS_KiB": 1096316,
+    "supervised_wall_s": 9.623896136879921,
+    "sampled_RSS_bytes": 927694848
+  },
+  {
+    "parameter_count": 1027,
+    "updates": 200,
+    "data": "D5",
+    "held_event": "disturbed_20210301T03",
+    "training_events": [
+      "quiet_20240329T00",
+      "quiet_20211125T06",
+      "disturbed_20250915T00",
+      "disturbed_20250529T00"
+    ],
+    "train_windows": 252,
+    "held_windows": 33,
+    "normalization_SHA256": "f61ed24ed6ce8bc1cb36ef99ba00a682755a6e063dae783ffe44d14f028d910d",
+    "sequence_SHA256": "86c52280a67ad15dbd6385eaefce8ae9f0b15ba5b839a0a01aee62093c5080c8",
+    "initialize_SHA256": "bd9f90b64e8d7822e3fb54498f12c42c383ca41a1cce1b3187b252b2cccedaf1",
+    "final_vector_SHA256": "4f9be3d34a0684cc79046f7b62aee3b0f5454a91fdd52eb0f1030ab672525ecd",
+    "exposure": {
+      "quiet_20240329T00": 47,
+      "disturbed_20250915T00": 49,
+      "quiet_20211125T06": 56,
+      "disturbed_20250529T00": 48
+    },
+    "checkpoint_SHA256": "090b5c27f6452e9d4ce8270945d47e6a5bc2641dd79305e825e06a7add818d6e",
+    "packet_SHA256": "21e1279392c6f6b14053c69b9231d79a7d102c6676bdfbcc0dd54cfd46d10f8f",
+    "OOF_means": [
+      {
+        "lead": 1,
+        "Er2": 0.00023172311695134472,
+        "Ec2": 4.1709976593979813e-07,
+        "Erc": -1.407038294458806e-07,
+        "remaining_MSE": 0.00023242162437617624
+      },
+      {
+        "lead": 3,
+        "Er2": 0.0004937514041606273,
+        "Ec2": 1.56428675039599e-07,
+        "Erc": -2.593472509838458e-07,
+        "remaining_MSE": 0.0004944265273376346
+      },
+      {
+        "lead": 6,
+        "Er2": 0.000666564584218082,
+        "Ec2": 1.740305627338277e-07,
+        "Erc": 8.560195016138319e-07,
+        "remaining_MSE": 0.0006650265757775882
+      }
+    ],
+    "correction_SHA256": "aaaedff0510be299f02efb8bc03288d7d8b8206db5f575b96313c561883aabe9",
+    "working_s": 5.746997121721506,
+    "peak_self_RSS_KiB": 1096316,
+    "supervised_wall_s": 9.758134935051203,
+    "sampled_RSS_bytes": 925827072
+  },
+  {
+    "parameter_count": 1027,
+    "updates": 200,
+    "data": "D5",
+    "held_event": "disturbed_20250529T00",
+    "training_events": [
+      "quiet_20240329T00",
+      "quiet_20211125T06",
+      "disturbed_20250915T00",
+      "disturbed_20210301T03"
+    ],
+    "train_windows": 132,
+    "held_windows": 153,
+    "normalization_SHA256": "545d4b596207df6403445c9f081e5dce26c0cf3a607c0547c08945d57f8dd7a7",
+    "sequence_SHA256": "814b9e53cc7b5869fa3ec7408e6a1b762aa5799d9593c5d0ea7996f8d3c8f76d",
+    "initialize_SHA256": "bd9f90b64e8d7822e3fb54498f12c42c383ca41a1cce1b3187b252b2cccedaf1",
+    "final_vector_SHA256": "e4885d7e5b5d63448e5b1672b2a75e05701ca2b45ced1764be07a56194b980f4",
+    "exposure": {
+      "quiet_20240329T00": 47,
+      "disturbed_20250915T00": 49,
+      "quiet_20211125T06": 56,
+      "disturbed_20210301T03": 48
+    },
+    "checkpoint_SHA256": "b019f4160624625ad803796466c322b6747eef64aebeabd7739b13531d177eb1",
+    "packet_SHA256": "b7efb86fc50b09ba7237cc386ca2fb6815aec1b8258cc87d1da54e98e0183fe4",
+    "OOF_means": [
+      {
+        "lead": 1,
+        "Er2": 0.0006778213812513145,
+        "Ec2": 8.680653668108594e-07,
+        "Erc": -1.7889663540785186e-07,
+        "remaining_MSE": 0.0006790472398889411
+      },
+      {
+        "lead": 3,
+        "Er2": 0.0015249312404425758,
+        "Ec2": 7.836158716936508e-07,
+        "Erc": 1.5521523432652367e-06,
+        "remaining_MSE": 0.0015226105516277391
+      },
+      {
+        "lead": 6,
+        "Er2": 0.0023644427872699944,
+        "Ec2": 5.305917876169081e-06,
+        "Erc": 6.865045437888661e-06,
+        "remaining_MSE": 0.0023560186142703877
+      }
+    ],
+    "correction_SHA256": "4de502a10ae5611f93b1de78d7f9653665fa00fe4c8a7ff1cb0403c10bff691b",
+    "working_s": 7.23501418530941,
+    "peak_self_RSS_KiB": 1096316,
+    "supervised_wall_s": 10.866027891635895,
+    "sampled_RSS_bytes": 879943680
+  },
+  {
+    "parameter_count": 1027,
+    "updates": 200,
+    "data": "D5",
+    "held_event": "FULL",
+    "training_events": [
+      "quiet_20240329T00",
+      "quiet_20211125T06",
+      "disturbed_20250915T00",
+      "disturbed_20210301T03",
+      "disturbed_20250529T00"
+    ],
+    "train_windows": 285,
+    "held_windows": 0,
+    "normalization_SHA256": "867f215b6291d6714103a5bc072a983280d06b952465e50a3915c841f4990965",
+    "sequence_SHA256": "2bb6436bd5d06009d0dce257bdbc83634f0e347c8d3ad2a778af495b63c9aa8a",
+    "initialize_SHA256": "bd9f90b64e8d7822e3fb54498f12c42c383ca41a1cce1b3187b252b2cccedaf1",
+    "final_vector_SHA256": "f326db4b1febdc47dbbc496a2523acd8312bcbbc7e60d6fe62a083caa0d31aa2",
+    "exposure": {
+      "quiet_20240329T00": 39,
+      "disturbed_20210301T03": 45,
+      "disturbed_20250915T00": 44,
+      "quiet_20211125T06": 37,
+      "disturbed_20250529T00": 35
+    },
+    "checkpoint_SHA256": "c426719d1fe83bc7087da7248e15623c1ac20c0b162d0bd5d9a478931b8658b3",
+    "packet_SHA256": "066b47369e0ba9d8335f42fb37b9cf2115001dd31a39c8b89bccaf37e016aa1c",
+    "working_s": 5.503062684088945,
+    "peak_self_RSS_KiB": 1096316,
+    "supervised_wall_s": 10.140427600592375,
+    "sampled_RSS_bytes": 968699904
+  }
+]

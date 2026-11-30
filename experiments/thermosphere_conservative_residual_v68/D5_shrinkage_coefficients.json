@@ -1,0 +1,63 @@
+{
+  "lead_coefficients": [
+    {
+      "lead": 1,
+      "alpha": 0.0,
+      "alpha_raw": -2.3378668987249442,
+      "event_equal_Erc": -2.3232097060057284e-06,
+      "event_equal_Ec2": 9.937305272908351e-07,
+      "omit_event_raw": [
+        -3.2805973790615495,
+        -2.612323070407518,
+        0.5440336507898018,
+        -2.5211933217170155,
+        -2.789149734549031
+      ],
+      "fallback": null,
+      "event_equal_baseline_RMS": 0.019338930445113013,
+      "event_equal_unshrunk_RMS": 0.01948420849560539,
+      "same_OOF_shrunk_RMS": 0.019338930445113013
+    },
+    {
+      "lead": 3,
+      "alpha": 0.0,
+      "alpha_raw": -5.210892511612481,
+      "event_equal_Erc": -2.698464181848892e-06,
+      "event_equal_Ec2": 5.178506706548564e-07,
+      "omit_event_raw": [
+        -5.138512331073567,
+        -5.878413158488512,
+        0.42238696223540134,
+        -5.439345373569123,
+        -8.33194559039612
+      ],
+      "fallback": null,
+      "event_equal_baseline_RMS": 0.02836279578183625,
+      "event_equal_unshrunk_RMS": 0.028466874847733126,
+      "same_OOF_shrunk_RMS": 0.02836279578183625
+    },
+    {
+      "lead": 6,
+      "alpha": 0.0,
+      "alpha_raw": -2.253591631870614,
+      "event_equal_Erc": -6.595729513496597e-06,
+      "event_equal_Ec2": 2.926763403013594e-06,
+      "omit_event_raw": [
+        -1.9880946577925414,
+        -2.816482815376099,
+        0.25367360937445393,
+        -2.3399147131688878,
+        -4.271454098299244
+      ],
+      "fallback": null,
+      "event_equal_baseline_RMS": 0.0333317175799087,
+      "event_equal_unshrunk_RMS": 0.033572631997756765,
+      "same_OOF_shrunk_RMS": 0.0333317175799087
+    }
+  ],
+  "global_single_alpha_diagnostic": 0.0,
+  "successful_folds": 5,
+  "planned_folds": 5,
+  "fit_available": true,
+  "quality": "TRAIN OOF fit, same OOF shrunk values are descriptive only"
+}

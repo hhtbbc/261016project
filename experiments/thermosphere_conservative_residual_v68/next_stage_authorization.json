@@ -1,0 +1,30 @@
+{
+  "current_authority": "V68 only. All next-stage actions require a separate authorization.",
+  "scientific_priority": [
+    {
+      "task": "VAL4 model fault diagnosis",
+      "scope": "Read existing rank logs, frozen ELF disassembly and Fortran source first. If needed, instrument rank-local pthreed finite and index guards with an isolated debug build in a separately authorized CPU launch. Retain original crash evidence. Do not clip values to pass."
+    },
+    {
+      "task": "Fresh strong validation",
+      "scope": "After numerical fault disposition, register one fresh I/O-complete strong validation event before any new target exposure. Freeze sample, run and forcing identity. VAL3 and V67 are exposed. Final test candidates stay reserved."
+    },
+    {
+      "task": "Input-only local-time alignment experiment",
+      "scope": "If newly authorized, same D5, architecture, optimizer, 200-step budget and event sampling. Freeze LT baseline. Rotate t−3,t−2 into t−1 local-time frame with eastward offsets 6 and 3; keep t−1 unchanged. Compare against matched unaligned model. +1 h is the primary physical hypothesis. Preserve +3/+6 h and rare-strata reporting; fail if stronger physical baseline not beaten across prespecified independent event cells."
+    }
+  ],
+  "event_exposure": {
+    "quiet_20251025T09": "MODEL_SELECTION_VALIDATION_EXPOSED",
+    "disturbed_20251112T00": "ENGINEERING_FAIL_NO_DEN_SCORE"
+  },
+  "never_fit_with": [
+    "V67 or VAL3 validation labels",
+    "any final test labels",
+    "Swarm labels"
+  ],
+  "locked_final_test": [
+    "quiet_20231009T21",
+    "disturbed_20231105T09"
+  ]
+}

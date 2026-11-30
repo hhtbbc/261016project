@@ -1,0 +1,64 @@
+{
+  "event_lead": [
+    {
+      "event": "quiet_20251025T09",
+      "lead": 1,
+      "best": "M3",
+      "best_core": "M3",
+      "Persistence": 0.038821144700780616,
+      "LogLinear": 0.026325800870310074,
+      "LocalTimePersistence": 0.006893531865037645,
+      "DailyPersistence": 0.017791016826126417,
+      "P-CNN": 0.024204984975898725,
+      "M1": 0.007037673216946981,
+      "M2": 0.006893531865037645,
+      "M3": 0.00681046553432094,
+      "M4": 0.006893531865037645
+    },
+    {
+      "event": "quiet_20251025T09",
+      "lead": 3,
+      "best": "M3",
+      "best_core": "M3",
+      "Persistence": 0.07145769411573047,
+      "LogLinear": 0.07173890276618054,
+      "LocalTimePersistence": 0.011564445398859539,
+      "DailyPersistence": 0.01781978491486198,
+      "P-CNN": 0.055384849959632554,
+      "M1": 0.01149360522772695,
+      "M2": 0.011564445398859539,
+      "M3": 0.011424492456012932,
+      "M4": 0.011564445398859539
+    },
+    {
+      "event": "quiet_20251025T09",
+      "lead": 6,
+      "best": "M1",
+      "best_core": "M1",
+      "Persistence": 0.10546490083862993,
+      "LogLinear": 0.15135982065470824,
+      "LocalTimePersistence": 0.015378365527072809,
+      "DailyPersistence": 0.01664360581155344,
+      "P-CNN": 0.09592666623622143,
+      "M1": 0.015058396801024148,
+      "M2": 0.015378365527072809,
+      "M3": 0.015062537603806405,
+      "M4": 0.015378365527072809
+    }
+  ],
+  "alphas": {
+    "D4": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "D5": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "predeclared_eligible_AI": null,
+  "AI_selection": "INCONCLUSIVE_STRONG_VALIDATION_MISSING_KEEP_PHYSICAL_BASELINES",
+  "event_count": 1
+}

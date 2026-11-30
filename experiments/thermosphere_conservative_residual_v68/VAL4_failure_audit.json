@@ -1,0 +1,71 @@
+{
+  "run_id": "62323dda8bc049c7a5a57d7cba2beec2",
+  "wall_s": 2204.8171564228833,
+  "peak_RSS_bytes": 1066352640,
+  "native_bytes": 3000439764,
+  "primary": 15,
+  "secondary": 15,
+  "MPI_exit": 14,
+  "rank_SIGSEGV_lines": 2,
+  "exact_root_cause": "UNKNOWN",
+  "confirmed_cleanup": true,
+  "resource_stop_reason": null,
+  "forecast_or_label_use": false,
+  "retry": false,
+  "sealed": true,
+  "relocation_inferred_symbol_trace": [
+    "__pdynamo_module_MOD_pthreed",
+    "__pdynamo_module_MOD_pdynamo",
+    "__advance_module_MOD_advance",
+    "MAIN__",
+    "main"
+  ],
+  "symbol_caveat": "PIE relocation inferred from main+0x1e; fault localization only.",
+  "primary_last_header": {
+    "file": "primary_015.nc",
+    "last_UTC": "2025-11-12T00:00:00Z",
+    "iter": 455040
+  },
+  "secondary_last_header": {
+    "file": "secondary_015.nc",
+    "last_UTC": "2025-11-12T06:00:00Z",
+    "iter": 455400
+  },
+  "rank_progress": [
+    {
+      "log": "rank_000.log",
+      "last_logged_step": 20540,
+      "planned_steps": 25920,
+      "last_UTC": "2025-11-12T06:20:00Z",
+      "normal_exit": false,
+      "SHA256": "ce1ce4a8da7cf967af7e4dbafd25a522f3f9a5b9fdc0f454447ae5e14bbe1062"
+    },
+    {
+      "log": "rank_001.log",
+      "last_logged_step": 20540,
+      "planned_steps": 25920,
+      "last_UTC": "2025-11-12T06:20:00Z",
+      "normal_exit": false,
+      "SHA256": "6325c1d83833e4a86130c61f0487d16754c2dc1dcd1fb74954bbfd6514b1c700"
+    },
+    {
+      "log": "rank_002.log",
+      "last_logged_step": 20540,
+      "planned_steps": 25920,
+      "last_UTC": "2025-11-12T06:20:00Z",
+      "normal_exit": false,
+      "SHA256": "60cde2951b1be574aa3255ee31ae8fff0ad46a420891c00d45f9572c0a293c23"
+    },
+    {
+      "log": "rank_003.log",
+      "last_logged_step": 20540,
+      "planned_steps": 25920,
+      "last_UTC": "2025-11-12T06:20:00Z",
+      "normal_exit": false,
+      "SHA256": "950f593cf87f621d156d2cab566a5bffd6bfbe887d8f7b163032da442b58c334"
+    }
+  ],
+  "fault_instruction": "0x137d8c: indexed FP read from cons_module table base in pthreed",
+  "source_diagnostic": "pthreed computes islot by converting a real angle-derived index, then reads table(islot,2) and table(islot+1,2). Missing rank-local index and upstream zpotm3d prevent confirming bounds or acos-domain cause.",
+  "next_diagnostic": "Under separate authority, enable rank-local finite and bounds logging around these table indices in an isolated debug build. Do not clip or alter original physics to accept V68."
+}

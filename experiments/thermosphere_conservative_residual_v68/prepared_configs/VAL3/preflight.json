@@ -1,0 +1,47 @@
+{
+  "plan": {
+    "event": "quiet_20251025T09",
+    "start": "2025-10-11T00:00:00Z",
+    "end": "2025-10-28T00:00:00Z",
+    "cutoffs": [
+      "2025-10-25T18:00:00Z",
+      "2025-10-26T06:00:00Z",
+      "2025-10-26T18:00:00Z",
+      "2025-10-27T06:00:00Z"
+    ],
+    "core_start": "2025-10-25T09:00:00Z",
+    "core_end_exclusive": "2025-10-27T21:00:00Z",
+    "support_start": "2025-10-25T09:00:00Z",
+    "support_end": "2025-10-27T21:00:00Z",
+    "event_id": "quiet_20251025T09",
+    "days": 17,
+    "steps_60s": 24480,
+    "primary_volumes": 18,
+    "secondary_volumes": 17,
+    "hourly_DEN_frames": 408,
+    "Training_role": "MODEL_SELECTION_VALIDATION_FRESH_V68"
+  },
+  "proof": {
+    "executable": {
+      "path": "experiments/tiegcm2_apex2023_v1/tiegcm2.0",
+      "SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776"
+    },
+    "mpirun": {
+      "path": ".envs/tiegcm/bin/mpirun"
+    },
+    "input": {
+      "SHA256": "53c7df64785f719dac15091f65790e421b33d0438930dfa73af0644cbfc46532"
+    },
+    "seed_sha256": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi_sha256": "c7496abc3a30b335b7eec049011209059c03b1bbcb7245e91e26b5942823a00e"
+  },
+  "driver": {
+    "days": 22,
+    "definitive_Kp_bins": 176,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "expected_first_Fobs": "2025-08-30",
+  "expected_last_Fobs": "2025-12-09",
+  "source_path_bytes": 99
+}

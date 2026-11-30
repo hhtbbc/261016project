@@ -1,0 +1,57 @@
+{
+  "lead_coefficients": [
+    {
+      "lead": 1,
+      "alpha": 0.0,
+      "alpha_raw": -1.9168514550800604,
+      "event_equal_Erc": -5.846423879325139e-06,
+      "event_equal_Ec2": 3.0500140549915245e-06,
+      "omit_event_raw": [
+        -1.9614816744593198,
+        -0.08524790305481963,
+        -4.185050651531337
+      ],
+      "fallback": "incomplete_leave_one_event_estimation_safe_zero",
+      "event_equal_baseline_RMS": 0.0195222387301535,
+      "event_equal_unshrunk_RMS": 0.01989624755703314,
+      "same_OOF_shrunk_RMS": 0.0195222387301535
+    },
+    {
+      "lead": 3,
+      "alpha": 0.0,
+      "alpha_raw": -2.9402633441223847,
+      "event_equal_Erc": -1.1025492615092935e-05,
+      "event_equal_Ec2": 3.749831673116289e-06,
+      "omit_event_raw": [
+        -3.4273605841115566,
+        -0.27215687880214945,
+        -4.152725555490499
+      ],
+      "fallback": "incomplete_leave_one_event_estimation_safe_zero",
+      "event_equal_baseline_RMS": 0.027996586663368916,
+      "event_equal_unshrunk_RMS": 0.028453640921731412,
+      "same_OOF_shrunk_RMS": 0.027996586663368916
+    },
+    {
+      "lead": 6,
+      "alpha": 0.0,
+      "alpha_raw": -2.6574944935186795,
+      "event_equal_Erc": -2.550545111634315e-05,
+      "event_equal_Ec2": 9.597555584234693e-06,
+      "omit_event_raw": [
+        -3.017786786311457,
+        -0.5093309899377384,
+        -2.824642636446423
+      ],
+      "fallback": "incomplete_leave_one_event_estimation_safe_zero",
+      "event_equal_baseline_RMS": 0.03114646232768342,
+      "event_equal_unshrunk_RMS": 0.032104681486454956,
+      "same_OOF_shrunk_RMS": 0.03114646232768342
+    }
+  ],
+  "global_single_alpha_diagnostic": 0.0,
+  "successful_folds": 3,
+  "planned_folds": 4,
+  "fit_available": false,
+  "quality": "INCOMPLETE_OOF; all coefficients are zero safety fallback. Partial event diagnostics only."
+}

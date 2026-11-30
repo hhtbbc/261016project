@@ -1,0 +1,103 @@
+{
+  "engineering": "PASS",
+  "independent_science_status": "MODEL_SELECTION_VALIDATION_FRESH_V68",
+  "run_id": "72518f6226b74283bbf0cd1d327c7c56",
+  "directory": "experiments/thermosphere_conservative_residual_v68/data_local/val3",
+  "datetime_start": "2025-10-11T00:00:00Z",
+  "datetime_end": "2025-10-28T00:00:00Z",
+  "final_step": 24480,
+  "rank_progress": [
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "returncode": 0,
+      "receipt_SHA256": "38dfdb6e97b1988c90cc6a20e6247488a2a6c964c55305fe42a63a4fec3dbbc3",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "53c7df64785f719dac15091f65790e421b33d0438930dfa73af0644cbfc46532"
+    },
+    {
+      "rank": 1,
+      "returncode": 0,
+      "receipt_SHA256": "9e71f0e1ae3169ccf183d03d280a9ccd63256c8640ab397a87469f8e6ac1e879",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "53c7df64785f719dac15091f65790e421b33d0438930dfa73af0644cbfc46532"
+    },
+    {
+      "rank": 2,
+      "returncode": 0,
+      "receipt_SHA256": "a82d4525fb714de0ef5f8279717b849eb773b3be306c3d61d892f8ed2f0c63af",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "53c7df64785f719dac15091f65790e421b33d0438930dfa73af0644cbfc46532"
+    },
+    {
+      "rank": 3,
+      "returncode": 0,
+      "receipt_SHA256": "6a8a7f308b3cfc6976393b7b121a5f43a74745d1961f22d1a35c0cbef305593f",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "53c7df64785f719dac15091f65790e421b33d0438930dfa73af0644cbfc46532"
+    }
+  ],
+  "parent_exit": 0,
+  "status_sha256": "a0f043f4c5a7f08d9cf32b286d742299b17c9810ffe7a444b8aa9e2273f535e8",
+  "peak_RSS_bytes": 1058942976,
+  "CPU_user_s": 9669.391721,
+  "CPU_system_s": 862.144947,
+  "elapsed_s": 2633.0839776843786,
+  "total_workdir_bytes": 3608604178,
+  "native_bytes": 3581244444,
+  "warnings_unique": [],
+  "warning_line_count": 0,
+  "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "input_SHA256": {
+    "input.inp": "53c7df64785f719dac15091f65790e421b33d0438930dfa73af0644cbfc46532",
+    "seed.nc": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi.nc": "c7496abc3a30b335b7eec049011209059c03b1bbcb7245e91e26b5942823a00e"
+  },
+  "DEN_values_decoded": 0,
+  "scientific_convergence": "NOT_ESTABLISHED",
+  "launch_UTC": "2026-11-30T02:30:02.957859Z",
+  "exit_UTC": "2026-11-30T03:13:56.209957Z",
+  "runtime_GPI_max_abs": {
+    "f107d": 5.684341886080802e-14,
+    "f107a": 5.684341886080802e-14,
+    "Kp": 8.881784197001252e-16,
+    "hpower": 4.263256414560601e-14,
+    "ctpoten": 2.842170943040401e-14
+  },
+  "forcing": {
+    "days": 22,
+    "definitive_Kp_bins": 176,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "event_id": "quiet_20251025T09",
+  "independent_position_count": 408,
+  "volumes": 35,
+  "hours": 408,
+  "full_receipt_SHA256": "5bc5d1892ccc24ceaa4df67893c3e31eef430e923a9c850a8efc3787195deac2"
+}

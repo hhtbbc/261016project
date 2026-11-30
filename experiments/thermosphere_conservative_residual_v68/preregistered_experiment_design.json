@@ -1,0 +1,13 @@
+{
+  "cnn": 1027,
+  "seed": 42,
+  "optimizer": "Adam .001",
+  "updates": 200,
+  "device": "CPU",
+  "D4_LOEO": 4,
+  "D5_LOEO": 5,
+  "D5_full": 1,
+  "event_equal": true,
+  "loss": "cos(latitude) weighted three-lead log residual MAE",
+  "main_comparison": "D4/D5 x unshrunk/frozen TRAIN-only shrinkage; validation never fits"
+}

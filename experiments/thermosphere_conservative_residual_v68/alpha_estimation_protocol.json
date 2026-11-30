@@ -1,0 +1,16 @@
+{
+  "means": "area-weight each event first then mean events equally",
+  "per_lead": true,
+  "clip": [
+    0,
+    1
+  ],
+  "denominator_epsilon": 1e-12,
+  "unstable": "If pooled alpha_raw positive but a one-event-omitted aggregate raw alpha is nonpositive or undefined, use zero.",
+  "global_alpha": "supplementary equal-lead diagnostic",
+  "uses": [
+    "V65 TRAIN",
+    "S1 TRAIN"
+  ],
+  "validation_used": false
+}

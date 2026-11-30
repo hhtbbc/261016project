@@ -1,0 +1,108 @@
+{
+  "successful_arms": 9,
+  "failed_arms": 1,
+  "invoked_formal_arms": 10,
+  "known_completed_optimizer_updates": 1800,
+  "failed_arm_updates": "unknown, no receipt",
+  "one_shared_initial_identity": true,
+  "held_event_and_normalization_checks": [
+    {
+      "dataset": "D4",
+      "held_event": "quiet_20211125T06",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "disturbed_20250915T00",
+        "disturbed_20210301T03"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D4",
+      "held_event": "disturbed_20250915T00",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "quiet_20211125T06",
+        "disturbed_20210301T03"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D4",
+      "held_event": "disturbed_20210301T03",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "quiet_20211125T06",
+        "disturbed_20250915T00"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D5",
+      "held_event": "quiet_20240329T00",
+      "trained_only_on": [
+        "quiet_20211125T06",
+        "disturbed_20250915T00",
+        "disturbed_20210301T03",
+        "disturbed_20250529T00"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D5",
+      "held_event": "quiet_20211125T06",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "disturbed_20250915T00",
+        "disturbed_20210301T03",
+        "disturbed_20250529T00"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D5",
+      "held_event": "disturbed_20250915T00",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "quiet_20211125T06",
+        "disturbed_20210301T03",
+        "disturbed_20250529T00"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D5",
+      "held_event": "disturbed_20210301T03",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "quiet_20211125T06",
+        "disturbed_20250915T00",
+        "disturbed_20250529T00"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D5",
+      "held_event": "disturbed_20250529T00",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "quiet_20211125T06",
+        "disturbed_20250915T00",
+        "disturbed_20210301T03"
+      ],
+      "updates": 200
+    },
+    {
+      "dataset": "D5",
+      "held_event": "FULL",
+      "trained_only_on": [
+        "quiet_20240329T00",
+        "quiet_20211125T06",
+        "disturbed_20250915T00",
+        "disturbed_20210301T03",
+        "disturbed_20250529T00"
+      ],
+      "updates": 200
+    }
+  ],
+  "validation_data_used_to_fit": false
+}

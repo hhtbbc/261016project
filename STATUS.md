@@ -914,3 +914,10 @@ V62 完成 GFZ 驱动及两份静态预检：2023-05-02 静稳、2023-05-20 中�
 ## 2026-11-28 V67 独立验证与研究补值双初态
 
 8 图及 72 个预测场、12 个冻结目标的六法评价完成。AI 附加价值尚未建立。2021 A-fill 两臂各 33,120 步事后验证，内部全状态及有限密度均 FAIL；有限密度因 475 km 末期趋势。V37、原始观测和 B 方案门禁保持。
+
+
+## 2026-11-30 V68 保守残差与驱动敏感性
+
+V68_PARTIAL_D4_OOF_AND_STRONG_VALIDATION。D4 可验收三折，因首折监督日志停滞，M2 使用安全零收缩。D5 五折及完整训练均通过 200 步，285 窗口、855 目标关联、330 唯一 DEN 场，TRAIN OOF 给出零收缩。VAL3 通过 9 方法、108 预测和 12 标签的隔离锁定评价。VAL4 在第 20,540 个已记录步之后 SIGSEGV，未重跑或读取其 DEN。静稳结果不足以选 AI，保留 LT 与 Daily。
+
+B2/junsol 工程 PASS，33,120 步。2021-06-21 00Z 原生 DEN 相对 P95 0.02441%，内部 450/475 km 为 0.14454%/0.15296%，分别为 A1/A2 初态差的 28.4%/31.5%。保留研究者 A/B 补值不确定性和 2021/2022 历史 FAIL。V37、最终测试、ESA、ZG、Restart、DART 和真实轨道门禁继续。报告见 reports/THERMOSPHERE_CONSERVATIVE_RESIDUAL_AND_STRONG_EVENT_V68.md 及 reports/THERMOSPHERE_SUMMER_2021_DRIVER_SENSITIVITY_V68.md。

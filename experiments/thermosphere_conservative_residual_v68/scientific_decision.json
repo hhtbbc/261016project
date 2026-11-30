@@ -1,0 +1,28 @@
+{
+  "AI_selection": "INCONCLUSIVE_STRONG_VALIDATION_MISSING_KEEP_PHYSICAL_BASELINES",
+  "count_strictly_better_than_LT": {
+    "M1": 2,
+    "M2": 0,
+    "M3": 3,
+    "M4": 0
+  },
+  "D4_M2": "safe-zero fallback due to failed fold; numerical tie with untrained LT",
+  "strong_validation_M3_vs_M1_by_lead": [],
+  "strongest_failure_regions": [
+    "quiet_20251025T09 +1h ilev_00 M3 +1023.09%",
+    "quiet_20251025T09 +6h ilev_00 M3 +491.03%",
+    "quiet_20251025T09 +3h ilev_00 M3 +485.66%",
+    "quiet_20251025T09 +1h ilev_01 M3 +36.86%",
+    "quiet_20251025T09 +6h ilev_01 M3 +20.95%"
+  ],
+  "negative_unshrunk_global_Erc": [
+    "quiet_20251025T09+1h M1"
+  ],
+  "M4_global_gain": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "next": "Keep frozen strong baselines. Next isolate local-time-aligned inputs or actual cutoff-available historical forcing, emphasizing short lead. Reserve all untouched final tests.",
+  "failure_scope": "One D4 arm stopped by supervisor; VAL4 SIGSEGV; no retries or full two-event model selection."
+}

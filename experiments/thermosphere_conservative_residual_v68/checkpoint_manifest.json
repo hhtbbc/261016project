@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "P-CNN": {
+      "checkpoint_SHA256": "7386c0282ebebd3f9dac7d0be2d58d92566fe3fdf9e35081d66d64f773b96876",
+      "packet_SHA256": "270f31f5ee5690d27e158e628f3ffef2cd0ffd19c75ac5e58ac8af713506f909"
+    },
+    "M1": {
+      "checkpoint_SHA256": "d8a8c97e564eaf1b4a2442e40620031ad97f2459807b7cf28dbb0b16ba5ff2d6",
+      "packet_SHA256": "8cf5123dc39d836520e874a6818220c48a4515a39db10032a4088a3d24d40fd8"
+    },
+    "M3": {
+      "checkpoint_SHA256": "c426719d1fe83bc7087da7248e15623c1ac20c0b162d0bd5d9a478931b8658b3",
+      "packet_SHA256": "066b47369e0ba9d8335f42fb37b9cf2115001dd31a39c8b89bccaf37e016aa1c"
+    }
+  },
+  "alpha": {
+    "D4": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "D5": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "D4_coefficients_fitted": false,
+  "D5_added_training_only": true
+}
