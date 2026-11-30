@@ -1,0 +1,46 @@
+{
+  "debug_start": "2026-11-30T09:05:42.495430Z",
+  "training": {
+    "ALIGNED_42": {
+      "first_receipt_UTC": "2026-11-30T09:06:01.718849+00:00",
+      "last_receipt_UTC": "2026-11-30T09:06:11.226944+00:00",
+      "elapsed_s": 9.508312933146954
+    },
+    "ALIGNED_43": {
+      "first_receipt_UTC": "2026-11-30T09:06:23.699068+00:00",
+      "last_receipt_UTC": "2026-11-30T09:06:34.347174+00:00",
+      "elapsed_s": 10.650827143341303
+    },
+    "ALIGNED_44": {
+      "first_receipt_UTC": "2026-11-30T09:06:45.095281+00:00",
+      "last_receipt_UTC": "2026-11-30T09:06:55.887388+00:00",
+      "elapsed_s": 10.790083076804876
+    },
+    "RAW_42": {
+      "first_receipt_UTC": "2026-11-30T09:05:52.110754+00:00",
+      "last_receipt_UTC": "2026-11-30T09:06:01.714849+00:00",
+      "elapsed_s": 9.603397835046053
+    },
+    "RAW_43": {
+      "first_receipt_UTC": "2026-11-30T09:06:11.234944+00:00",
+      "last_receipt_UTC": "2026-11-30T09:06:23.687068+00:00",
+      "elapsed_s": 12.452523101121187
+    },
+    "RAW_44": {
+      "first_receipt_UTC": "2026-11-30T09:06:34.355174+00:00",
+      "last_receipt_UTC": "2026-11-30T09:06:45.091280+00:00",
+      "elapsed_s": 10.735550567507744
+    }
+  },
+  "training_policy": "last four available CPUs; observed mask at parent [108, 109, 110, 111]",
+  "debug_rank_masks": [
+    "0-1",
+    "2-3",
+    "4-5",
+    "6-7"
+  ],
+  "production_training_overlap": false,
+  "debug_training_temporal_overlap": true,
+  "explanation": "Queue process exec changed the command before DEBUG finished. CPU affinities disjoint and cgroup has 14 CPU equivalents, but strict stage-serialization intent was missed.",
+  "guard_added": "Training parent uses same exclusive lock as physical supervisor. No network retraining."
+}

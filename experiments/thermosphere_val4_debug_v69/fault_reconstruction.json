@@ -1,0 +1,87 @@
+{
+  "actual_sites": [
+    {
+      "rank": 2,
+      "step": 20542,
+      "UTC": "2025-11-12T06:22:00+00:00",
+      "magnetic_global_index": [
+        1,
+        81,
+        2
+      ],
+      "zpot_bottom_cm": 9000000.000000002,
+      "zpot_level_cm": "NaN",
+      "dipole_ratio": "NaN",
+      "acos": "NOT_EVALUATED_SENTINEL_ONLY",
+      "islot": "NOT_COMPUTED_GUARD_PREVENTED_CONVERSION",
+      "cos_magnetic_lat": 0.5887410273229124,
+      "rank_mag_lon_bounds": [
+        1,
+        41
+      ],
+      "rank_mag_lat_bounds": [
+        50,
+        97
+      ],
+      "table_bounds": [
+        [
+          1,
+          91
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "permitted_next_index": [
+        1,
+        90
+      ],
+      "rank_log_SHA256": "3ba32cde7b11630efe9c5ee9927620903f8bb2921dc8adc1d2bcc42e22af7842"
+    },
+    {
+      "rank": 3,
+      "step": 20542,
+      "UTC": "2025-11-12T06:22:00+00:00",
+      "magnetic_global_index": [
+        79,
+        81,
+        2
+      ],
+      "zpot_bottom_cm": 9000000.0,
+      "zpot_level_cm": "NaN",
+      "dipole_ratio": "NaN",
+      "acos": "NOT_EVALUATED_SENTINEL_ONLY",
+      "islot": "NOT_COMPUTED_GUARD_PREVENTED_CONVERSION",
+      "cos_magnetic_lat": 0.5887410273229124,
+      "rank_mag_lon_bounds": [
+        42,
+        81
+      ],
+      "rank_mag_lat_bounds": [
+        50,
+        97
+      ],
+      "table_bounds": [
+        [
+          1,
+          91
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "permitted_next_index": [
+        1,
+        90
+      ],
+      "rank_log_SHA256": "db3557632d4b5fdce2a564a2e8ec58d609822e7fd280fa6a0f2b376bfb3f1a49"
+    }
+  ],
+  "finding": "Reproduced non-finite mapped geopotential height at level 2, making radius ratio NaN before sqrt/acos and unsafe table conversion.",
+  "production_chain": "Special NaN-to-integer conversion precedes the indexed table operand at 0x137d8c. Actual production islot was not captured.",
+  "upstream_unresolved": "pdynamo copies zpot_mag into zpotm3d. Origin of NaN before the copy was not instrumented.",
+  "proposed_scope": "Future diagnostic-only branch: record finite masks at the zpot_mag producer, identify first invalid mapped altitude, validate halo/local-global ownership. No production formula edits.",
+  "no_other_launch": true
+}

@@ -1,0 +1,53 @@
+{
+  "UTC": 79,
+  "fields": [
+    "DEN",
+    "TN",
+    "UN",
+    "VN",
+    "O1",
+    "O2",
+    "N2",
+    "HE",
+    "ZG"
+  ],
+  "experiments": {
+    "A1": "a938ae2659a24065b13193052db40199",
+    "A2": "a98db603cad34ecfb123611b10f29b6c",
+    "B1": "6c92eb0184c146d98ac0663ac9cb9085",
+    "B2": "1cd7109ca3ae44598d4f4e89748946a0"
+  },
+  "interaction_identity_max_abs": 1.7763568394002505e-15,
+  "all_contrasts_calculated_on_four_arm_common_mask": true,
+  "relative_contrast_denominator": "A2 native field or A2 common-height density",
+  "seed_gate_reference": "B1, same physical threshold formulas as V67 A1 reference",
+  "rows": 37920,
+  "B_fail": {
+    "O1": 39,
+    "N2": 146,
+    "O2": 40
+  },
+  "B_fail_by_region": {
+    "O1:global": 6,
+    "N2:global": 6,
+    "O1:south_polar": 33,
+    "O2:south_polar": 31,
+    "N2:south_polar": 46,
+    "O2:south_mid": 4,
+    "N2:south_mid": 73,
+    "N2:tropics": 21,
+    "O2:global": 5
+  },
+  "B_full": "FAIL",
+  "B_limited_density": "FAIL",
+  "B_last25_ZG_log_RMSE_slopes": {
+    "200": -4.693943338790812e-06,
+    "300": -1.0476096432934101e-05,
+    "400": -2.1794169115614072e-05,
+    "450": -1.1370333119639545e-05,
+    "475": 1.648146341834299e-06,
+    "500": -1.7705805877431665e-05
+  },
+  "A_gate_unchanged": true,
+  "Swarm": 0
+}

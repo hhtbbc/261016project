@@ -1,0 +1,18 @@
+{
+  "recommend_extend_now": false,
+  "why": "Both fill policies retain 475 km late trend and composition FAIL. First establish why these components persist before paying for longer spinup.",
+  "conditional_exact_longer_test": {
+    "warm_start_UTC": "2021-05-24T00:00:00Z",
+    "fixed_target_start_UTC": "2021-06-21T00:00:00Z",
+    "fixed_end_UTC": "2021-06-23T00:00:00Z",
+    "cold_start_days_before_target": 28,
+    "physics_step_s": 60,
+    "total_steps_each": 43200,
+    "control": "Keep fill A fixed with paired mareqx and junsol. Rebuild and bind the 2021 GPI prospectively, using original observed values except the two existing A research overrides. Require complete centered 81-day support.",
+    "extrapolated_elapsed_s_each": 4548.034453403367,
+    "extrapolated_output_GiB_each": 5.878525617653909,
+    "authorization_required": true
+  },
+  "four_cell_interaction_complete": true,
+  "no_real_world_density_claim": true
+}

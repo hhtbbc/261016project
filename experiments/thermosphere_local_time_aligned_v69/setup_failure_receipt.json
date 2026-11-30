@@ -1,0 +1,7 @@
+{
+  "actual_train_child_launches": 0,
+  "validation_label_reads": 0,
+  "cause": "Supervisor preflight refused populated working directory, no process spawned.",
+  "remedy": "Store launch claim in working directory parent. Evaluate only after packet receipt check.",
+  "preserved_local": "data_local/setup_failure_no_launch"
+}

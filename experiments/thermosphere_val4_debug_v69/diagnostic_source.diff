@@ -1,0 +1,113 @@
+--- production/pdynamo.F
++++ diagnostic/pdynamo.F
+@@ -2037,6 +2037,9 @@
+ ! to geographic grid (sub pefield), and calculation of ion drifts 
+ ! by sub ionvel.
+ !
++      use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
++      use init_module,only: istep,iyear,iday,secs
++      use mpi_module,only: mytid
+       use cons_module,only: ylatm,h0,re,pi_dyn,table,dlatm,dlonm,rcos0s,
+      |  r0,dt1dts,dt0dts
+       use mpi_module,only: mp_mageq_jpm3,mp_magpole_2d,mp_mag_jslot,
+@@ -2046,6 +2049,7 @@
+ ! Local:
+       real,parameter :: eps = 1.e-10, unitvm(nmlon)=1.
+       integer,parameter :: mxneed=nmlat+2
++      real :: diag_ratio,diag_acos
+       integer :: i,j,k,n,mlon00,mlon11,mlat00,mlat11
+       real :: csth0,cosltm,sinltm,sym,pi,phims,phimn,siniq
+       real,dimension(nmlonp1) :: thetam,pslot,qslot
+@@ -2277,6 +2281,11 @@
+ !
+ ! Determine latitudes needed for interpolation that fall
+ ! outside a task's latitudinal subdomain: 
++      if (istep.ge.20610) then
++        write(6,*) 'V69_DEBUG_OBSERVATION_LIMIT',mytid,istep
++        flush(6)
++        stop 70
++      endif
+       njneed = 0    ! number of unique latitudes needed
+       jneed(:) = -1 ! j-indices of needed latitudes
+       do k=mlev0,mlev1
+@@ -2295,13 +2304,40 @@
+ !    |        ' thetam(i)=',e12.4)") i,j,k,zpotm3d(i,j,mlev0),
+ !    |        zpotm3d(i,j,k),thetam(i)
+ 
++            diag_ratio=thetam(i)
++            diag_acos=-huge(diag_acos)
++            if (diag_ratio.ge.0. .and.
++     |          ieee_is_finite(diag_ratio)) then
++              diag_acos=sqrt(diag_ratio)*cosltm*(1.-eps)
++            endif
++            if (.not.ieee_is_finite(diag_ratio).or.diag_ratio.lt.0.
++     |          .or..not.ieee_is_finite(diag_acos).or.
++     |          abs(diag_acos).gt.1.) then
++              write(6,*) 'V69_INVALID_ACOS',mytid,istep,iyear,iday,
++     |          secs,i,j,k,diag_ratio,diag_acos,cosltm,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(diag_ratio),ieee_is_finite(diag_acos),
++     |          mlon0,mlon1,mlat0,mlat1,lbound(table),ubound(table)
++              flush(6)
++              stop 69
++            endif
+             thetam(i) = acos(sqrt(thetam(i))*cosltm*(1.-eps))
+ 
+ !           write(6,"('pthreed: i=',i4,' j=',i4,' k=',i4,' cosltm=',
+ !    |        e12.4,' thetam(i)=',e12.4)") i,j,k,cosltm,thetam(i)
+ 
+             pslot(i) = thetam(i)*180./pi+1.
+-            islot(i) = pslot(i)
++            islot(i) = pslot(i) 
++            if (islot(i).lt.lbound(table,1).or.
++     |          islot(i).ge.ubound(table,1)) then
++              write(6,*) 'V69_INVALID_ISLOT',mytid,istep,iyear,iday,
++     |          secs,i,j,k,islot(i),islot(i)+1,lbound(table),
++     |          ubound(table),pslot(i),thetam(i),diag_acos,diag_ratio,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(thetam(i)),mlon0,mlon1,mlat0,mlat1
++              flush(6)
++              stop 69
++            endif
+             pslot(i) = pslot(i)-float(islot(i))
+ 
+             thetam(i) = ((1.-pslot(i))*table(islot(i),2)+pslot(i)*
+@@ -2367,10 +2403,37 @@
+             siniq = 2.*sinltm/sqrt(4.-3.*cosltm**2)
+ 
+             thetam(i)=(re+zpotm3d(i,j,mlev0))/(re+zpotm3d(i,j,k))
++            diag_ratio=thetam(i)
++            diag_acos=-huge(diag_acos)
++            if (diag_ratio.ge.0. .and.
++     |          ieee_is_finite(diag_ratio)) then
++              diag_acos=sqrt(diag_ratio)*cosltm*(1.-eps)
++            endif
++            if (.not.ieee_is_finite(diag_ratio).or.diag_ratio.lt.0.
++     |          .or..not.ieee_is_finite(diag_acos).or.
++     |          abs(diag_acos).gt.1.) then
++              write(6,*) 'V69_INVALID_ACOS',mytid,istep,iyear,iday,
++     |          secs,i,j,k,diag_ratio,diag_acos,cosltm,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(diag_ratio),ieee_is_finite(diag_acos),
++     |          mlon0,mlon1,mlat0,mlat1,lbound(table),ubound(table)
++              flush(6)
++              stop 69
++            endif
+             thetam(i) = acos(sqrt(thetam(i))*cosltm*(1.-eps))
+ 
+             pslot(i) = thetam(i)*180./pi+1.
+-            islot(i) = pslot(i)
++            islot(i) = pslot(i) 
++            if (islot(i).lt.lbound(table,1).or.
++     |          islot(i).ge.ubound(table,1)) then
++              write(6,*) 'V69_INVALID_ISLOT',mytid,istep,iyear,iday,
++     |          secs,i,j,k,islot(i),islot(i)+1,lbound(table),
++     |          ubound(table),pslot(i),thetam(i),diag_acos,diag_ratio,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(thetam(i)),mlon0,mlon1,mlat0,mlat1
++              flush(6)
++              stop 69
++            endif
+             pslot(i) = pslot(i)-float(islot(i))
+ 
+             thetam(i) = ((1.-pslot(i))*table(islot(i),2)+pslot(i)*

@@ -1,0 +1,103 @@
+{
+  "engineering": "PASS",
+  "independent_science_status": "PHYSICS_SENSITIVITY_ONLY",
+  "run_id": "6c92eb0184c146d98ac0663ac9cb9085",
+  "directory": "experiments/thermosphere_summer_2021_factorial_v69/data_local/b1",
+  "datetime_start": "2021-05-31T00:00:00Z",
+  "datetime_end": "2021-06-23T00:00:00Z",
+  "final_step": 33120,
+  "rank_progress": [
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "returncode": 0,
+      "receipt_SHA256": "d0d36fe1f2e2dd5f43537d568ccea19d724900f17dfa57b37121d98f7040f576",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "88a771580f15a0743862a2ae48b50acabcf0817564ef3f34a2f0a6796530eef4"
+    },
+    {
+      "rank": 1,
+      "returncode": 0,
+      "receipt_SHA256": "165c0f8ab10ebad4a15748a146bbf2b47f07be03f3f5d241825408d43a1ab68a",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "88a771580f15a0743862a2ae48b50acabcf0817564ef3f34a2f0a6796530eef4"
+    },
+    {
+      "rank": 2,
+      "returncode": 0,
+      "receipt_SHA256": "21c7907970867bd65f99f19dd043ac79a6b99e84c0e07a6fe5757ff506373096",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "88a771580f15a0743862a2ae48b50acabcf0817564ef3f34a2f0a6796530eef4"
+    },
+    {
+      "rank": 3,
+      "returncode": 0,
+      "receipt_SHA256": "1cb128aac28fc3c68ad7ff75c9bb8f6ef1170ff615aff1ecac11c83ceaa5a55c",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "88a771580f15a0743862a2ae48b50acabcf0817564ef3f34a2f0a6796530eef4"
+    }
+  ],
+  "parent_exit": 0,
+  "status_sha256": "847ae766614e8f2b24e223ac2397cff01fa7c6a2b6fa7a18c580a1c404b57b6b",
+  "peak_RSS_bytes": 1061220352,
+  "CPU_user_s": 12854.751455999998,
+  "CPU_system_s": 1092.5221420000003,
+  "elapsed_s": 3486.8264142759144,
+  "total_workdir_bytes": 4869908283,
+  "native_bytes": 4839214428,
+  "warnings_unique": [],
+  "warning_line_count": 0,
+  "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "input_SHA256": {
+    "input.inp": "88a771580f15a0743862a2ae48b50acabcf0817564ef3f34a2f0a6796530eef4",
+    "seed.nc": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi.nc": "d0b4536cbd2bae12883a1344ace731c1361720431e45c9a6a2604cdc6fe650a6"
+  },
+  "DEN_values_decoded": 0,
+  "scientific_convergence": "NOT_ESTABLISHED",
+  "launch_UTC": "2026-11-30T08:06:11.037177Z",
+  "exit_UTC": "2026-11-30T09:04:18.091210Z",
+  "runtime_GPI_max_abs": {
+    "f107d": 2.842170943040401e-14,
+    "f107a": 2.842170943040401e-14,
+    "Kp": 8.881784197001252e-16,
+    "hpower": 2.842170943040401e-14,
+    "ctpoten": 2.842170943040401e-14
+  },
+  "forcing": {
+    "days": 28,
+    "definitive_Kp_bins": 224,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "event_id": "summer2021_B1_driver_only",
+  "independent_position_count": 552,
+  "volumes": 47,
+  "hours": 552,
+  "full_receipt_SHA256": "55bd8bf53c40063e39ea66fbc8518d8398d65edfa250e1fa00f2c1c35454a4e6"
+}

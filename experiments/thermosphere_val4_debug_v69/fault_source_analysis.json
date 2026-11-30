@@ -1,0 +1,22 @@
+{
+  "original_run_id": "62323dda8bc049c7a5a57d7cba2beec2",
+  "original_executable_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "source_SHA256": "c22482d82ed74caeae4ba0b35d02a6cff1adbfabe2942ce30452c01ae8da0014",
+  "table_shape": [
+    91,
+    2
+  ],
+  "legal_islot": [
+    1,
+    90
+  ],
+  "actual_fault_instruction": "0x137d8c",
+  "original_evidence": "Two ranks SIGSEGV, table indexed read after real-to-integer conversion. No runtime index in production log.",
+  "dipole_mapping": "acos(sqrt((re+z0)/(re+zk))*cos(latitude)*(1-eps))",
+  "source_numerical_hypotheses": [
+    "invalid sqrt or acos domain",
+    "out-of-range integer islot"
+  ],
+  "historical_D4_stdout_bytes": 0,
+  "historical_D4_cause": "No initial heartbeat or optimizer updates in stdout. Exact process stall cause unproven."
+}

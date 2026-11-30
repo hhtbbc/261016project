@@ -921,3 +921,10 @@ V62 完成 GFZ 驱动及两份静态预检：2023-05-02 静稳、2023-05-20 中�
 V68_PARTIAL_D4_OOF_AND_STRONG_VALIDATION。D4 可验收三折，因首折监督日志停滞，M2 使用安全零收缩。D5 五折及完整训练均通过 200 步，285 窗口、855 目标关联、330 唯一 DEN 场，TRAIN OOF 给出零收缩。VAL3 通过 9 方法、108 预测和 12 标签的隔离锁定评价。VAL4 在第 20,540 个已记录步之后 SIGSEGV，未重跑或读取其 DEN。静稳结果不足以选 AI，保留 LT 与 Daily。
 
 B2/junsol 工程 PASS，33,120 步。2021-06-21 00Z 原生 DEN 相对 P95 0.02441%，内部 450/475 km 为 0.14454%/0.15296%，分别为 A1/A2 初态差的 28.4%/31.5%。保留研究者 A/B 补值不确定性和 2021/2022 历史 FAIL。V37、最终测试、ESA、ZG、Restart、DART 和真实轨道门禁继续。报告见 reports/THERMOSPHERE_CONSERVATIVE_RESIDUAL_AND_STRONG_EVENT_V68.md 及 reports/THERMOSPHERE_SUMMER_2021_DRIVER_SENSITIVITY_V68.md。
+
+
+## 2026-11-30 V69 地方时输入对齐、故障复现与完整双因素实验
+
+V69 五项授权实验均取得实际收据。VAL5/VAL6/B1 工程通过。六次 CPU CNN 各 200 步，12 方法、324 预测、27 目标完成冻结评价。对齐在两个事件 +1h 各降低约 1% log RMSE，均败于零参数阻尼趋势，底层退化超过门槛，候选未准入。最终测试保持锁定。调试复现于 2025-11-12 06:22Z 第 20,542 步在 rank 2/3 捕获 zpotm3d 第二层 NaN，上游 NaN 首发点未定位。原生产 ELF 不变。
+
+2021 夏季四个组合按 79 时次对照。B 完整与有限密度双初态均 FAIL，475 km 末期正趋势仍在，组分 O1/O2/N2 仍有失败。A/B 交互对目标日密度远小于初态变化。原始 GFZ 缺测、V37、ESA、ZG、Restart、DART 和真实轨道门禁不变。见 reports/THERMOSPHERE_LOCAL_TIME_ALIGNED_RESIDUAL_V69.md、reports/THERMOSPHERE_VAL4_NUMERICAL_FAULT_DIAGNOSIS_V69.md、reports/THERMOSPHERE_SUMMER_2021_FACTORIAL_SENSITIVITY_V69.md。

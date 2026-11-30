@@ -1,0 +1,103 @@
+{
+  "engineering": "PASS",
+  "independent_science_status": "MODEL_SELECTION_VALIDATION_FRESH_V69",
+  "run_id": "ff195e9911214423abcf6a8538bddc0c",
+  "directory": "experiments/thermosphere_local_time_aligned_v69/data_local/val5",
+  "datetime_start": "2024-04-03T00:00:00Z",
+  "datetime_end": "2024-04-22T00:00:00Z",
+  "final_step": 27360,
+  "rank_progress": [
+    {
+      "final_step": 27360,
+      "progress_records": 2736,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 27360,
+      "progress_records": 2736,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 27360,
+      "progress_records": 2736,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 27360,
+      "progress_records": 2736,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "returncode": 0,
+      "receipt_SHA256": "1925468fb3f6ce9d4c2fa3c2b7bf648d2c429a30f7a7f55c7194ff130324de46",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "b508ff9bcc56ae14bc62f8800086be86d60da2055ab028c611792749757287ea"
+    },
+    {
+      "rank": 1,
+      "returncode": 0,
+      "receipt_SHA256": "cf65c7e1826ce9e5a139954af472a495f2b29e7b4b55e5c14e921a4b5ea6c060",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "b508ff9bcc56ae14bc62f8800086be86d60da2055ab028c611792749757287ea"
+    },
+    {
+      "rank": 2,
+      "returncode": 0,
+      "receipt_SHA256": "7224f762ae16949c585f91352475b0ac2b7b6dee7a64541b831a16e705ac7444",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "b508ff9bcc56ae14bc62f8800086be86d60da2055ab028c611792749757287ea"
+    },
+    {
+      "rank": 3,
+      "returncode": 0,
+      "receipt_SHA256": "8a1b1d3006b814ae9ad1e4938b77cc413145acff89701a5301ce1054fbb51234",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "b508ff9bcc56ae14bc62f8800086be86d60da2055ab028c611792749757287ea"
+    }
+  ],
+  "parent_exit": 0,
+  "status_sha256": "46a6a3db6df3e6a2841924ab0552ed1de8ab42119c2ceaaff4e9bd8fa61fff91",
+  "peak_RSS_bytes": 1062682624,
+  "CPU_user_s": 10955.063540000001,
+  "CPU_system_s": 1015.054169,
+  "elapsed_s": 2992.7052128724754,
+  "total_workdir_bytes": 4029248435,
+  "native_bytes": 4000567984,
+  "warnings_unique": [],
+  "warning_line_count": 0,
+  "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "input_SHA256": {
+    "input.inp": "b508ff9bcc56ae14bc62f8800086be86d60da2055ab028c611792749757287ea",
+    "seed.nc": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi.nc": "50ec9a6563427e79721472a5cc836fa984918818d98145cf705f33c71db9d679"
+  },
+  "DEN_values_decoded": 0,
+  "scientific_convergence": "NOT_ESTABLISHED",
+  "launch_UTC": "2026-11-30T06:32:43.430175Z",
+  "exit_UTC": "2026-11-30T07:22:36.322665Z",
+  "runtime_GPI_max_abs": {
+    "f107d": 5.684341886080802e-14,
+    "f107a": 8.526512829121202e-14,
+    "Kp": 8.881784197001252e-16,
+    "hpower": 5.684341886080802e-14,
+    "ctpoten": 2.842170943040401e-14
+  },
+  "forcing": {
+    "days": 24,
+    "definitive_Kp_bins": 192,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "event_id": "disturbed_20240416T18",
+  "independent_position_count": 456,
+  "volumes": 39,
+  "hours": 456,
+  "full_receipt_SHA256": "12ec2f6e9ddf412198b0096a0acf200a9ce2485ae436c37c48251bbd577aed00"
+}

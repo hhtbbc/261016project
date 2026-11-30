@@ -1,0 +1,8 @@
+{
+  "reason": "Declaration order of methods was grouped by arm, packet emission order interleaved by seed.",
+  "detection": "Independent C/PyTorch comparison before first cutoff lock",
+  "future_target_reads": 0,
+  "frozen_predictions": 0,
+  "correction": "Build and emit packets in declared method order.",
+  "preserved_local": "data_local/forecast_preflight_no_label"
+}

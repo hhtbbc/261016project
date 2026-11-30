@@ -1,0 +1,33 @@
+{
+  "candidate_pass": false,
+  "pass_details": {
+    "disturbed_20240416T18": {
+      "aligned_beats_raw": true,
+      "aligned_beats_baselines": false,
+      "improving_seeds": 3,
+      "region_change": {
+        "north_polar": -0.027860145349845267,
+        "south_polar": -0.016873112631595744,
+        "low_density": -0.006894747203864404,
+        "ilev_00": 0.14114048247976352,
+        "ilev_28": -0.00521065365284501
+      },
+      "regions_pass": false
+    },
+    "quiet_20240527T15": {
+      "aligned_beats_raw": true,
+      "aligned_beats_baselines": false,
+      "improving_seeds": 3,
+      "region_change": {
+        "north_polar": -0.02667415152690078,
+        "south_polar": -0.01616196978120843,
+        "low_density": -0.01005485387424676,
+        "ilev_00": 0.15088886609486618,
+        "ilev_28": -0.012001082892425852
+      },
+      "regions_pass": false
+    }
+  },
+  "gate": "BOTH_EVENT_PLUS_1_REQUIRED",
+  "final_test_authorized": false
+}

@@ -1,0 +1,43 @@
+{
+  "source_fields": {
+    "SOURCE": "'seed.nc'",
+    "SOURCE_START": "80 0 0",
+    "POTENTIAL_MODEL": "'HEELIS'",
+    "STEP": "60",
+    "GSWM_MI_DI_NCFILE": "'$PROJECTROOT/data/raw/tiegcm2_support/gswm_diurn_5.0d_99km.nc'",
+    "GSWM_MI_SEMI_NCFILE": null
+  },
+  "same_seed_SHA256": true,
+  "same_library_names": true,
+  "successful_S1": {
+    "kp": {
+      "min": 0.667,
+      "max": 7.667
+    },
+    "f107d": {
+      "min": 115.0,
+      "max": 164.2
+    },
+    "f107a": {
+      "min": 133.05555555555557,
+      "max": 144.1358024691358
+    }
+  },
+  "failed_VAL4": {
+    "kp": {
+      "min": 0.0,
+      "max": 8.667
+    },
+    "f107d": {
+      "min": 115.3,
+      "max": 180.3
+    },
+    "f107a": {
+      "min": 143.63209876543212,
+      "max": 151.82962962962964
+    }
+  },
+  "exact_fail_hour": "2025-11-12T06:20:00Z",
+  "did_not_decode_DEN": true,
+  "distinction": "Both share binary and seed. Difference in run season and forcing confounds simple Kp causality."
+}

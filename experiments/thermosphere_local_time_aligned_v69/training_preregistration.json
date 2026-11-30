@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "RAW",
+    "ALIGNED"
+  ],
+  "updates": 200,
+  "threads": 4,
+  "parameters": 1027,
+  "learning_rate": 0.001,
+  "normalization_SHA256": "867f215b6291d6714103a5bc072a983280d06b952465e50a3915c841f4990965",
+  "input_data": {
+    "density_kg_m3.npy": "0c90c51efe73da32d0f3078f0e07a669a581e42810f64cda5139e3d628ac49fc",
+    "sample_field_indices.npy": "ba63774874cb3a49b1ccccfac07fbd2a96bda617fde15de37f65458f85b8f489"
+  },
+  "optimizer": "Adam",
+  "sampling": "event equal",
+  "loss": "3-lead area weighted log MAE",
+  "intentional_difference": "Input eastward rotation only; LT background and target coordinates fixed"
+}

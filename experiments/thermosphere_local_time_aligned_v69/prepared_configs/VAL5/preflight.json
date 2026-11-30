@@ -1,0 +1,48 @@
+{
+  "plan": {
+    "event": "disturbed_20240416T18",
+    "start": "2024-04-03T00:00:00Z",
+    "end": "2024-04-22T00:00:00Z",
+    "cutoffs": [
+      "2024-04-17T06:00:00Z",
+      "2024-04-17T18:00:00Z",
+      "2024-04-18T06:00:00Z",
+      "2024-04-18T18:00:00Z",
+      "2024-04-19T06:00:00Z"
+    ],
+    "core_start": "2024-04-16T18:00:00Z",
+    "core_end_exclusive": "2024-04-19T21:00:00Z",
+    "support_start": "2024-04-15T18:00:00Z",
+    "support_end": "2024-04-21T21:00:00Z",
+    "event_id": "disturbed_20240416T18",
+    "days": 19,
+    "steps_60s": 27360,
+    "primary_volumes": 20,
+    "secondary_volumes": 19,
+    "hourly_DEN_frames": 456,
+    "Training_role": "MODEL_SELECTION_VALIDATION_FRESH_V69"
+  },
+  "proof": {
+    "executable": {
+      "path": "experiments/tiegcm2_apex2023_v1/tiegcm2.0",
+      "SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776"
+    },
+    "mpirun": {
+      "path": ".envs/tiegcm/bin/mpirun"
+    },
+    "input": {
+      "SHA256": "b508ff9bcc56ae14bc62f8800086be86d60da2055ab028c611792749757287ea"
+    },
+    "seed_sha256": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi_sha256": "50ec9a6563427e79721472a5cc836fa984918818d98145cf705f33c71db9d679"
+  },
+  "driver": {
+    "days": 24,
+    "definitive_Kp_bins": 192,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "expected_first_Fobs": "2024-02-21",
+  "expected_last_Fobs": "2024-06-03",
+  "source_path_bytes": 96
+}
