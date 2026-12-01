@@ -1,0 +1,72 @@
+{
+  "baseline": "6f4e7830b8674174986cd8ae40c46be1949217ea",
+  "V70_SHA256": {
+    "first_nonfinite_evidence.json": "2d44d5ac2d3af57365aab7f462d915409bc1a42455899ddcb9e32098b5f1ad83",
+    "geographic_precursors.json": "a8cd944a0d3e78de43b05a640f64fc753af928eec6036341b3420eb955e5cfaf",
+    "fault_source_analysis.json": "1be41f5bc07c1f01ac07ef174c836b4db39012de19de101e4d8a186f52c3c2fd",
+    "debug_run_receipt.json": "e4bc6c442748ce767d55c59a0e892e27837b1f4e0b1815d6fe66db3d88b3f196",
+    "debug_build_manifest.json": "0324050c2e807513237e82afb7f86fb0bee36253338bca07f4dc707d43995467",
+    "diagnostic_source.diff": "1dc57c6c63ed510ca18f01140e197444772b44ab4651de42d478b7633064ab31"
+  },
+  "sources": {
+    "addiag.F": {
+      "path": "third_party/TIEGCM2.0/src/addiag.F",
+      "SHA256": "0ad6c5cd0fa1058f10de0da6b156f5e466022a722f700ebf124f8efc4ac4e3e4",
+      "object_SHA256": "085606e1a1a440db01e94d29e77fb8969df7d40265e176516ac2e161da02bfe3"
+    },
+    "advance.F": {
+      "path": "third_party/TIEGCM2.0/src/advance.F",
+      "SHA256": "e8916693bfc712eb7bfe6612bc0272c8aa0ca0b67f45fcf10db51937cc6fa393",
+      "object_SHA256": "d05133c4c7a9eede97cffd87794fb50c81ee486cfc988e8cf11568bcf8ae518e"
+    },
+    "fields.F": {
+      "path": "third_party/TIEGCM2.0/src/fields.F",
+      "SHA256": "3182f3c4993ee8252f3168bfe4a0fa8a4f04d1f4f2c9f8bfaf60cd92e5598004",
+      "object_SHA256": "4fd485086eaffebf2bdd3eba75a2aa135bcaf91ffcc64215047f83f5ceb9612d"
+    },
+    "mpi.F": {
+      "path": "third_party/TIEGCM2.0/src/mpi.F",
+      "SHA256": "062513acd45b3aa3d3bf6593839f6d9f317aa7b5bfaf304be0dca4076b7ce3ca",
+      "object_SHA256": "ba19f063750c1494faeea03ce240c8cc4364390a3d1faf709d4ca8fe3f046f16"
+    },
+    "pdynamo.F": {
+      "path": "third_party/TIEGCM2.0/src/pdynamo.F",
+      "SHA256": "c22482d82ed74caeae4ba0b35d02a6cff1adbfabe2942ce30452c01ae8da0014",
+      "object_SHA256": "1d5d0578b4fa0eb6ba450afe95f31747ba72aab109a28aebd945f71457d242a3"
+    },
+    "cons.F": {
+      "path": "third_party/TIEGCM2.0/src/cons.F",
+      "SHA256": "2c2475235247888c1cf7a9d46d18466f0d05acbe95fad2f75feb8d5ad16ea127",
+      "object_SHA256": "125f1a3982035674bbf3d3c2fca5eb06ccdd58b463fb7f0852f1620680c26752"
+    },
+    "lbc.F": {
+      "path": "third_party/TIEGCM2.0/src/lbc.F",
+      "SHA256": "bc597c256683f89c30d697303719ece761600923814a3b80640b4821da4b04b5",
+      "object_SHA256": "a69a0fff0f7f9b49eb14e3b8c197e5f75a8aad737c36213d9b155dcd90855fe8"
+    }
+  },
+  "build_inputs_SHA256": {
+    "Makefile": "08a70a47e7793bba73a9ead5d26fa997718c14d0599ea9488e28dd2339fc51cc",
+    "Make.env": "4c7ce67f7c7052fc1ba5862cc43155eadfa5c62f59895d8046de21c9c15708a5",
+    "Make.workspace": "d1e14765c13897bdfa4b783717ab77618821a8c31f67ec4ee063f58c9391c936",
+    "Srcfiles": "8a7a7d15c7f5bd5d491b7e5542c9e3e12e12b2791257ef58d2ee31e788e5127a"
+  },
+  "commands": [
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o addiag.o addiag.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o advance.o advance.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -c -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include pdynamo.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -o tiegcm2.0 addfld.o addiag.o advance.o advec.o allocdata.o amie.o amieoutput.o apex.o aurora.o bgrd_data.o chapman.o chemrates.o cism_adhoc.o cism_coupling.o cism_intercomm.o colath.o comp.o comp_ar.o comp_n2d.o comp_n4s.o comp_no.o comp_o2o.o cons.o cpktkm.o ctmt.o current.o diags.o dispose.o divrg.o dt.o duv.o dynamics.o dyndiag.o elden.o esmf.o fft9.o fields.o filter.o getapex.o getfile.o gpi.o gswm.o hdif.o he_coef0_dres.o he_coef1_dres.o he_coefs_sres.o heelis.o hist.o imf.o init.o input.o input_read.o ionvel.o lamdas.o laplacian.o lbc.o lsqdsq.o magfield.o magpres_g.o minor.o mk_polelat.o mkhvols.o mpi.o mud.o mudcom.o mudmod.o muh2cr.o nchist.o newton.o numfiles.o oplus.o output.o params.o pdynamo.o qinite.o qjion.o qjnno.o qjoule.o qrj.o rdsource.o rgrd1.o rgrd2.o rgrd3.o saber_tidi.o settei.o smooth.o soldata.o sphpac.o swdot.o tgcm.o timing.o timing_mpi.o trsolv.o util.o vtsetup.o wei05sc.o wrhist.o -lnetcdff -L/workspace/data/20261016/.envs/tiegcm/lib -lnetcdf  -L /workspace/data/20261016/.envs/tiegcm/lib -lesmf -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib -Wl,-rpath-link,/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/lib -m64 -mcmodel=small -pthread -Wl,--no-as-needed -fopenmp -L/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/bin/../lib/gcc/x86_64-conda-linux-gnu/13.3.0/ -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib  -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/bin/../lib/gcc/x86_64-conda-linux-gnu/13.3.0/ -lesmf  -lrt -lstdc++ -ldl -lnetcdff -lnetcdf -lpioc"
+  ],
+  "production_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "debug_SHA256": "36b45c88a6599eedfafc7442f4eebb96380de36015afe01f2be654cee36eb861",
+  "diff_SHA256": "40e74be3c151d90432ba96d080f2e6c9fa405b0afcdfc72a622e75222ed8077e",
+  "diagnostic_only": true,
+  "compiler": "GNU Fortran (conda-forge gcc 12.4.0-2) 12.4.0",
+  "MPI": "mpirun (Open MPI) 5.0.8",
+  "static_checks": [
+    "insertion-only",
+    "fixed-format width",
+    "same magnetic diagnostics",
+    "probe link symbol"
+  ]
+}

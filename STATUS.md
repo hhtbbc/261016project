@@ -935,3 +935,8 @@ V69 五项授权实验均取得实际收据。VAL5/VAL6/B1 工程通过。六次
 V70 完成两组生产、三个训练和锁定评分。VAL7/VAL8 分别验收 33,120/24,480 步，11 法、495 场和 45 个目标。TrendResidual +1h 相对冻结趋势在强扰动改善约 0.019%，静稳恶化 1.289%，两事件底部接口严重退化，候选未准入。VAL7 父目录权限修复只重做验收。VAL4 调试在第 20,542 步确认地理位势高度进入 `dynamo_inputs` 前已非有限，上游具体算术产生点待定位。
 
 300 个截点均有完整 GFZ Kp / ap 24 小时历史桶，档案缺逐桶发布时间，标记 `RETROSPECTIVE_ONLY_AVAILABILITY_UNVERIFIED`。2021 夏季 FAIL、V37、ESA、外部 ZG、Restart、DART、Swarm 及真实轨道门禁保持。三份 V70 报告分别记录趋势残差、VAL4 和历史地磁特征证据。
+
+
+## 2026-12-01 V71 VAL4 高度首次 NaN
+
+唯一 DEBUG_ONLY 冷启动在原 06:22Z、步 20542 复现。rank 2/3 的 `addiag` 输入 TN/O1/O2/HE 已为 NaN，下边界仍有限；原高度累加语句在 k=1 写入首个非有限 Z(2)，早于故障 rank 本步极区和 halo 调用。前序 345 组真实 owner/ghost 交换后差为零，TN/组分更上游的首发语句尚未判定。生产 ELF 不变，无 DEN、训练或生产复跑。入口 reports/THERMOSPHERE_VAL4_FIRST_NAN_ROOT_CAUSE_V71.md。
