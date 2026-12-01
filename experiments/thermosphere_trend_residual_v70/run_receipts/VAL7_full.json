@@ -1,0 +1,4499 @@
+{
+  "engineering": "PASS",
+  "independent_science_status": "MODEL_SELECTION_VALIDATION_FRESH_V70",
+  "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+  "directory": "experiments/thermosphere_trend_residual_v70/data_local/val7",
+  "datetime_start": "2025-04-01T00:00:00Z",
+  "datetime_end": "2025-04-24T00:00:00Z",
+  "final_step": 33120,
+  "rank_progress": [
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "returncode": 0,
+      "receipt_SHA256": "c77be6a89afa1e4a5e005b225309c1d6a16824cc3edb853ffd74ce8593c7cea6",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    },
+    {
+      "rank": 1,
+      "returncode": 0,
+      "receipt_SHA256": "fc0730742cf9b7796f91212c0901903cfc6d9067cd1f1cf84263ea2fca45ae09",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    },
+    {
+      "rank": 2,
+      "returncode": 0,
+      "receipt_SHA256": "d5bfa087a1562b36128407573c1f23b4a54620c9b2d576022e6a984bb28da157",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    },
+    {
+      "rank": 3,
+      "returncode": 0,
+      "receipt_SHA256": "cb4e273b5914b66d4fca40255168f2c65ee1dcbb3902992248fe5f4a66405fae",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    }
+  ],
+  "parent_exit": 0,
+  "command": [
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpirun",
+    "-np",
+    "4",
+    "/workspace/data/20261016/.venv310/bin/python",
+    "/workspace/data/20261016/src/runtime/tiegcm_rank_exit.py",
+    "--model",
+    "/workspace/data/20261016/experiments/tiegcm2_apex2023_v1/tiegcm2.0",
+    "--run-id",
+    "08a9334cb2a14d52bdafc2a2cf1eeff2",
+    "--model-sha",
+    "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+    "--input-sha",
+    "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+  ],
+  "status_sha256": "27909b9221f21897c4858505c6eee717bc406cd82ebb64765c0f4f9a4e6c6e72",
+  "peak_RSS_bytes": 994492416,
+  "CPU_user_s": 12811.793114999999,
+  "CPU_system_s": 1114.1392580000002,
+  "elapsed_s": 3481.6462755538523,
+  "total_workdir_bytes": 4869876533,
+  "native_bytes": 4839215344,
+  "warnings_unique": [],
+  "warning_line_count": 0,
+  "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "input_SHA256": {
+    "input.inp": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691",
+    "seed.nc": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi.nc": "b191c19ee673465a71aaf6af26c01cce73548dacab4691c9ede097a2c5bbfd08"
+  },
+  "files": [
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_001.nc",
+      "kind": "primary",
+      "bytes": 16993024,
+      "sha256": "2651a87662cc25e50f4c33f04fe8f2bbe074d07daa69df008366e71ac8c49af3",
+      "records": 1,
+      "first_UTC": "2025-04-01T00:00:00Z",
+      "last_UTC": "2025-04-01T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_002.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "f37847336d57e6db460911902268c47f5dd74eacf58eb0237b1e72fc74566fb4",
+      "records": 1,
+      "first_UTC": "2025-04-02T00:00:00Z",
+      "last_UTC": "2025-04-02T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_003.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "eee0a6396456e68f32d75b102a79ef94424e50cb61f42ad5c6f881080dd67060",
+      "records": 1,
+      "first_UTC": "2025-04-03T00:00:00Z",
+      "last_UTC": "2025-04-03T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_004.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "681f1f49ba27809c62ed4d7c404328eed892cc314bd561020b4f073488dca993",
+      "records": 1,
+      "first_UTC": "2025-04-04T00:00:00Z",
+      "last_UTC": "2025-04-04T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_005.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "0cf4207697714d086792ae189a33edcce513ada5ed83f055ac6ec629435fa949",
+      "records": 1,
+      "first_UTC": "2025-04-05T00:00:00Z",
+      "last_UTC": "2025-04-05T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_006.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "d860667c6bc2a8ee853446f957f2416373658b09af32a78dc4fe821713c4b331",
+      "records": 1,
+      "first_UTC": "2025-04-06T00:00:00Z",
+      "last_UTC": "2025-04-06T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_007.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "baf4060b8d7c21da3009eb920350804e573d6278e9bb419d4d5872b418c15431",
+      "records": 1,
+      "first_UTC": "2025-04-07T00:00:00Z",
+      "last_UTC": "2025-04-07T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_008.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "8f8fcb68ae59e09ac943d50307682602460820e9c3efe1381c9ed1ca03d07270",
+      "records": 1,
+      "first_UTC": "2025-04-08T00:00:00Z",
+      "last_UTC": "2025-04-08T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_009.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "cb21e9ebd83e27d06dcc4be0bdeb616f91d140d2468c50310a451e0fb6165030",
+      "records": 1,
+      "first_UTC": "2025-04-09T00:00:00Z",
+      "last_UTC": "2025-04-09T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_010.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "276cbfad48b82109873bbffc76389f91ac8d2661a983e4f42c20f11078f9a2c3",
+      "records": 1,
+      "first_UTC": "2025-04-10T00:00:00Z",
+      "last_UTC": "2025-04-10T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_011.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "c158a7c34ce5161228d5017d0e055d20aa006385aec6aa6c88a99f183dde01a5",
+      "records": 1,
+      "first_UTC": "2025-04-11T00:00:00Z",
+      "last_UTC": "2025-04-11T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_012.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "645b3a5c62ada0ac7c031c0f652f12d7015b879fa0a9da540e79c02e427ac34a",
+      "records": 1,
+      "first_UTC": "2025-04-12T00:00:00Z",
+      "last_UTC": "2025-04-12T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_013.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "0346b3049f3a284a7f7a7bd19863291fef4104a17b600a9386f5bb99b24096c4",
+      "records": 1,
+      "first_UTC": "2025-04-13T00:00:00Z",
+      "last_UTC": "2025-04-13T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_014.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "aec593878993c26e784fac04cacb90c5d6f95bd442c2b78903f1a3f1ed7d4a84",
+      "records": 1,
+      "first_UTC": "2025-04-14T00:00:00Z",
+      "last_UTC": "2025-04-14T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_015.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "df27db70dc209e7fcc55d134e3bb1fe295784096c1a3c29710a5ba9396421adb",
+      "records": 1,
+      "first_UTC": "2025-04-15T00:00:00Z",
+      "last_UTC": "2025-04-15T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_016.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "4ac9a76d5f20cbcfe9eb335fc8fff1d7d3cc61cf4680d9bb58bff57bc77c2e97",
+      "records": 1,
+      "first_UTC": "2025-04-16T00:00:00Z",
+      "last_UTC": "2025-04-16T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_017.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "e1be8aade1be971b2fb0b08c20be0b1f524b840de9a90aca3ae56602c9673293",
+      "records": 1,
+      "first_UTC": "2025-04-17T00:00:00Z",
+      "last_UTC": "2025-04-17T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_018.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "7a0b897f094fd6b0d1991eb39ae1614fbdb0dab06275a9c5e551e3e75510b234",
+      "records": 1,
+      "first_UTC": "2025-04-18T00:00:00Z",
+      "last_UTC": "2025-04-18T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_019.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "bcbf5ffcd38008d77744e1925e9263ec806facd909fb7ebc363ebba656992c3f",
+      "records": 1,
+      "first_UTC": "2025-04-19T00:00:00Z",
+      "last_UTC": "2025-04-19T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_020.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "c88a2cb5e46225f35cec0ae46493e31d31c0643448d67c10d021a302e1072a78",
+      "records": 1,
+      "first_UTC": "2025-04-20T00:00:00Z",
+      "last_UTC": "2025-04-20T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_021.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "09ca44ffc1f1dceec80b65c786938d75b5df84d9cba09a42bb9cc0fe2ffd2180",
+      "records": 1,
+      "first_UTC": "2025-04-21T00:00:00Z",
+      "last_UTC": "2025-04-21T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_022.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "c407e12d05417f175637d1fbd18f7db70e72a8b4e5ac9b3e0afa0cb94ef94b5f",
+      "records": 1,
+      "first_UTC": "2025-04-22T00:00:00Z",
+      "last_UTC": "2025-04-22T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_023.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "9abd0c4d179377413f4cfb1e3c5b017b7dddd3ec5568db609c04e288698e06ec",
+      "records": 1,
+      "first_UTC": "2025-04-23T00:00:00Z",
+      "last_UTC": "2025-04-23T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "primary_024.nc",
+      "kind": "primary",
+      "bytes": 16993036,
+      "sha256": "097ff0305b6d57733ee33f988da0bdf64838840499a0a4ebefb0759843a96825",
+      "records": 1,
+      "first_UTC": "2025-04-24T00:00:00Z",
+      "last_UTC": "2025-04-24T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_001.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "40a5e6f3d017b4554ebfa8c505b5c5ad26ace815f6fccf2c5c7cd6469caff9d1",
+      "records": 24,
+      "first_UTC": "2025-04-01T01:00:00Z",
+      "last_UTC": "2025-04-02T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_002.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "59f6a03c5599b0550dd10db1fac68ce16a7d3715039cfe8124c5f4f12ba6350b",
+      "records": 24,
+      "first_UTC": "2025-04-02T01:00:00Z",
+      "last_UTC": "2025-04-03T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_003.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "0cfa9055879ea48209e1aa2001f4de661b98121578b4c3dcff8cf779d71021f2",
+      "records": 24,
+      "first_UTC": "2025-04-03T01:00:00Z",
+      "last_UTC": "2025-04-04T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_004.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "0b36f1cb7563145d8af19fddf08e031876356e6eb3f11f7a6218150d75848f3b",
+      "records": 24,
+      "first_UTC": "2025-04-04T01:00:00Z",
+      "last_UTC": "2025-04-05T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_005.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "44815ba31d13c2eeda8062ef9e2821a271b35fa5e6f6b1c870bf7f6909cbe831",
+      "records": 24,
+      "first_UTC": "2025-04-05T01:00:00Z",
+      "last_UTC": "2025-04-06T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_006.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "cc435d05b878b01115e4651b0cc01d649707fb1d3670619874ec0a1f579fc895",
+      "records": 24,
+      "first_UTC": "2025-04-06T01:00:00Z",
+      "last_UTC": "2025-04-07T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_007.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "671b8d0cdb26ae92901176d6c996f8ce6146f4e71d584e6de2b7c3d22926ebb4",
+      "records": 24,
+      "first_UTC": "2025-04-07T01:00:00Z",
+      "last_UTC": "2025-04-08T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_008.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "6a2f68c5fbfa5d1df1494be9b2cd36556a0504cb5f78a9bcd36482f1b232a591",
+      "records": 24,
+      "first_UTC": "2025-04-08T01:00:00Z",
+      "last_UTC": "2025-04-09T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_009.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "d0b907550a742a32160855f2d110a52435ab3e797dc3bef8dbdb04018384aa8f",
+      "records": 24,
+      "first_UTC": "2025-04-09T01:00:00Z",
+      "last_UTC": "2025-04-10T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_010.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "7125a7413b948b7e93be1e6c4720801651a92751a962b7f2b32deec5ad38cd2b",
+      "records": 24,
+      "first_UTC": "2025-04-10T01:00:00Z",
+      "last_UTC": "2025-04-11T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_011.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "b473391094622e454b718f4c2177d9747b2168d3641c525380e47b50aa30e805",
+      "records": 24,
+      "first_UTC": "2025-04-11T01:00:00Z",
+      "last_UTC": "2025-04-12T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_012.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "2187b69b1afc58f994c4a8a3f78a2fc652169fa896e70df8c3da531e316818ae",
+      "records": 24,
+      "first_UTC": "2025-04-12T01:00:00Z",
+      "last_UTC": "2025-04-13T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_013.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "f826c60456573218cf76509db030c91d13fef5ae0772102feae4bad414e39ebb",
+      "records": 24,
+      "first_UTC": "2025-04-13T01:00:00Z",
+      "last_UTC": "2025-04-14T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_014.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "6238a477e0a7b39ddfca8753d3de4b0806d90a28f863850502300d7824b7660f",
+      "records": 24,
+      "first_UTC": "2025-04-14T01:00:00Z",
+      "last_UTC": "2025-04-15T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_015.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "c7eb6a47c97188fcc37bb0e8d073463a7373312d95b98fd25f71341e55ad2def",
+      "records": 24,
+      "first_UTC": "2025-04-15T01:00:00Z",
+      "last_UTC": "2025-04-16T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_016.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "69830790e350acf6c1a90dcddf0c2ff78ef8536c5eed392337b0cd9907d07ada",
+      "records": 24,
+      "first_UTC": "2025-04-16T01:00:00Z",
+      "last_UTC": "2025-04-17T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_017.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "5dee12e8546fa51bcb9db86484b2f544c3b8dd868f75044f343b967de8dce4a3",
+      "records": 24,
+      "first_UTC": "2025-04-17T01:00:00Z",
+      "last_UTC": "2025-04-18T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_018.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "bb273128672eabb8398d3e848908485359d9aa52e7991ffa6a92ddbd89957a20",
+      "records": 24,
+      "first_UTC": "2025-04-18T01:00:00Z",
+      "last_UTC": "2025-04-19T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_019.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "2ec0cd48e6653a36109726a9f8105f8472fbd57a057e2c98ccee7ba4590088ab",
+      "records": 24,
+      "first_UTC": "2025-04-19T01:00:00Z",
+      "last_UTC": "2025-04-20T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_020.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "8d43c67a82b9493c98ed071885959eee13a5e84451ccfb99638c87fe2229dd6d",
+      "records": 24,
+      "first_UTC": "2025-04-20T01:00:00Z",
+      "last_UTC": "2025-04-21T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_021.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "5ec83e24465fde0a33897e13ad2f62c8cc3c42dc555e7d93e07a030c270f587d",
+      "records": 24,
+      "first_UTC": "2025-04-21T01:00:00Z",
+      "last_UTC": "2025-04-22T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_022.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "91d69d0f8acbc35839ff456be5612da8170714404cf475c23a0fd2870f8906c6",
+      "records": 24,
+      "first_UTC": "2025-04-22T01:00:00Z",
+      "last_UTC": "2025-04-23T00:00:00Z"
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "file": "secondary_023.nc",
+      "kind": "secondary",
+      "bytes": 192668804,
+      "sha256": "2598d2442cbc9763111065b9875c1102a590a99b754d5d6bad538f36c4da8c51",
+      "records": 24,
+      "first_UTC": "2025-04-23T01:00:00Z",
+      "last_UTC": "2025-04-24T00:00:00Z"
+    }
+  ],
+  "time_index": [
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T01:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T02:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T03:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T04:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T05:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T06:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T07:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T08:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T09:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T10:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T11:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T12:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T13:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T14:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T15:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T16:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T17:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T18:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T19:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T20:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T21:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T22:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-01T23:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T00:00:00Z",
+      "file": "secondary_001.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T01:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T02:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T03:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T04:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T05:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T06:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T07:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T08:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T09:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T10:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T11:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T12:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T13:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T14:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T15:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T16:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T17:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T18:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T19:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T20:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T21:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T22:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-02T23:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T00:00:00Z",
+      "file": "secondary_002.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T01:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T02:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T03:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T04:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T05:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T06:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T07:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T08:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T09:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T10:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T11:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T12:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T13:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T14:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T15:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T16:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T17:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T18:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T19:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T20:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T21:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T22:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-03T23:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T00:00:00Z",
+      "file": "secondary_003.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T01:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T02:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T03:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T04:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T05:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T06:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T07:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T08:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T09:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T10:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T11:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T12:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T13:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T14:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T15:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T16:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T17:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T18:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T19:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T20:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T21:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T22:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-04T23:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T00:00:00Z",
+      "file": "secondary_004.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T01:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T02:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T03:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T04:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T05:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T06:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T07:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T08:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T09:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T10:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T11:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T12:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T13:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T14:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T15:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T16:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T17:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T18:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T19:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T20:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T21:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T22:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-05T23:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T00:00:00Z",
+      "file": "secondary_005.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T01:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T02:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T03:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T04:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T05:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T06:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T07:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T08:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T09:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T10:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T11:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T12:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T13:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T14:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T15:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T16:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T17:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T18:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T19:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T20:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T21:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T22:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-06T23:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T00:00:00Z",
+      "file": "secondary_006.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T01:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T02:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T03:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T04:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T05:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T06:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T07:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T08:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T09:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T10:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T11:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T12:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T13:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T14:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T15:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T16:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T17:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T18:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T19:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T20:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T21:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T22:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-07T23:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T00:00:00Z",
+      "file": "secondary_007.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T01:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T02:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T03:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T04:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T05:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T06:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T07:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T08:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T09:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T10:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T11:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T12:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T13:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T14:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T15:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T16:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T17:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T18:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T19:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T20:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T21:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T22:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-08T23:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T00:00:00Z",
+      "file": "secondary_008.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T01:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T02:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T03:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T04:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T05:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T06:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T07:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T08:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T09:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T10:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T11:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T12:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T13:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T14:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T15:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T16:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T17:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T18:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T19:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T20:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T21:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T22:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-09T23:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T00:00:00Z",
+      "file": "secondary_009.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T01:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T02:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T03:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T04:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T05:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T06:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T07:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T08:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T09:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T10:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T11:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T12:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T13:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T14:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T15:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T16:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T17:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T18:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T19:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T20:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T21:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T22:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-10T23:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T00:00:00Z",
+      "file": "secondary_010.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T01:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T02:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T03:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T04:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T05:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T06:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T07:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T08:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T09:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T10:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T11:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T12:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T13:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T14:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T15:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T16:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T17:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T18:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T19:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T20:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T21:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T22:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-11T23:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T00:00:00Z",
+      "file": "secondary_011.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T01:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T02:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T03:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T04:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T05:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T06:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T07:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T08:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T09:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T10:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T11:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T12:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T13:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T14:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T15:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T16:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T17:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T18:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T19:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T20:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T21:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T22:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-12T23:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T00:00:00Z",
+      "file": "secondary_012.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T01:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T02:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T03:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T04:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T05:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T06:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T07:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T08:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T09:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T10:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T11:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T12:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T13:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T14:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T15:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T16:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T17:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T18:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T19:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T20:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T21:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T22:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-13T23:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T00:00:00Z",
+      "file": "secondary_013.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T01:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T02:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T03:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T04:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T05:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T06:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T07:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T08:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T09:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T10:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T11:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T12:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T13:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T14:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T15:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T16:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T17:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T18:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T19:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T20:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T21:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T22:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-14T23:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T00:00:00Z",
+      "file": "secondary_014.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T01:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T02:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T03:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T04:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T05:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T06:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T07:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T08:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T09:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T10:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T11:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T12:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T13:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T14:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T15:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T16:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T17:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T18:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T19:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T20:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T21:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T22:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-15T23:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T00:00:00Z",
+      "file": "secondary_015.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T01:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T02:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T03:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T04:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T05:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T06:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T07:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T08:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T09:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T10:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T11:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T12:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T13:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T14:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T15:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T16:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T17:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T18:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T19:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T20:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T21:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T22:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-16T23:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T00:00:00Z",
+      "file": "secondary_016.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T01:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T02:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T03:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T04:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T05:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T06:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T07:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T08:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T09:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T10:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T11:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T12:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T13:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T14:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T15:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T16:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T17:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T18:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T19:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T20:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T21:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T22:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-17T23:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T00:00:00Z",
+      "file": "secondary_017.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T01:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T02:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T03:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T04:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T05:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T06:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T07:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T08:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T09:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T10:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T11:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T12:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T13:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T14:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T15:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T16:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T17:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T18:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T19:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T20:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T21:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T22:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-18T23:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T00:00:00Z",
+      "file": "secondary_018.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T01:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T02:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T03:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T04:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T05:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T06:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T07:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T08:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T09:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T10:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T11:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T12:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T13:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T14:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T15:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T16:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T17:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T18:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T19:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T20:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T21:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T22:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-19T23:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T00:00:00Z",
+      "file": "secondary_019.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T01:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T02:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T03:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T04:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T05:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T06:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T07:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T08:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T09:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T10:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T11:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T12:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T13:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T14:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T15:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T16:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T17:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T18:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T19:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T20:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T21:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T22:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-20T23:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T00:00:00Z",
+      "file": "secondary_020.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T01:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T02:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T03:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T04:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T05:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T06:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T07:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T08:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T09:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T10:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T11:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T12:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T13:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T14:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T15:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T16:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T17:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T18:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T19:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T20:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T21:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T22:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-21T23:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T00:00:00Z",
+      "file": "secondary_021.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T01:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T02:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T03:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T04:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T05:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T06:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T07:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T08:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T09:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T10:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T11:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T12:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T13:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T14:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T15:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T16:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T17:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T18:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T19:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T20:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T21:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T22:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-22T23:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T00:00:00Z",
+      "file": "secondary_022.nc",
+      "record": 23
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T01:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 0
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T02:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 1
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T03:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 2
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T04:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 3
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T05:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 4
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T06:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 5
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T07:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 6
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T08:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 7
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T09:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 8
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T10:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 9
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T11:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 10
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T12:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 11
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T13:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 12
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T14:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 13
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T15:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 14
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T16:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 15
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T17:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 16
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T18:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 17
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T19:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 18
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T20:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 19
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T21:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 20
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T22:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 21
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-23T23:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 22
+    },
+    {
+      "event_id": "disturbed_20250415T15",
+      "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+      "UTC": "2025-04-24T00:00:00Z",
+      "file": "secondary_023.nc",
+      "record": 23
+    }
+  ],
+  "DEN_values_decoded": 0,
+  "scientific_convergence": "NOT_ESTABLISHED",
+  "event_id": "disturbed_20250415T15",
+  "runtime_GPI_max_abs": {
+    "f107d": 5.684341886080802e-14,
+    "f107a": 5.684341886080802e-14,
+    "Kp": 8.881784197001252e-16,
+    "hpower": 4.263256414560601e-14,
+    "ctpoten": 2.842170943040401e-14
+  },
+  "forcing": {
+    "days": 28,
+    "definitive_Kp_bins": 224,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "independent_position_count": 552,
+  "recover_custody_mode": true
+}

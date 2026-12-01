@@ -1,0 +1,102 @@
+{
+  "engineering": "PASS",
+  "independent_science_status": "MODEL_SELECTION_VALIDATION_FRESH_V70",
+  "run_id": "08a9334cb2a14d52bdafc2a2cf1eeff2",
+  "directory": "experiments/thermosphere_trend_residual_v70/data_local/val7",
+  "datetime_start": "2025-04-01T00:00:00Z",
+  "datetime_end": "2025-04-24T00:00:00Z",
+  "final_step": 33120,
+  "rank_progress": [
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 33120,
+      "progress_records": 3312,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "returncode": 0,
+      "receipt_SHA256": "c77be6a89afa1e4a5e005b225309c1d6a16824cc3edb853ffd74ce8593c7cea6",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    },
+    {
+      "rank": 1,
+      "returncode": 0,
+      "receipt_SHA256": "fc0730742cf9b7796f91212c0901903cfc6d9067cd1f1cf84263ea2fca45ae09",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    },
+    {
+      "rank": 2,
+      "returncode": 0,
+      "receipt_SHA256": "d5bfa087a1562b36128407573c1f23b4a54620c9b2d576022e6a984bb28da157",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    },
+    {
+      "rank": 3,
+      "returncode": 0,
+      "receipt_SHA256": "cb4e273b5914b66d4fca40255168f2c65ee1dcbb3902992248fe5f4a66405fae",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691"
+    }
+  ],
+  "parent_exit": 0,
+  "status_sha256": "27909b9221f21897c4858505c6eee717bc406cd82ebb64765c0f4f9a4e6c6e72",
+  "peak_RSS_bytes": 994492416,
+  "CPU_user_s": 12811.793114999999,
+  "CPU_system_s": 1114.1392580000002,
+  "elapsed_s": 3481.6462755538523,
+  "total_workdir_bytes": 4869876533,
+  "native_bytes": 4839215344,
+  "warnings_unique": [],
+  "warning_line_count": 0,
+  "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "input_SHA256": {
+    "input.inp": "d0e07528050b5c8902a3ee0b0ae14a4fffa1b0c24682211946ad52d35249b691",
+    "seed.nc": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi.nc": "b191c19ee673465a71aaf6af26c01cce73548dacab4691c9ede097a2c5bbfd08"
+  },
+  "DEN_values_decoded": 0,
+  "scientific_convergence": "NOT_ESTABLISHED",
+  "event_id": "disturbed_20250415T15",
+  "runtime_GPI_max_abs": {
+    "f107d": 5.684341886080802e-14,
+    "f107a": 5.684341886080802e-14,
+    "Kp": 8.881784197001252e-16,
+    "hpower": 4.263256414560601e-14,
+    "ctpoten": 2.842170943040401e-14
+  },
+  "forcing": {
+    "days": 28,
+    "definitive_Kp_bins": 224,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "independent_position_count": 552,
+  "recover_custody_mode": true,
+  "volumes": 47,
+  "hours": 552,
+  "full_receipt_SHA256": "34e2c708ba0033b8085d467f70f494bd0e0a634d51e895155f1e8c78e9026051"
+}

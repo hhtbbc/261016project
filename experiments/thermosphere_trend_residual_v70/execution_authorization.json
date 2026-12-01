@@ -1,0 +1,46 @@
+{
+  "events": {
+    "VAL7": [
+      "disturbed_20250415T15",
+      "2025-04-01",
+      "2025-04-24",
+      23,
+      7.667
+    ],
+    "VAL8": [
+      "quiet_20241024T09",
+      "2024-10-10",
+      "2024-10-27",
+      17,
+      2.0
+    ]
+  },
+  "MPI": 4,
+  "OMP": 1,
+  "max_production_launches": 2,
+  "debug_limit": 1,
+  "training_limit": 3,
+  "GPU": 0,
+  "production_wall_s": 6000,
+  "RSS_GiB": 4,
+  "raw_output_GiB": 8,
+  "V55": {
+    "GFZ_2021_evidence.json": {
+      "state": "RECEIVED_PENDING_AUTHORITY_REVIEW",
+      "document_id": "V66-user-relayed-GFZ-correspondence",
+      "attachments": []
+    },
+    "ESA_0301_delivery.json": {
+      "state": "NOT_ACQUIRED"
+    },
+    "NCAR_ZG_evidence.json": {
+      "state": "NOT_ACQUIRED"
+    },
+    "SW_OPER_MODA_SC_1B_20210621T000000_20210621T235959_0504.sp3": {
+      "state": "NOT_ACQUIRED"
+    },
+    "SW_OPER_MODA_SC_1B_20220621T000000_20220621T235959_0504.sp3": {
+      "state": "NOT_ACQUIRED"
+    }
+  }
+}

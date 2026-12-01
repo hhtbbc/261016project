@@ -1,0 +1,238 @@
+--- production/pdynamo.F
++++ diagnostic/pdynamo.F
+@@ -339,6 +339,8 @@
+ ! Provide needed field inputs to the dynamo by regridding the fields
+ ! from geo to mag.
+ !
++      use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
++      use init_module,only: iyear,iday,secs
+       use params_module,only: dlev,zpbot_dyn,zibot
+       use cons_module,only: h0,dtr
+       use magfield_module,only: zb,bmod
+@@ -381,6 +383,7 @@
+      |  hal   ! hall conductivity     (lamdas.F)
+ !
+ ! Local:
++      real,pointer :: diag_geo(:,:,:)
+       integer :: i,j,k
+ !
+ ! 3d locals dimensioned mlev0:mlev1 (mlev0 = -2 at 5-deg, -5 at 2.5-deg)
+@@ -424,6 +427,24 @@
+       mlevtop = mlev1+2                  ! 5.0-deg (mlev1=57)
+       if (dlat == 2.5) mlevtop = mlev1+5 ! 2.5-deg (mlev1=63)
+ !
++
++      if (.not.all(ieee_is_finite(zpot))) then
++        do j=lat0,lat1
++          do i=lon0,lon1
++            do k=lev0,lev1
++              if (.not.ieee_is_finite(zpot(k,i,j))) then
++                write(6,*) 'V70_GEO_INPUT',mytid,istep,iyear,iday,
++     |            secs,i,j,k,zpot(k,i,j),
++     |            zpot(max(lev0,k-1),i,j),
++     |            zpot(min(lev1,k+1),i,j),
++     |            lon0,lon1,lat0,lat1
++                flush(6)
++                stop 71
++              endif
++            enddo
++          enddo
++        enddo
++      endif
+ ! First, transfer lev0:lev1 (and all geo i,j) from inputs to xxxdyn:
+       do j=lat0,lat1
+         do i=lon0,lon1
+@@ -556,6 +577,24 @@
+       esmf_3dfields(6) = geo_je1pg
+       esmf_3dfields(7) = geo_je2pg
+ 
++
++      if (.not.all(ieee_is_finite(zpotdyn))) then
++        do j=lat0,lat1
++          do i=lon0,lon1
++            do k=mlev0,mlev1
++              if (.not.ieee_is_finite(zpotdyn(k,i,j))) then
++                write(6,*) 'V70_BEFORE_GEO_PACK',mytid,istep,iyear,iday,
++     |            secs,i,j,k,zpotdyn(k,i,j),
++     |            zpotdyn(max(mlev0,k-1),i,j),
++     |            zpotdyn(min(mlev1,k+1),i,j),
++     |            lon0,lon1,lat0,lat1
++                flush(6)
++                stop 71
++              endif
++            enddo
++          enddo
++        enddo
++      endif
+       call esmf_set3d_geo(esmf_3dfields,fnames,
+      |  f3d,7,mlev0,mlev1,lon0,lon1,lat0,lat1)
+ 
+@@ -638,7 +677,32 @@
+ ! Regrid 3d geo fields to mag grid: 
+       call esmf_regrid(geo_ped  ,mag_ped,  'geo2mag',3)
+       call esmf_regrid(geo_hal  ,mag_hal,  'geo2mag',3)
++      call esmf_get_3dfield(geo_zpot,diag_geo,"ZPOT")
++      if (.not.all(ieee_is_finite(diag_geo))) then
++        write(6,*) 'V70_GEO_PACK',mytid,istep,iyear,iday,secs
++        flush(6)
++        stop 71
++      endif
+       call esmf_regrid(geo_zpot ,mag_zpot, 'geo2mag',3)
++      call esmf_get_3dfield(mag_zpot,zpot_mag,"ZPOT")
++
++      if (.not.all(ieee_is_finite(zpot_mag))) then
++        do k=mlev0,mlev1
++          do j=mlat0,mlat1
++            do i=mlon0,mlon1
++              if (.not.ieee_is_finite(zpot_mag(i,j,k))) then
++                write(6,*) 'V70_AFTER_ESMF_SMM',mytid,istep,iyear,iday,
++     |            secs,i,j,k,zpot_mag(i,j,k),
++     |            zpot_mag(i,j,max(mlev0,k-1)),
++     |            zpot_mag(i,j,min(mlev1,k+1)),mlon0,mlon1,mlat0,mlat1
++                flush(6)
++                stop 71
++              endif
++            enddo
++          enddo
++        enddo
++      endif
++
+       call esmf_regrid(geo_adotv1 ,mag_adotv1, 'geo2mag',3)
+       call esmf_regrid(geo_adotv2 ,mag_adotv2, 'geo2mag',3)
+       call esmf_regrid(geo_je1pg  ,mag_je1pg,  'geo2mag',3)
+@@ -665,6 +729,24 @@
+       call esmf_get_3dfield(mag_ped   ,ped_mag,   "PED     ")
+       call esmf_get_3dfield(mag_hal   ,hal_mag,   "HAL     ")
+       call esmf_get_3dfield(mag_zpot  ,zpot_mag,  "ZPOT    ")
++
++      if (.not.all(ieee_is_finite(zpot_mag))) then
++        do k=mlev0,mlev1
++          do j=mlat0,mlat1
++            do i=mlon0,mlon1
++              if (.not.ieee_is_finite(zpot_mag(i,j,k))) then
++                write(6,*) 'V70_MAG_POINTER',mytid,istep,iyear,iday,
++     |            secs,i,j,k,zpot_mag(i,j,k),
++     |            zpot_mag(i,j,max(mlev0,k-1)),
++     |            zpot_mag(i,j,min(mlev1,k+1)),mlon0,mlon1,mlat0,mlat1
++                flush(6)
++                stop 71
++              endif
++            enddo
++          enddo
++        enddo
++      endif
++
+       call esmf_get_3dfield(mag_adotv1,adotv1_mag,"ADOTV1  ")
+       call esmf_get_3dfield(mag_adotv2,adotv2_mag,"ADOTV2  ")
+       call esmf_get_3dfield(mag_je1pg ,je1pg_mag, "JE1PG   ")
+@@ -2037,6 +2119,9 @@
+ ! to geographic grid (sub pefield), and calculation of ion drifts 
+ ! by sub ionvel.
+ !
++      use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
++      use init_module,only: istep,iyear,iday,secs
++      use mpi_module,only: mytid
+       use cons_module,only: ylatm,h0,re,pi_dyn,table,dlatm,dlonm,rcos0s,
+      |  r0,dt1dts,dt0dts
+       use mpi_module,only: mp_mageq_jpm3,mp_magpole_2d,mp_mag_jslot,
+@@ -2046,6 +2131,7 @@
+ ! Local:
+       real,parameter :: eps = 1.e-10, unitvm(nmlon)=1.
+       integer,parameter :: mxneed=nmlat+2
++      real :: diag_ratio,diag_acos
+       integer :: i,j,k,n,mlon00,mlon11,mlat00,mlat11
+       real :: csth0,cosltm,sinltm,sym,pi,phims,phimn,siniq
+       real,dimension(nmlonp1) :: thetam,pslot,qslot
+@@ -2277,6 +2363,11 @@
+ !
+ ! Determine latitudes needed for interpolation that fall
+ ! outside a task's latitudinal subdomain: 
++      if (istep.ge.20610) then
++        write(6,*) 'V69_DEBUG_OBSERVATION_LIMIT',mytid,istep
++        flush(6)
++        stop 70
++      endif
+       njneed = 0    ! number of unique latitudes needed
+       jneed(:) = -1 ! j-indices of needed latitudes
+       do k=mlev0,mlev1
+@@ -2295,13 +2386,40 @@
+ !    |        ' thetam(i)=',e12.4)") i,j,k,zpotm3d(i,j,mlev0),
+ !    |        zpotm3d(i,j,k),thetam(i)
+ 
++            diag_ratio=thetam(i)
++            diag_acos=-huge(diag_acos)
++            if (diag_ratio.ge.0. .and.
++     |          ieee_is_finite(diag_ratio)) then
++              diag_acos=sqrt(diag_ratio)*cosltm*(1.-eps)
++            endif
++            if (.not.ieee_is_finite(diag_ratio).or.diag_ratio.lt.0.
++     |          .or..not.ieee_is_finite(diag_acos).or.
++     |          abs(diag_acos).gt.1.) then
++              write(6,*) 'V69_INVALID_ACOS',mytid,istep,iyear,iday,
++     |          secs,i,j,k,diag_ratio,diag_acos,cosltm,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(diag_ratio),ieee_is_finite(diag_acos),
++     |          mlon0,mlon1,mlat0,mlat1,lbound(table),ubound(table)
++              flush(6)
++              stop 69
++            endif
+             thetam(i) = acos(sqrt(thetam(i))*cosltm*(1.-eps))
+ 
+ !           write(6,"('pthreed: i=',i4,' j=',i4,' k=',i4,' cosltm=',
+ !    |        e12.4,' thetam(i)=',e12.4)") i,j,k,cosltm,thetam(i)
+ 
+             pslot(i) = thetam(i)*180./pi+1.
+-            islot(i) = pslot(i)
++            islot(i) = pslot(i) 
++            if (islot(i).lt.lbound(table,1).or.
++     |          islot(i).ge.ubound(table,1)) then
++              write(6,*) 'V69_INVALID_ISLOT',mytid,istep,iyear,iday,
++     |          secs,i,j,k,islot(i),islot(i)+1,lbound(table),
++     |          ubound(table),pslot(i),thetam(i),diag_acos,diag_ratio,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(thetam(i)),mlon0,mlon1,mlat0,mlat1
++              flush(6)
++              stop 69
++            endif
+             pslot(i) = pslot(i)-float(islot(i))
+ 
+             thetam(i) = ((1.-pslot(i))*table(islot(i),2)+pslot(i)*
+@@ -2367,10 +2485,37 @@
+             siniq = 2.*sinltm/sqrt(4.-3.*cosltm**2)
+ 
+             thetam(i)=(re+zpotm3d(i,j,mlev0))/(re+zpotm3d(i,j,k))
++            diag_ratio=thetam(i)
++            diag_acos=-huge(diag_acos)
++            if (diag_ratio.ge.0. .and.
++     |          ieee_is_finite(diag_ratio)) then
++              diag_acos=sqrt(diag_ratio)*cosltm*(1.-eps)
++            endif
++            if (.not.ieee_is_finite(diag_ratio).or.diag_ratio.lt.0.
++     |          .or..not.ieee_is_finite(diag_acos).or.
++     |          abs(diag_acos).gt.1.) then
++              write(6,*) 'V69_INVALID_ACOS',mytid,istep,iyear,iday,
++     |          secs,i,j,k,diag_ratio,diag_acos,cosltm,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(diag_ratio),ieee_is_finite(diag_acos),
++     |          mlon0,mlon1,mlat0,mlat1,lbound(table),ubound(table)
++              flush(6)
++              stop 69
++            endif
+             thetam(i) = acos(sqrt(thetam(i))*cosltm*(1.-eps))
+ 
+             pslot(i) = thetam(i)*180./pi+1.
+-            islot(i) = pslot(i)
++            islot(i) = pslot(i) 
++            if (islot(i).lt.lbound(table,1).or.
++     |          islot(i).ge.ubound(table,1)) then
++              write(6,*) 'V69_INVALID_ISLOT',mytid,istep,iyear,iday,
++     |          secs,i,j,k,islot(i),islot(i)+1,lbound(table),
++     |          ubound(table),pslot(i),thetam(i),diag_acos,diag_ratio,
++     |          zpotm3d(i,j,mlev0),zpotm3d(i,j,k),re,
++     |          ieee_is_finite(thetam(i)),mlon0,mlon1,mlat0,mlat1
++              flush(6)
++              stop 69
++            endif
+             pslot(i) = pslot(i)-float(islot(i))
+ 
+             thetam(i) = ((1.-pslot(i))*table(islot(i),2)+pslot(i)*

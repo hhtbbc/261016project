@@ -928,3 +928,10 @@ B2/junsol 工程 PASS，33,120 步。2021-06-21 00Z 原生 DEN 相对 P95 0.0244
 V69 五项授权实验均取得实际收据。VAL5/VAL6/B1 工程通过。六次 CPU CNN 各 200 步，12 方法、324 预测、27 目标完成冻结评价。对齐在两个事件 +1h 各降低约 1% log RMSE，均败于零参数阻尼趋势，底层退化超过门槛，候选未准入。最终测试保持锁定。调试复现于 2025-11-12 06:22Z 第 20,542 步在 rank 2/3 捕获 zpotm3d 第二层 NaN，上游 NaN 首发点未定位。原生产 ELF 不变。
 
 2021 夏季四个组合按 79 时次对照。B 完整与有限密度双初态均 FAIL，475 km 末期正趋势仍在，组分 O1/O2/N2 仍有失败。A/B 交互对目标日密度远小于初态变化。原始 GFZ 缺测、V37、ESA、ZG、Restart、DART 和真实轨道门禁不变。见 reports/THERMOSPHERE_LOCAL_TIME_ALIGNED_RESIDUAL_V69.md、reports/THERMOSPHERE_VAL4_NUMERICAL_FAULT_DIAGNOSIS_V69.md、reports/THERMOSPHERE_SUMMER_2021_FACTORIAL_SENSITIVITY_V69.md。
+
+
+## 2026-12-01 V70 地方时阻尼趋势与地理位势高度追踪
+
+V70 完成两组生产、三个训练和锁定评分。VAL7/VAL8 分别验收 33,120/24,480 步，11 法、495 场和 45 个目标。TrendResidual +1h 相对冻结趋势在强扰动改善约 0.019%，静稳恶化 1.289%，两事件底部接口严重退化，候选未准入。VAL7 父目录权限修复只重做验收。VAL4 调试在第 20,542 步确认地理位势高度进入 `dynamo_inputs` 前已非有限，上游具体算术产生点待定位。
+
+300 个截点均有完整 GFZ Kp / ap 24 小时历史桶，档案缺逐桶发布时间，标记 `RETROSPECTIVE_ONLY_AVAILABILITY_UNVERIFIED`。2021 夏季 FAIL、V37、ESA、外部 ZG、Restart、DART、Swarm 及真实轨道门禁保持。三份 V70 报告分别记录趋势残差、VAL4 和历史地磁特征证据。

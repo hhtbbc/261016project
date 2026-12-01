@@ -1,0 +1,84 @@
+{
+  "run_id": "16b523f01c48404d9732ac3fdb6bebc8",
+  "earliest_observed": {
+    "stage": "GEO_INPUT",
+    "rank": 2,
+    "step": 20542,
+    "UTC": "2025-11-12T06:22:00+00:00",
+    "raw": "V70_GEO_INPUT           2       20542        2025         316   22920.000000000000                1          31           2                       NaN   9649949.5451139472                            NaN           1          38          19          36",
+    "model_indices": [
+      1,
+      31,
+      2
+    ],
+    "height_cm": "NaN",
+    "below_above_cm": [
+      "9649949.5451139472",
+      "NaN"
+    ],
+    "owned_lon_lat_bounds": [
+      1,
+      38,
+      19,
+      36
+    ]
+  },
+  "diagnostic_hits": [
+    {
+      "stage": "GEO_INPUT",
+      "rank": 2,
+      "step": 20542,
+      "UTC": "2025-11-12T06:22:00+00:00",
+      "raw": "V70_GEO_INPUT           2       20542        2025         316   22920.000000000000                1          31           2                       NaN   9649949.5451139472                            NaN           1          38          19          36",
+      "model_indices": [
+        1,
+        31,
+        2
+      ],
+      "height_cm": "NaN",
+      "below_above_cm": [
+        "9649949.5451139472",
+        "NaN"
+      ],
+      "owned_lon_lat_bounds": [
+        1,
+        38,
+        19,
+        36
+      ]
+    },
+    {
+      "stage": "GEO_INPUT",
+      "rank": 3,
+      "step": 20542,
+      "UTC": "2025-11-12T06:22:00+00:00",
+      "raw": "V70_GEO_INPUT           3       20542        2025         316   22920.000000000000               39          31           2                       NaN   9623743.6829346307                            NaN          39          76          19          36",
+      "model_indices": [
+        39,
+        31,
+        2
+      ],
+      "height_cm": "NaN",
+      "below_above_cm": [
+        "9623743.6829346307",
+        "NaN"
+      ],
+      "owned_lon_lat_bounds": [
+        39,
+        76,
+        19,
+        36
+      ]
+    }
+  ],
+  "rank_logs_SHA256": {
+    "rank_000.log": "202bcf05bd5819f37e4d6914e9da9e5423d6c7e58e55ab0efd26e7ab25d87a9f",
+    "rank_001.log": "fdf16920686335b1f8865a6b9c371332d25ffb12a21b58f3469714245f39b6d2",
+    "rank_002.log": "9897c37e82ac75b87d9842d3c3b38d9d0df3dc669adf28158000f274dca70d11",
+    "rank_003.log": "fc7941a2136b448e476a7cab37b4740752f8318b0766e1d4d1dba1c585b891fb"
+  },
+  "observed_stage": "Geographic geopotential already nonfinite at entry to dynamo_inputs",
+  "only_height_diagnostics": true,
+  "DEN_decodes": 0,
+  "production_unchanged": true
+}

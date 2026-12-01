@@ -1,0 +1,28 @@
+{
+  "C_vs_PyTorch_max_abs_log": {
+    "ALIGNED_42": 1.890306487728477e-16,
+    "ALIGNED_43": 6.661338147750939e-16,
+    "ALIGNED_44": 1.734723475976807e-16,
+    "TREND_42": 5.471751524099844e-15,
+    "TREND_43": 5.43315392675936e-15,
+    "TREND_44": 5.459174778899012e-15
+  },
+  "ordering": [
+    "Persistence",
+    "LogLinear",
+    "LocalTimePersistence",
+    "DailyPersistence",
+    "LT-AlignedDampedTrend",
+    "ALIGNED_42",
+    "ALIGNED_43",
+    "ALIGNED_44",
+    "TREND_42",
+    "TREND_43",
+    "TREND_44"
+  ],
+  "baseline_matches_V69_C": true,
+  "synthetic_energy_rows": 1188,
+  "max_error": 6.258557040672574e-17,
+  "JSON_roundtrip": true,
+  "real_target_reads": 0
+}

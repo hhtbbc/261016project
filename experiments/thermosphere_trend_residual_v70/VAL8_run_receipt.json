@@ -1,0 +1,103 @@
+{
+  "engineering": "PASS",
+  "independent_science_status": "MODEL_SELECTION_VALIDATION_FRESH_V70",
+  "run_id": "64ec0106dc044839a06adc00caa29d69",
+  "directory": "experiments/thermosphere_trend_residual_v70/data_local/val8",
+  "datetime_start": "2024-10-10T00:00:00Z",
+  "datetime_end": "2024-10-27T00:00:00Z",
+  "final_step": 24480,
+  "rank_progress": [
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    },
+    {
+      "final_step": 24480,
+      "progress_records": 2448,
+      "logging_stride": 10,
+      "limit": "Progress + independent warm iter/time checks; no synthetic logs substitute for actual process receipts"
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "returncode": 0,
+      "receipt_SHA256": "93362a0487f841342d45ffead84509d74de2b245aebb537130cf0994a0d75e05",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "dedbb4e45ef5a433ec9891ffe7800059bad92222211d69a2bdb20331589c1298"
+    },
+    {
+      "rank": 1,
+      "returncode": 0,
+      "receipt_SHA256": "286032493655251b0e5ce9f4e4961c396232bf4d8491690040895cc18296ef43",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "dedbb4e45ef5a433ec9891ffe7800059bad92222211d69a2bdb20331589c1298"
+    },
+    {
+      "rank": 2,
+      "returncode": 0,
+      "receipt_SHA256": "31df274d344924be0db48be4369f675a8b0b4e93b61660b6f7dbf248bc27aaa8",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "dedbb4e45ef5a433ec9891ffe7800059bad92222211d69a2bdb20331589c1298"
+    },
+    {
+      "rank": 3,
+      "returncode": 0,
+      "receipt_SHA256": "e68a4f1ace31a80a139df3040450168415b757c5593aa984824bc9a0b0301307",
+      "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+      "input_SHA256": "dedbb4e45ef5a433ec9891ffe7800059bad92222211d69a2bdb20331589c1298"
+    }
+  ],
+  "parent_exit": 0,
+  "status_sha256": "8a6dbf3423e49d86122c9b1a4522a61c646d890d90762b2b5297aa5057e1581c",
+  "peak_RSS_bytes": 976166912,
+  "CPU_user_s": 9585.825903,
+  "CPU_system_s": 883.1864899999999,
+  "elapsed_s": 2617.4368955753744,
+  "total_workdir_bytes": 3608543873,
+  "native_bytes": 3581244444,
+  "warnings_unique": [],
+  "warning_line_count": 0,
+  "model_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "input_SHA256": {
+    "input.inp": "dedbb4e45ef5a433ec9891ffe7800059bad92222211d69a2bdb20331589c1298",
+    "seed.nc": "a710e39b9b992cab55b839e1ab11298305e02d0205135efa5a93254cb30fd4e7",
+    "gpi.nc": "0e0437d40e5da7e64d6ceeaf7fae335ba8fb3a130f6b158f58bff559f960af90"
+  },
+  "DEN_values_decoded": 0,
+  "scientific_convergence": "NOT_ESTABLISHED",
+  "launch_UTC": "2026-12-01T02:21:02.560204Z",
+  "exit_UTC": "2026-12-01T03:04:40.163838Z",
+  "runtime_GPI_max_abs": {
+    "f107d": 5.684341886080802e-14,
+    "f107a": 8.526512829121202e-14,
+    "Kp": 1.7763568394002505e-15,
+    "hpower": 1.4210854715202004e-13,
+    "ctpoten": 5.684341886080802e-14
+  },
+  "forcing": {
+    "days": 22,
+    "definitive_Kp_bins": 176,
+    "observed_F107_center_days": 81,
+    "adjusted_flux_used": false
+  },
+  "event_id": "quiet_20241024T09",
+  "independent_position_count": 408,
+  "volumes": 35,
+  "hours": 408,
+  "full_receipt_SHA256": "097588b91907372d0ccf035fca18b8ef613bdbac0428545af94124c45d137d21"
+}
