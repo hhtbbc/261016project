@@ -940,3 +940,8 @@ V70 完成两组生产、三个训练和锁定评分。VAL7/VAL8 分别验收 33
 ## 2026-12-01 V71 VAL4 高度首次 NaN
 
 唯一 DEBUG_ONLY 冷启动在原 06:22Z、步 20542 复现。rank 2/3 的 `addiag` 输入 TN/O1/O2/HE 已为 NaN，下边界仍有限；原高度累加语句在 k=1 写入首个非有限 Z(2)，早于故障 rank 本步极区和 halo 调用。前序 345 组真实 owner/ghost 交换后差为零，TN/组分更上游的首发语句尚未判定。生产 ELF 不变，无 DEN、训练或生产复跑。入口 reports/THERMOSPHERE_VAL4_FIRST_NAN_ROOT_CAUSE_V71.md。
+
+
+## 2026-12-01 V72 VAL4 状态首次非有限值
+
+完成唯一 DEBUG_ONLY 冷启动。20541 步、06:21Z、rank 2 (34,31,27) 的 `qji_tn` 已为 NaN，`dt.F:173` 将其传入总加热，保护在第 204 行后、故障点新 TN 写入及本步周期/槽位轮换前停止。345 组是 V71 的 Z 对照，V72 为 348 组 TN/组分实际通信对照，发送与接收差均 0；464 项轮换保持相同物理槽和值。已定位温度方程污染路径，四状态首次 NaN 写入以及 qji_tn 首发算术仍未观测。生产 ELF、V70/V71 和所有科研门禁保持。入口 reports/THERMOSPHERE_VAL4_INPUT_FIRST_NAN_V72.md。

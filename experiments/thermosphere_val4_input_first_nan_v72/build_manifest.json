@@ -1,0 +1,88 @@
+{
+  "baseline": "804e1512a40361b620231a6673e0c55e3ff418be",
+  "V71_SHA256": {
+    "experiments/thermosphere_val4_first_nan_v71/publication_SHA256.json": "4162580bf08e22a8b81e14bf9622c786b37622cfd00ecc803341d60a33265f20",
+    "scripts/trace_val4_v71.py": "361aae58d0d0cd0d913ec0a9251c19068fc78f9daf134eb05b9d8298d3231cb1",
+    "scripts/analyze_val4_v71.py": "62166949d31ab1af6d178ff65627f8635294b2cce377d3b4c41c15249022c295",
+    "reports/THERMOSPHERE_VAL4_FIRST_NAN_ROOT_CAUSE_V71.md": "750d519588cdfd384e6a79e61fa81303889660512009bd2f2983284cf80a730e",
+    "experiments/thermosphere_val4_first_nan_v71/build_manifest.json": "d98666fc288d7d2afb991abe4746dcb1c65021f2c7354c574a711db851d0f9cf",
+    "experiments/thermosphere_val4_first_nan_v71/columns.csv": "d2c8cbe5fef32046c061758e54e88c79898b16daa5b25737d4ec9bcaa938ff8a",
+    "experiments/thermosphere_val4_first_nan_v71/diagnostic_source.diff": "40e74be3c151d90432ba96d080f2e6c9fa405b0afcdfc72a622e75222ed8077e",
+    "experiments/thermosphere_val4_first_nan_v71/execution_claim.json": "771ddf3150cded74374d49f0a343597b349e1de4ac8087e07c27bd967427a16d",
+    "experiments/thermosphere_val4_first_nan_v71/figures/halo_exchange.png": "0e49c14f8a4d83962eb60f10cefd98186eb266802ba31de6222ac70449d539fe",
+    "experiments/thermosphere_val4_first_nan_v71/figures/rank_fault_locations.png": "6b4ed9769284c50a79307587c07d5b35c765fad7837201f1fab68bf0fc3a6b6c",
+    "experiments/thermosphere_val4_first_nan_v71/figures/vertical_profiles.png": "f3d5e41875591934eebca303ab775755620688beb736a36429089fd73f31db14",
+    "experiments/thermosphere_val4_first_nan_v71/first_nan_evidence.json": "4598b9bdcd68a947ad83a8106555d8b5207f01ff05976c35c656311345084d45",
+    "experiments/thermosphere_val4_first_nan_v71/grid.csv": "d4ec6a84e868d9618236009febf59564f786a9d15300d66469d86ac8a9946349",
+    "experiments/thermosphere_val4_first_nan_v71/inputs.csv": "b1ab14a9b194c81dd2e4b2415a7a4099d292e4b5e5bcc99f96117d7ebe1704f8",
+    "experiments/thermosphere_val4_first_nan_v71/layers.csv": "243612744214e23486cf16152d92e60ff45a051862d98f0acc19373d7a735997",
+    "experiments/thermosphere_val4_first_nan_v71/owner_ghost.csv": "f16caf7c879a13f66eca9186fe62ad2d7818d0a018eb8348afc20eeec82eaa98",
+    "experiments/thermosphere_val4_first_nan_v71/polar.csv": "2cfeb821a39aacb62d230b0ae8b1cb3e56180e7c31cea76e62d0daabbf6ef053",
+    "experiments/thermosphere_val4_first_nan_v71/run_receipt.json": "815cd4f1274ef1c371f53a8ae99be4febbc1376e2ccb19bd88119b90b58ee7a3",
+    "experiments/thermosphere_val4_first_nan_v71/stages.csv": "0877f68ca15b2109fa2d311a85e8ec35c669148efcd00e9170c02d807b9bdf37"
+  },
+  "sources": {
+    "advance.F": "e8916693bfc712eb7bfe6612bc0272c8aa0ca0b67f45fcf10db51937cc6fa393",
+    "dynamics.F": "1823849bbdf3a5ff97e20276b5187518edc69fd6b857045ba372992cdb6ba3c1",
+    "fields.F": "3182f3c4993ee8252f3168bfe4a0fa8a4f04d1f4f2c9f8bfaf60cd92e5598004",
+    "mpi.F": "062513acd45b3aa3d3bf6593839f6d9f317aa7b5bfaf304be0dca4076b7ce3ca",
+    "advec.F": "751ffe61e34d2535b67d501df2592e220ffd7642132f3f776f3295165f0d577c",
+    "comp.F": "93235f1b619b38dacd837d5897b83c47881a1566c247a260aad6168cb0718e3f",
+    "comp_o2o.F": "2d457e512f4446201ea63fada51c589a50282f26f965a82a2556febdb65cd425",
+    "hdif.F": "3f0a2f81c18e97e893e36fd2aca8aa253397a7692e0fb04bc879d4c1920ebab1",
+    "smooth.F": "eb14e07514493672f455a6b831d7c0830329c8487a92a1659a754af30f8c1d28",
+    "dt.F": "96268596120ce4164f666899c0387dd9676df51adadd156eb8ae76b5fb8312eb",
+    "trsolv.F": "d63a195eb313fe22201ce52203991028babc10cd11a8f162ecde6f7f557c6f2a",
+    "lbc.F": "bc597c256683f89c30d697303719ece761600923814a3b80640b4821da4b04b5",
+    "filter.F": "7cb7f4b9b28bfc08213584f6b654460ae160a3b80517e89c7b7d532c4880756f",
+    "addiag.F": "0ad6c5cd0fa1058f10de0da6b156f5e466022a722f700ebf124f8efc4ac4e3e4",
+    "pdynamo.F": "c22482d82ed74caeae4ba0b35d02a6cff1adbfabe2942ce30452c01ae8da0014"
+  },
+  "original_objects": {
+    "advance.F": "d05133c4c7a9eede97cffd87794fb50c81ee486cfc988e8cf11568bcf8ae518e",
+    "dynamics.F": "4795842fed438f71e7cf93a2be0da17b0b4275fec7baf014785db088880e0073",
+    "fields.F": "4fd485086eaffebf2bdd3eba75a2aa135bcaf91ffcc64215047f83f5ceb9612d",
+    "mpi.F": "ba19f063750c1494faeea03ce240c8cc4364390a3d1faf709d4ca8fe3f046f16",
+    "advec.F": "56b10e556346493dbb0da2b172b9e68aee84e402a56a7234e4a6a65d32bd1657",
+    "comp.F": "9cab6c5b26adab04a8fe40ceb1a88e5002ca2a8554bdaa4d78fa91fd826cce1f",
+    "comp_o2o.F": "3bed7520451e7d2c3b74cf98d365b0bffcb996b5cb7a993e24fb3d1cf20c737b",
+    "hdif.F": "052e494278e43e7791ebb49046c61c0b7a9f36a441812d7602f23ab3fef49d4a",
+    "smooth.F": "de6af2b44a6bd101b824aaacbee0ada1a9017ad7e27941f56c780c0e5a4ec91d",
+    "dt.F": "2ebc0b7702f8ba9983f3f8c4a9367ce415c850c39a5117ff2c82df4c405f6261",
+    "trsolv.F": "24235eee19206769833d8e3e567af1fcfeb428395a29782772aeb8a210eafdfc",
+    "lbc.F": "a69a0fff0f7f9b49eb14e3b8c197e5f75a8aad737c36213d9b155dcd90855fe8",
+    "filter.F": "b03315dcb749d9bfdc18ba104db879af662c75c8c61420281e2aa09f7d101f8a",
+    "addiag.F": "085606e1a1a440db01e94d29e77fb8969df7d40265e176516ac2e161da02bfe3",
+    "pdynamo.F": "1d5d0578b4fa0eb6ba450afe95f31747ba72aab109a28aebd945f71457d242a3"
+  },
+  "build_inputs_SHA256": {
+    "Makefile": "08a70a47e7793bba73a9ead5d26fa997718c14d0599ea9488e28dd2339fc51cc",
+    "Make.env": "4c7ce67f7c7052fc1ba5862cc43155eadfa5c62f59895d8046de21c9c15708a5",
+    "Make.workspace": "d1e14765c13897bdfa4b783717ab77618821a8c31f67ec4ee063f58c9391c936",
+    "Srcfiles": "8a7a7d15c7f5bd5d491b7e5542c9e3e12e12b2791257ef58d2ee31e788e5127a"
+  },
+  "commands": [
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o addiag.o addiag.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o advance.o advance.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -c -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include pdynamo.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o dynamics.o dynamics.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o dt.o dt.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o comp.o comp.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -fdefault-real-8 -fno-range-check -I. -I/workspace/data/20261016/third_party/TIEGCM2.0/src -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/mod -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -I/workspace/data/20261016/.envs/tiegcm/include -O2  -DLINUX -DMPI  -c -o trsolv.o trsolv.F",
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort -o tiegcm2.0 addfld.o addiag.o advance.o advec.o allocdata.o amie.o amieoutput.o apex.o aurora.o bgrd_data.o chapman.o chemrates.o cism_adhoc.o cism_coupling.o cism_intercomm.o colath.o comp.o comp_ar.o comp_n2d.o comp_n4s.o comp_no.o comp_o2o.o cons.o cpktkm.o ctmt.o current.o diags.o dispose.o divrg.o dt.o duv.o dynamics.o dyndiag.o elden.o esmf.o fft9.o fields.o filter.o getapex.o getfile.o gpi.o gswm.o hdif.o he_coef0_dres.o he_coef1_dres.o he_coefs_sres.o heelis.o hist.o imf.o init.o input.o input_read.o ionvel.o lamdas.o laplacian.o lbc.o lsqdsq.o magfield.o magpres_g.o minor.o mk_polelat.o mkhvols.o mpi.o mud.o mudcom.o mudmod.o muh2cr.o nchist.o newton.o numfiles.o oplus.o output.o params.o pdynamo.o qinite.o qjion.o qjnno.o qjoule.o qrj.o rdsource.o rgrd1.o rgrd2.o rgrd3.o saber_tidi.o settei.o smooth.o soldata.o sphpac.o swdot.o tgcm.o timing.o timing_mpi.o trsolv.o util.o vtsetup.o wei05sc.o wrhist.o -lnetcdff -L/workspace/data/20261016/.envs/tiegcm/lib -lnetcdf  -L /workspace/data/20261016/.envs/tiegcm/lib -lesmf -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib -Wl,-rpath-link,/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/lib -m64 -mcmodel=small -pthread -Wl,--no-as-needed -fopenmp -L/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/lib -L/workspace/data/20261016/.envs/tiegcm/bin/../lib/gcc/x86_64-conda-linux-gnu/13.3.0/ -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib  -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/lib -Wl,-rpath,/workspace/data/20261016/.envs/tiegcm/bin/../lib/gcc/x86_64-conda-linux-gnu/13.3.0/ -lesmf  -lrt -lstdc++ -ldl -lnetcdff -lnetcdf -lpioc"
+  ],
+  "production_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "debug_SHA256": "e77bb43e7f861e8f6e36a40b0aace49fb662e7e127a77fe4a8398667f994d8ee",
+  "diff_SHA256": "c96c8403fc02f296867c4e12b0ab309817763e0446bfe606c1de3d84a4825f0e",
+  "synthetic_finite_nonfinite_test": "PASS",
+  "compiler": "GNU Fortran (conda-forge gcc 12.4.0-2) 12.4.0",
+  "MPI": "mpirun (Open MPI) 5.0.8",
+  "source_windows": {
+    "advance": [
+      20540,
+      20541,
+      20542
+    ],
+    "V71_retained": 20519
+  }
+}

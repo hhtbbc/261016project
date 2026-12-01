@@ -1,0 +1,431 @@
+--- reference/addiag.F
++++ diagnostic/addiag.F
+@@ -375,3 +375,75 @@
+       enddo
+       flush(6)
+       end subroutine v71_zstage
++
++      subroutine v72_state(stage,p,c,check,mask)
++      use fields_module,only: tn,o1,o2,he,tn_nm,o1_nm,o2_nm,he_nm
++      use mpi_module,only: mytid,lon0,lon1,lat0,lat1
++      use init_module,only: istep,iyear,iday,secs
++      use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
++      implicit none
++      character(*),intent(in) :: stage
++      integer,intent(in) :: p,c,check,mask
++      integer :: i,j,k,s,v
++      real :: a(4),an(4),n2d
++      logical :: tracked,owned,scan
++      if (istep.lt.20540.or.istep.gt.20542) return
++      write(6,*) 'V72_STAGE ',stage,mytid,istep,iyear,iday,secs,
++     |  p,c,check,mask,lon0,lon1,lat0,lat1
++      do s=1,2
++        do j=max(lat0-2,29),min(lat1+2,33)
++          do i=max(lon0-2,1),min(lon1+2,76)
++            owned=i.ge.lon0.and.i.le.lon1.and.
++     |            j.ge.lat0.and.j.le.lat1
++            tracked=j.eq.31.and.(i.eq.1.or.i.eq.39.or.i.eq.73)
++            scan=check.eq.s.and.owned.and.
++     |            (i.ge.3.and.i.le.74.or.mask.eq.7)
++            if (.not.(scan.or.tracked)) cycle
++            do k=1,ubound(tn,1)
++              a=(/tn(k,i,j,s),o1(k,i,j,s),o2(k,i,j,s),he(k,i,j,s)/)
++              an=(/tn_nm(k,i,j,s),o1_nm(k,i,j,s),o2_nm(k,i,j,s),
++     |             he_nm(k,i,j,s)/)
++              n2d=1.-a(3)-a(2)-a(4)
++              if (tracked.or.(scan.and.any(.not.ieee_is_finite(a))))
++     |          write(6,*) 'V72_STATE ',stage,mytid,istep,i,j,k,s,
++     |            owned,a,n2d,an,ieee_is_finite(a)
++              if (.not.scan) cycle
++              do v=1,4
++                if (v.eq.1.and.mask.eq.2) cycle
++                if (v.gt.1.and.mask.eq.1) cycle
++                if (.not.ieee_is_finite(a(v))) then
++                  write(6,*) 'V72_STOP_STATE ',stage,mytid,
++     |              istep,iyear,iday,secs,i,j,k,s,v,a
++                  flush(6)
++                  stop 72
++                endif
++              enddo
++            enddo
++          enddo
++        enddo
++      enddo
++      flush(6)
++      end subroutine v72_state
++
++      subroutine v72_aux(stage,i,j,k,value,vals)
++      use fields_module,only: itp,itc
++      use mpi_module,only: mytid
++      use init_module,only: istep,iyear,iday,secs
++      use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
++      implicit none
++      character(*),intent(in) :: stage
++      integer,intent(in) :: i,j,k
++      real,intent(in) :: value,vals(8)
++      if (istep.lt.20540.or.istep.gt.20542) return
++      if (i.lt.3.or.i.gt.74.or.j.lt.29.or.j.gt.33) return
++      if (j.eq.31.and.(i.eq.39.or.i.eq.73)) then
++        write(6,*) 'V72_AUX ',stage,mytid,istep,i,j,k,itp,itc,
++     |    value,vals
++      endif
++      if (.not.ieee_is_finite(value)) then
++        write(6,*) 'V72_STOP_AUX ',stage,mytid,istep,iyear,iday,
++     |    secs,i,j,k,itp,itc,value,vals
++        flush(6)
++        stop 72
++      endif
++      end subroutine v72_aux
+--- reference/advance.F
++++ diagnostic/advance.F
+@@ -295,7 +295,11 @@
+ !
+ ! Update lower boundaries of t,u,v,z:
+ !
++
++      call v72_state('PRE_LBC',itp,itc,itp,7)
+       call tuvz_lbc(istep,iyear,iday,secs,itp)
++      call v72_state('POST_LBC',itp,itc,itp,7)
++
+ !
+ #if defined(INTERCOMM) || defined(CISMAH)
+ !
+@@ -363,6 +367,8 @@
+ !
+ 
+       call v71_zstage('PRE_ADDIAG',itp,-1)
++
++      call v72_state('PRE_ADDIAG',itp,itc,itp,7)
+       call addiag(
+      |  tn	 (levd0,lond0,latd0,itp),   ! in
+      |  o2	 (levd0,lond0,latd0,itp),   ! in
+@@ -380,6 +386,8 @@
+      |  lon0,lon1,1,nlevp1,lat0,lat1)
+ !   
+       if (debug) write(6,"('advance after addiag')")
++      call v72_state('POST_ADDIAG',itp,itc,itp,7)
++
+       call v71_zstage('POST_ADDIAG',itp,0)
+ 
+ 
+@@ -395,6 +403,8 @@
+         call mk_polelat(nlat+2,nlat-1,itp)
+       else
+         call mp_polelats(itp)
++      call v72_state('POST_POLE',itp,itc,itp,7)
++
+       call v71_zstage('POST_POLE',itp,1)
+ 
+         if (debug) write(6,"('advance after mp_polelats')")
+@@ -407,11 +417,15 @@
+ 
+       call v71_zstage('PRE_LAT',itp,1)
+         call mp_bndlats(f4d,nf4d,itp)
++      call v72_state('POST_LAT',itp,itc,itp,7)
++
+       call v71_zstage('POST_LAT',itp,2)
+ 
+ 
+       call v71_zstage('PRE_LON',itp,2)
+         call mp_bndlons(f4d,nf4d,itp)
++      call v72_state('POST_LON',itp,itc,itp,7)
++
+       call v71_zstage('POST_LON',itp,3)
+ 
+       endif ! ntask==1
+@@ -516,7 +530,11 @@
+       call timer(time0_dynamics,time1_dynamics,'DYNAMICS',0,0)
+ 
+       call v71_zstage('PRE_DYNAMICS',itp,3)
++
++      call v72_state('PRE_DYNAMICS',itp,itc,itp,7)
+       call dynamics(nstep,istep)
++      call v72_state('POST_DYNAMICS',itp,itc,itc,3)
++
+       call v71_zstage('POST_DYNAMICS',itp,3)
+ 
+       call timer(time0_dynamics,time1_dynamics,'DYNAMICS',1,0)
+@@ -691,7 +709,11 @@
+ #ifdef MPI
+ !
+ ! Periodic points for all updated fields:
++
++      call v72_state('PRE_PERIODIC',itp,itc,itc,3)
+       call mp_periodic_f4d(itc)
++      call v72_state('POST_PERIODIC',itp,itc,itc,7)
++
+       if (debug) write(6,"('advance after mp_periodic_f4d')")
+ #else
+ ! Non-mpi serial run:
+@@ -700,9 +722,13 @@
+ !
+ ! Swap field data time indices, so current updated data becomes previous
+ ! step data for next step:
++
++      call v72_state('PRE_ROTATION',itp,itc,itc,7)
+       itmp = itp
+       itp = itc
+       itc = itmp
++      call v72_state('POST_ROTATION',itp,itc,itp,7)
++
+ !
+       call timer(time0_prep,time1,'PREP',1,0) ! end prep timing
+       time1_prep = time1_prep+time1
+--- reference/dynamics.F
++++ diagnostic/dynamics.F
+@@ -787,6 +787,8 @@
+ !
+ ! Advance neutral temperature:
+ !
++
++      call v72_state('PRE_DT',itp,itc,itp,7)
+       call timer(time0,time1,'DT',0,0) ! start dt timing
+       call dt(
+      |  tn	(levd0,lond0,latd0,itp),
+@@ -810,6 +812,8 @@
+      |  1,nlevp1,lon0,lon1,lat0,lat1)
+       if (debug) write(6,"('dynamics after dt')")
+       call timer(time0,time1,'DT',1,0) ! end dt timing
++      call v72_state('POST_DT',itp,itc,itc,1)
++
+       if (timing%level >= 2.and.time2print(nstep,istep))
+      |  write(6,"('Time in DT =           ',f12.2,
+      |    ' Dynamics: step ',i5)") time1,istep
+@@ -853,6 +857,8 @@
+      |  1,nlevp1,lon0,lon1,lat0,lat1)
+       if (debug) write(6,"('dynamics after duv')")
+       call timer(time0,time1,'DUV',1,0) ! end duv timing
++      call v72_state('POST_DUV',itp,itc,itc,1)
++
+       if (timing%level >= 2.and.time2print(nstep,istep))
+      |  write(6,"('Time in DUV =          ',f12.2,
+      |    ' Dynamics: step ',i5)") time1,istep
+@@ -891,6 +897,8 @@
+ ! Advance O2, O, HE:
+ !
+       time1_cmpmajor = 0.
++
++      call v72_state('PRE_COMP',itp,itc,itp,7)
+       call timer(time0,time1,'CMPMAJOR',0,0) ! start comp major timing
+       call comp(
+      |  tn    (levd0,lond0,latd0,itp), ! neutral temperature
+@@ -916,6 +924,8 @@
+      |  1,nlevp1,lon0,lon1,lat0,lat1)
+       if (debug) write(6,"('dynamics after comp')")
+       call timer(time0,time1,'CMPMAJOR',1,0)
++      call v72_state('POST_COMP',itp,itc,itc,3)
++
+       if (timing%level >= 2.and.time2print(nstep,istep))
+      |  write(6,"('Time in CMPMAJOR =     ',f12.2,
+      |    ' Dynamics: step ',i5)") time1_cmpmajor,istep
+--- reference/dt.F
++++ diagnostic/dt.F
+@@ -25,6 +25,7 @@
+ #ifdef MPI
+       use mpi_module,only: mp_bndlons_f3d, mp_periodic_f3d
+ #endif
++      use fields_module,only: itp,itc
+       implicit none
+ !
+ ! Args:
+@@ -202,11 +203,31 @@
+ !
+ ! Add qm to total heating:
+           total_heat(k,i) = total_heat(k,i)+qm(k,i)
++          call v72_aux('DT_HEAT',i,lat,k,total_heat(k,i),
++     |      (/qm(k,i),
++     |        dudz(k,i),
++     |        dvdz(k,i),
++     |        qji_tn(k,i,lat),
++     |        tn(k,i,lat),
++     |        mbar(k,i),
++     |        km(k,i,lat),
++     |        rkm12(k,i,lat)/))
++
+ !
+ ! Complete cptn:
+ ! -cp*exp(-s)*(T(k,n-1)/(2*Dt) - V.del(T(k,n)) +Q/cp)
+ !
+           cptn(k,i) = cptn(k,i)-expz(k)*total_heat(k,i) ! s1
++          call v72_aux('DT_CPTN',i,lat,k,cptn(k,i),
++     |      (/total_heat(k,i),
++     |        advec_tn(k,i,lat),
++     |        tnsmooth(k,i,lat),
++     |        cp(k,i,lat),
++     |        expz(k),
++     |        dtx2inv,
++     |        tn(k,i,lat),
++     |        mbar(k,i)/))
++
+         enddo ! k=lev0,lev1-1
+       enddo ! i=lon0,lon1
+ 
+@@ -302,6 +323,16 @@
+      |      .5*(w_upd(k,i,lat)+w_upd(k+1,i,lat))*gask/mbar(k,i) 
+           rhs(k,i) = rhs(k,i)+cool_exp(k,i,lat)
+           q(k,i) = q(k,i)-expz(k)*qpart(k,i)
++          call v72_aux('DT_Q',i,lat,k,q(k,i),
++     |      (/qpart(k,i),
++     |        p(k,i),
++     |        r(k,i),
++     |        rhs(k,i),
++     |        mbar(k,i),
++     |        w_upd(k,i,lat),
++     |        cool_imp(k,i,lat),
++     |        cool_exp(k,i,lat)/))
++
+         enddo ! k=lev0,lev1-1
+       enddo ! i=lon0,lon1
+ 
+@@ -323,6 +354,16 @@
+ !
+ ! Diffs in rhs lbc ??:
+         rhs(lev0,i) = rhs(lev0,i)-2.*p(lev0,i)*tnlbc(i,lat)
++          call v72_aux('DT_LBC_RHS',i,lat,lev0,rhs(lev0,i),
++     |      (/p(lev0,i),
++     |        q(lev0,i),
++     |        r(lev0,i),
++     |        tnlbc(i,lat),
++     |        tn(lev0,i,lat),
++     |        cptn(lev0,i),
++     |        expz(lev0),
++     |        dz/))
++
+         p(lev0,i) = 0.
+       enddo ! i=lon0,lon1
+ 
+@@ -339,8 +380,19 @@
+ !     subroutine trsolv(a,b,c,f,x,lev0,lev1,k1,k2,lon0,lon1,lonmax,lat,
+ !    |  idebug)
+ !
++      call v72_tri_switch(.true.)
+       call trsolv(p,q,r,rhs,tn_upd(:,lon0:lon1,lat),lev0,lev1,
+      |  lev0,lev1-1,lon0,lon1,nlonp4,lat,0)
++      do i=max(lon0,3),min(lon1,74)
++        do k=lev0,lev1-1
++          call v72_aux('DT_TRSOLV_RETURN',i,lat,k,tn_upd(k,i,lat),
++     |      (/p(k,i),q(k,i),r(k,i),rhs(k,i),tn(k,i,lat),
++     |        tnsmooth(k,i,lat),advec_tn(k,i,lat),mbar(k,i)/))
++        enddo
++      enddo
++
++      call v72_tri_switch(.false.)
++
+ 
+ !     call addfld('TN_SOLV','Updated TN from trsolv','K',
+ !    |  tn_upd(:,lon0:lon1,lat),'lev',lev0,lev1,'lon',lon0,lon1,lat)
+@@ -350,6 +402,8 @@
+ !
+ ! Filter updated tn:
+       call filter_tn(tn_upd,lev0,lev1,lon0,lon1,lat0,lat1,kut)
++      call v72_state('DT_FILTER_RETURN',itp,itc,itc,1)
++
+ !
+ ! Third latitude scan:
+       do lat=lat0,lat1
+--- reference/comp.F
++++ diagnostic/comp.F
+@@ -21,6 +21,7 @@
+       use addfld_module,only: addfld
+       use diags_module,only: mkdiag_O_N2,mkdiag_N2
+       use input_module,only: calc_helium
++      use fields_module,only: itp,itc
+       implicit none
+ !
+ ! Args:
+@@ -883,13 +884,21 @@
+ ! End latitude scan:
+       enddo ! lat=lat0,lat1
+ !
++
++      call v72_state('COMP_RAW',itp,itc,itc,2)
+ ! Filter the new composition species:
+ !
+ ! Fourier smoothing of O2 and O:
+       call filter_o2o(o2_upd,lev0,lev1,lon0,lon1,lat0,lat1)
++      call v72_state('COMP_O2_FILTER',itp,itc,itc,2)
++
+       call filter_o2o(o1_upd,lev0,lev1,lon0,lon1,lat0,lat1)
++      call v72_state('COMP_O1_FILTER',itp,itc,itc,2)
++
+       if (calc_helium == 1)
+      |  call filter_o2o(he_upd,lev0,lev1,lon0,lon1,lat0,lat1)
++      call v72_state('COMP_HE_FILTER',itp,itc,itc,2)
++
+ !
+ ! Resume latitude scan:
+       do lat=lat0,lat1
+--- reference/trsolv.F
++++ diagnostic/trsolv.F
+@@ -25,6 +25,9 @@
+ !
+ ! Local:
+       integer :: k,kk,i,lonbeg,lonend
++      logical :: v72_tri
++      common /v72_solver/ v72_tri
++
+       real,dimension(lev0:lev1,lon0:lon1) ::
+      |  w1,w2,w3  ! work arrays
+ !
+@@ -45,12 +48,20 @@
+ !
+ ! W(KF+K-1)=C(K-1)/W(K-1):
+           w2(k-1,i) = c(k-1,i) / w1(k-1,i)
++          if (v72_tri) call v72_aux('TRI_DIV_PIVOT',i,lat,k,
++     |      w2(k-1,i),(/c(k-1,i),w1(k-1,i),a(k,i),b(k,i),f(k,i),
++     |      0.,0.,0./))
++
+ !
+ ! W(K)=A(K)*W(KF+K-1)
+           w1(k,i) = a(k,i) * w2(k-1,i)
+ !
+ ! W(K)=B(K)-W(K)
+           w1(k,i) = b(k,i) - w1(k,i)
++          if (v72_tri) call v72_aux('TRI_SUB_PIVOT',i,lat,k,
++     |      w1(k,i),(/a(k,i),b(k,i),w2(k-1,i),w1(k-1,i),f(k,i),
++     |      0.,0.,0./))
++
+         enddo ! k=k1+1,k2
+       enddo ! i=lon0,lon1
+ 
+@@ -77,6 +88,10 @@
+ !
+ ! W(2*KF+K)=W(2*KF+K)/W(K)
+           w3(k,i) = w3(k,i) / w1(k,i)
++          if (v72_tri) call v72_aux('TRI_FORWARD_RHS',i,lat,k,
++     |      w3(k,i),(/a(k,i),f(k,i),w3(k-1,i),w1(k,i),b(k,i),
++     |      0.,0.,0./))
++
+         enddo ! k=k1+1,k2
+       enddo ! i=lonbeg,lonend
+       if (idebug > 0)
+@@ -97,6 +112,10 @@
+           x(k,i) = w2(k,i) * x(k+1,i)
+ ! X(K)=W(2*KF+K)-X(K)
+           x(k,i) = w3(k,i) - x(k,i)
++          if (v72_tri) call v72_aux('TRI_BACKSUB',i,lat,k,
++     |      x(k,i),(/w3(k,i),w2(k,i),x(k+1,i),w1(k,i),f(k,i),
++     |      0.,0.,0./))
++
+         enddo ! k=k1+1,k2
+       enddo ! i=lonbeg,lonend
+ 
+@@ -105,3 +124,18 @@
+      |    'lev',lev0,lev1-1,'lon',lon0,lon1,lat)
+ 
+       end subroutine trsolv
++
++      subroutine v72_tri_switch(enabled)
++      implicit none
++      logical,intent(in) :: enabled
++      logical :: v72_tri
++      common /v72_solver/ v72_tri
++      v72_tri=enabled
++      end subroutine v72_tri_switch
++
++      block data v72_tri_default
++      implicit none
++      logical :: v72_tri
++      common /v72_solver/ v72_tri
++      data v72_tri /.false./
++      end block data v72_tri_default

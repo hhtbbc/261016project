@@ -1,0 +1,130 @@
+{
+  "V71_comparable_PRE_ADDIAG": {
+    "finite_comparisons": 464,
+    "exact_matches": 21,
+    "finite_max_abs_by_field": {
+      "TN": 3.183231456205249e-12,
+      "O1": 4.551914400963142e-15,
+      "O2": 6.38378239159465e-16,
+      "HE": 4.440892098500626e-15
+    }
+  },
+  "observed_invalid_target_active_slots": {},
+  "run_id": "ba8695adfa5e4aef9b1a54eab627e8e9",
+  "first_stop_step": 20541,
+  "stops": [
+    {
+      "phase": "DT_HEAT",
+      "rank": 2,
+      "step": 20541,
+      "UTC": "2025-11-12T06:21:00+00:00",
+      "i": 34,
+      "j": 31,
+      "k": 27,
+      "itp": 1,
+      "itc": 2,
+      "value": "nan",
+      "source": "dt.F",
+      "line": 204,
+      "statement": "total_heat(k,i) = total_heat(k,i)+qm(k,i)",
+      "operands": {
+        "qm": 93509.96478142733,
+        "dudz": 784.7490643358215,
+        "dvdz": 768.6479739740244,
+        "qji_tn": "nan",
+        "TN": 1752.2148378865925,
+        "mbar": 21.53760918483802,
+        "km": 0.0006691070249262856,
+        "rkm12": 1.261214072995977e-33
+      },
+      "kind": "STOP_AUX",
+      "raw": "V72_STOP_AUX DT_HEAT           2       20541        2025         316   22860.000000000000               34          31          27           1           2                       NaN   93509.964781427334        784.74906433582146        768.64797397402435                            NaN   1752.2148378865925        21.537609184838018        6.6910702492628559E-004   1.2612140729959770E-033"
+    }
+  ],
+  "V71_fallback": [],
+  "stages_by_rank": {
+    "0": [
+      {
+        "phase": "PRE_DT",
+        "rank": 0,
+        "step": 20541,
+        "UTC": "2025-11-12T06:21:00+00:00",
+        "itp": 1,
+        "itc": 2,
+        "guard_slot": 1,
+        "mask": 7,
+        "lon0": 1,
+        "lon1": 38,
+        "lat0": 1,
+        "lat1": 18
+      }
+    ],
+    "1": [
+      {
+        "phase": "PRE_DT",
+        "rank": 1,
+        "step": 20541,
+        "UTC": "2025-11-12T06:21:00+00:00",
+        "itp": 1,
+        "itc": 2,
+        "guard_slot": 1,
+        "mask": 7,
+        "lon0": 39,
+        "lon1": 76,
+        "lat0": 1,
+        "lat1": 18
+      }
+    ],
+    "2": [
+      {
+        "phase": "PRE_DT",
+        "rank": 2,
+        "step": 20541,
+        "UTC": "2025-11-12T06:21:00+00:00",
+        "itp": 1,
+        "itc": 2,
+        "guard_slot": 1,
+        "mask": 7,
+        "lon0": 1,
+        "lon1": 38,
+        "lat0": 19,
+        "lat1": 36
+      }
+    ],
+    "3": [
+      {
+        "phase": "PRE_DT",
+        "rank": 3,
+        "step": 20541,
+        "UTC": "2025-11-12T06:21:00+00:00",
+        "itp": 1,
+        "itc": 2,
+        "guard_slot": 1,
+        "mask": 7,
+        "lon0": 39,
+        "lon1": 76,
+        "lat0": 19,
+        "lat1": 36
+      }
+    ]
+  },
+  "state_rows": 7424,
+  "stage_rows": 128,
+  "aux_rows": 884,
+  "rotation_comparisons": 464,
+  "rotation_same_value_and_physical_slot": 464,
+  "communication_pairs": 348,
+  "finite_comparison_max_error": 0.0,
+  "communication_by_kind": {
+    "longitude_halo": 232,
+    "periodic": 116
+  },
+  "rank_logs_SHA256": {
+    "rank_000.log": "273ff20f1c36ea2df42d9c74822a895cb1f42da379390d6e28df2b0d55907ad7",
+    "rank_001.log": "2485c132507cbeeb0470f3a79c4969f68b1d48ae8f835e6098e0e401329ea15e",
+    "rank_002.log": "8fce4b615b165b8e8a0cf949e3f1219fce2faceb6d89cf9cf7b0a49ab0ce5897",
+    "rank_003.log": "cb01a34292255142266de0e94d6facc8cdfe004ff286506c0dc211eef0385d35"
+  },
+  "production_sha256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "DEN_decodes": 0
+}

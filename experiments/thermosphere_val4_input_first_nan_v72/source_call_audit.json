@@ -1,0 +1,72 @@
+{
+  "fields": {
+    "TN": {
+      "index": 1,
+      "line": 226
+    },
+    "O1": {
+      "index": 5,
+      "line": 258
+    },
+    "O2": {
+      "index": 4,
+      "line": 250
+    },
+    "HE": {
+      "index": 8,
+      "line": 282
+    },
+    "TN_NM": {
+      "index": 19,
+      "line": 380
+    },
+    "O1_NM": {
+      "index": 23,
+      "line": 412
+    },
+    "O2_NM": {
+      "index": 22,
+      "line": 404
+    },
+    "HE_NM": {
+      "index": 27,
+      "line": 444
+    }
+  },
+  "nf4d_hist": 28,
+  "source": "fields.F",
+  "source_SHA256": "3182f3c4993ee8252f3168bfe4a0fa8a4f04d1f4f2c9f8bfaf60cd92e5598004",
+  "periodic": {
+    "ixt": "itc",
+    "loops": "1:nf4d_hist",
+    "pairs": {
+      "1": "73",
+      "2": "74",
+      "75": "3",
+      "76": "4"
+    }
+  },
+  "geohalo": {
+    "ixt": "itp",
+    "field_selector": "advance sets f4d(:)%mpi=.true.",
+    "order": [
+      "mp_polelats",
+      "mp_bndlats",
+      "mp_bndlons"
+    ]
+  },
+  "slot_sequence": [
+    "old physical state in itp",
+    "output writes itc",
+    "periodic writes itc",
+    "itmp=itp",
+    "itp=itc",
+    "itc=itmp"
+  ],
+  "target_geometry": {
+    "rank2_i1": "periodic destination; rank3 i73 owns physical column",
+    "rank3_i39": "physical owner and rank2 internal halo source",
+    "latitude_index": 31
+  },
+  "communication_note": "Both target latitudes are away from the j=18/19 rank split. Samples target the actual longitude and periodic peers."
+}
