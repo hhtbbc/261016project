@@ -1,0 +1,54 @@
+{
+  "status": "PASS_EVIDENCE_CONSISTENCY_NOT_PHYSICAL_VALIDATION",
+  "historical_manifests": {
+    "thermosphere_val4_ion_production_first_negative_v76": {
+      "entries": 13,
+      "sha256": "b3a55f90cb0ac688f43b02c3e35bcfd7ca3f6888d8c774cd22ba2fe367dfbc32"
+    },
+    "thermosphere_val4_boundary_counterfactual_v77": {
+      "entries": 17,
+      "sha256": "6abdfd65240d0155daed9158ea82ec7509f556663713039b44afa1fbb5aea767"
+    }
+  },
+  "local_sources_sha256": {
+    "aurora": "c942e4c78624b511da83290f236ac84b727aac98e4b6398f55d68673106f9cc8",
+    "qrj": "d8b5204b223fa16ae29da7538194bb71120556cf26e021db6fb4774dd811c8ae",
+    "qinite": "30ca9a0ad231410ff083fe1dbc38e0814934082c8fa741c1cc32a83f6f96c182",
+    "dynamics": "1823849bbdf3a5ff97e20276b5187518edc69fd6b857045ba372992cdb6ba3c1",
+    "elden": "2f2d474fd263bd6ecf60ee7acbe86ad617df220315c63b23bb609b4f3db58d77",
+    "addiag": "0ad6c5cd0fa1058f10de0da6b156f5e466022a722f700ebf124f8efc4ac4e3e4",
+    "cons": "2c2475235247888c1cf7a9d46d18466f0d05acbe95fad2f75feb8d5ad16ea127",
+    "params": "5ed64aacd1411bbb614e5f680e07a3ac4cfe6cc469168eb73decb3939e429683",
+    "esmf": "d5d82bcf904faef59d0b76f59e2c270434ebf3c13a773987e6770cd2f365eb79"
+  },
+  "apex_SHA256": "7dc94d3826d1b8d555fa6a6dea26e2a3788fbca2a86581aff3bcdefb52c5cdc3",
+  "apex_commit": "84185ee0b97307567c78e32ce85643b48a5cc1a9",
+  "production_ELF_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "source_membership_verified": true,
+  "candidate_rows_checked": 61623,
+  "max_relative_recomputed_increment_error": 9.376250144521208e-15,
+  "geometry": {
+    "hours": 342,
+    "ZG28_km": [
+      555.03084,
+      735.12336
+    ],
+    "ZG29_km": [
+      591.1336,
+      797.43744
+    ],
+    "dz_km": [
+      31.996999999999957,
+      64.41360000000009
+    ],
+    "last_hour_km": [
+      733.02384,
+      797.43744
+    ]
+  },
+  "literature_matrix_rows": 12,
+  "physical_error_thresholds_established": 0,
+  "model_launches": 0,
+  "DEN_label_reads": 0,
+  "verifier_SHA256": "6094742347822b5c3a73aad430685de1e2e0a9c40989a2472ec8ba1f61f6933d"
+}

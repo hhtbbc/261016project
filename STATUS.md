@@ -1,5 +1,11 @@
 # 当前状态
 
+> 最新（2026-12-02，VAL4 V78 独立物理依据审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。V77 的 20,541 步离线结果和工程门槛有效。V78 经 2.0/3.0 源码与论文审查，确认电离生产源项硬下限为 0，七项物理误差容差均待独立依据，配对积分未准入。优先离线检验对数候选 C，D 保留为数值对照。生产源码、ELF 与既有门禁保持，0 次模型/MPI、无 DEN 标签读取。报告 reports/THERMOSPHERE_VAL4_PHYSICAL_BASIS_AUDIT_V78.md。
+
+> 主线目标：以 TIE-GCM 提供背景，使用独立 Swarm-A 观测验证 +1/+3/+6h 密度预测，与 Persistence、线性外推和原生 TIE-GCM 公平比较。外部高度基准、Restart、DART 和真实轨道门禁仍保持。VAL4 为物理可信度子任务。
+
+## 历史状态摘要
+
 > 最新（2026-11-18，历史残差代表性/坐标数值诊断V1）：RESIDUAL_REPRESENTATIVENESS_DIAGNOSTIC=COMPLETE（只表示诊断执行完成）。四日期×06/18Z×B14/A7/B7共24背景，203保护SHA核实，复用20160旧配对值、仅缺窗重建5760查询全有效。45CPU测试；384统计/288中位数差/3744误差贡献/54旧联合/596坐标行独立复核，126历史指标保持。B14全域Δb −0.133064至+0.120258、3/24符号翻转；历史中位数近似稳定仍可有relativeRMS恶化，高密度绝对权重与低密度相对损失共同解释部分现象。2021低纬晚窗历史/未来.206033/.072549，2022高纬.126380/.009900。数值往返通过预冻结1e−5m/5e−10deg，实际卫星GRS80/WGS84高差最大.104568mm，大地/地心纬差最大.180224deg；不证明ZG零面。唯一监督exit0/PASS30.828s、worker峰330.895MiB；服务器在主任务完成后中断，恢复仅整理、不重跑。报告reports/THERMOSPHERE_RESIDUAL_REPRESENTATIVENESS_V1.md；无新参数/预测/下载/TIE/GPU/DART/轨道/外部联系，科学训练False/外部高度未验证/RestartFAIL/DART未准入/真实轨道BLOCKED及A14历史资格不改。下一步建议独立日期同方法复现，仅方案未执行。
 
 > 最新（2026-11-16，ZG咨询包V2.1）：TIEGCM_ZG_EXTERNAL_REGISTRATION_V2_1=ATTACHMENTS_SANITIZED_CONTACT_ROUTE_UNVERIFIED。V2所有原件保留；四份外部白名单附件13001字节、全文/JSON递归/CSV逐字段扫描0问题，15项脱敏测试与独立技术核验通过，V2.1技术正文逐字不变。指定Mailman页浏览工具/HTTPS GET均404，不能把用户提供的tgcmgroup@mailman.ucar.edu及管理员批准要求冒充本轮官方原文；按要求作为条件性To和人工流程。Contact旧页显示tgcmgroup@ucar.edu/建议moderated list及字面HTTP锚点已核实，但不证明实际发帖地址/封闭列表/成员限定/当前可投递。附件SANITIZED_ATTACHMENTS_READY，manual_sending_ready=False，不标记完整EXTERNAL_SHARE_READY。未发送/订阅/表单/外部联系，无模型/观测下载/GPU/DART/轨道。报告reports/TIEGCM_ZG_EXTERNAL_REGISTRATION_PACKAGE_V2_1.md；外部高度未验证/科学训练False/RestartFAIL/DART未准入/真实轨道BLOCKED保持。完成即停，待用户核实渠道与人工处理。

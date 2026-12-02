@@ -1,0 +1,9 @@
+metric,status,numeric_physical_limit,reason,required_independent_basis
+Nonnegative ion production source,PHYSICAL_HARD_LOWER_BOUND,0,Collisional ion creation is a nonnegative source,Maintain source/loss and transport distinctions
+Original-positive shift median,NOT_ESTABLISHED,,Reference A may be biased even for positive values,Independent positive production profiles with detection limit and calibrated uncertainties
+Original-positive P95 and P99,NOT_ESTABLISHED,,Top support tail and near-zero denominator differ from published full-column errors,Independent multisite storm/quiet sampling and uncertainty for tail estimates
+Near-top aggregate production,NOT_ESTABLISHED,,Two-interface total combines auroral and background rates; three species do not close full ion budget,Species-resolved transport-plus-chemistry comparator and common support
+Vertical gradient continuity,NOT_ESTABLISHED,,Deposition and composition vary with altitude; no universal slope or monotonicity,Resolved topside reference with matched physical height and vertical resolution
+Species fraction,NOT_ESTABLISHED,,0.22/0.7 is an auroral increment invariant of the frozen implementation and not an observation of total rates,Species-resolved production or validated reaction branching under matched conditions
+Temporal evolution and peaks,NOT_ESTABLISHED,,Published peak altitude errors do not establish event timing tolerances,Independent synchronized spectrum and observations with timing and sampling errors
+Native ZG partial-column production,NOT_ESTABLISHED,,Fixed partial native layer and species totals differ from published full-column deposition validation,Matched ZG boundaries and species budgets with geometric plus sampling uncertainties

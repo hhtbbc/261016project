@@ -1,0 +1,19 @@
+{
+  "baseline": "58ef164de805224a592d32cec43dc278f258fe66",
+  "outcome": "C",
+  "status": "BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE",
+  "paired_integration_authorized": false,
+  "model_launches": 0,
+  "mpi_launches": 0,
+  "den_label_reads": 0,
+  "physical_source_lower_bound": 0,
+  "physical_error_tolerances_frozen": 0,
+  "candidate_C": "Priority physical hypothesis for independent offline evaluation; no selection for production",
+  "candidate_D": "Continuous clipped-value comparator with a derivative kink and frequent zero increment",
+  "preserved_engineering_preregistration": "experiments/thermosphere_val4_boundary_counterfactual_v77/paired_run_acceptance_preregistration.json",
+  "release_conditions": [
+    "Independent species-resolved reference at matched pressure, geometric altitude, flux spectrum, time and geomagnetic location",
+    "Reference uncertainty budget and independent storm and quiet cases, with no use of V76/V77 to set physical limits",
+    "Advance approval of comparison metrics, patch scope including the O+ and electron-heating ledgers, and explicit run authorization"
+  ]
+}

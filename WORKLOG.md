@@ -1637,3 +1637,9 @@ VAL8 24,480 步工程通过。VAL7/VAL8 共 82 卷、960 个整点场；两次�
 从 `b3f57717f11cdb64b7b4fcd77802e097012836b4` 接续。用 `source scripts/activate_tiegcm.sh` 及 `scripts/analyze_val4_boundary_counterfactual_v77.py` 从 V76 原 CSV 独立重建 A/B/C/D。标量复核脚本 `scripts/verify_val4_boundary_counterfactual_v77.py` 校验 61,623 条候选行、符号、分位、物种关系及几何求积。仅从原有历史卷读取目标列 342 个整点的原生 ZG，得到界面 28–29 部分柱，分钟缺失不补。无 DEN 读取、模型/MPI 启动或生产物理更改。
 
 B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原界面差但 N⁺/N₂⁺ 增量 80.67%、O₂⁺ 增量 99.48% 为零。C 保持正且连续的对数外推，原正样本尾部变化仍大。冻结配对数值门槛及可比较窗口，物理验收值待依据，未启动配对积分或 V78。
+
+## 2026-12-02 V78 VAL4 独立物理依据与验收阈值
+
+从 `58ef164de805224a592d32cec43dc278f258fe66` 接续。查阅 NCAR 2.0 手册、Roble/Ridley 书目摘要、Fang 2008/2010、Wu 2025 和 Bender 2021，结合生产源码核对电离分配、顶部模板与源项符号。历史论文正文和 DOI 未核实的条目明示。已有数据未定位到独立匹配的顶部种属生产率。保留 V77 工程门槛，七项物理容差均标待依据，选择 C 类 BLOCKED。C 只提名独立离线研究，D 作数值对照。
+
+在 `source scripts/activate_tiegcm.sh` 后运行 `python scripts/verify_val4_physical_basis_audit_v78.py`，验证 V76/V77 文件 SHA、生产源码及 ELF、342 整点高度、61,623 条候选和证据矩阵一致性。报告与准入记录位于 V78 目录，更新 STATUS 顶部并保留全部历史段。无配对积分、MPI、DEN 标签、训练、下载大型资料、外部联系或生产改动。下一步只建议匹配独立沉降谱与输运化学参照并建立误差预算。
