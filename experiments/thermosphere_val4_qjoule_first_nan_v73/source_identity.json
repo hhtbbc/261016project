@@ -1,0 +1,28 @@
+{
+  "source": "third_party/TIEGCM2.0/src/qjoule.F",
+  "source_SHA256": "4155ba246b55f188b90b3d1593f22e4403b83eb631f52715e0e223d6ef97c3db",
+  "production_object": "experiments/tiegcm2_apex2023_v1/qjoule.o",
+  "production_object_SHA256": "da395a9b2aaef5c8187d5d214b2e84571fe3da1e4da4b2cb8e1fdf2ce76ab722",
+  "reproduced_SHA256": "da395a9b2aaef5c8187d5d214b2e84571fe3da1e4da4b2cb8e1fdf2ce76ab722",
+  "exact_object_identity": true,
+  "original_compile": [
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpifort",
+    "-fdefault-real-8",
+    "-fno-range-check",
+    "-I.",
+    "-I/workspace/data/20261016/third_party/TIEGCM2.0/src",
+    "-I/workspace/data/20261016/.envs/tiegcm/include",
+    "-I/workspace/data/20261016/.envs/tiegcm/mod",
+    "-I/workspace/data/20261016/.envs/tiegcm/include",
+    "-I/workspace/data/20261016/.envs/tiegcm/include",
+    "-I/workspace/data/20261016/.envs/tiegcm/include",
+    "-O2",
+    "-DLINUX",
+    "-DMPI",
+    "-c",
+    "-o",
+    "qjoule.o",
+    "/workspace/data/20261016/third_party/TIEGCM2.0/src/qjoule.F"
+  ],
+  "production_ELF_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776"
+}

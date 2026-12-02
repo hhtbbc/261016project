@@ -1,0 +1,144 @@
+--- production/qjoule.F
++++ diagnostic/qjoule.F
+@@ -117,6 +117,10 @@
+       use addfld_module,only: addfld
+       use diags_module,only: mkdiag_QJOULE,mkdiag_QJOULE_INTEG
+       use input_module,only: joulefac_input => joulefac
++      use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
++      use init_module,only: istep,iyear,iday,secs
++      use mpi_module,only: mytid
++      use fields_module,only: itp,itc
+       implicit none
+ !     
+ ! Args:
+@@ -136,6 +140,10 @@
+       real,dimension(lev0:lev1,lon0:lon1) ::vel_zonal,vel_merid,
+      |  vel_vert,scheight        ! scale height  
+       real :: joulefac
++      logical :: trace_v73
++      real :: input_v73(18),sq_v73(3),sum_v73,coef_v73
++      real :: denom_v73,hraw_v73,saved_v73
++
+ !
+ #if defined(INTERCOMM) || defined(CISMAH)
+ !
+@@ -155,22 +163,119 @@
+ !
+       do i=lon0,lon1
+         do k=lev0,lev1-1
++          trace_v73=(mytid.eq.2.and.i.eq.34.and.lat.eq.31.and.
++     |      k.ge.26.and.k.le.28.and.
++     |      istep.ge.20540.and.istep.le.20541)
++          if (trace_v73) then
++            input_v73=(/lam1(k,i),lam1(k+1,i),ui(k,i),ui(k+1,i),
++     |        vi(k,i),vi(k+1,i),wi(k,i),wi(k+1,i),un(k,i),vn(k,i),
++     |        w(k,i),w(k+1,i),barm(k,i),barm(k+1,i),tn(k,i),
++     |        grav,gask,joulefac/)
++            write(6,*) 'V73_INPUT',mytid,istep,iyear,iday,secs,
++     |        i,lat,k,itp,itc,input_v73,ieee_is_finite(input_v73)
++            if (.not.all(ieee_is_finite(input_v73))) then
++              write(6,*) 'V73_STOP INPUT',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++            denom_v73=.5*(barm(k,i)+barm(k+1,i))*grav
++            write(6,*) 'V73_DENOM',mytid,istep,i,lat,k,denom_v73
++            if (.not.ieee_is_finite(denom_v73)) then
++              write(6,*) 'V73_STOP DENOM',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++          endif
+           scheight(k,i) = gask*tn(k,i)/
+      |        (.5*(barm(k,i)+barm(k+1,i))*grav)
++          if (trace_v73) then
++            write(6,*) 'V73_SCALE',mytid,istep,i,lat,k,scheight(k,i)
++            if (.not.ieee_is_finite(scheight(k,i))) then
++              write(6,*) 'V73_STOP SCALE',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++          endif
++
+           vel_zonal(k,i) = .5*(ui(k,i)+ui(k+1,i))-un(k,i)  ! s2
++          if (trace_v73) then
++            write(6,*) 'V73_ZONAL',mytid,istep,i,lat,k,vel_zonal(k,i)
++            if (.not.ieee_is_finite(vel_zonal(k,i))) then
++              write(6,*) 'V73_STOP ZONAL',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++          endif
++
+           vel_merid(k,i) = .5*(vi(k,i)+vi(k+1,i))-vn(k,i)  ! s3
++          if (trace_v73) then
++            write(6,*) 'V73_MERID',mytid,istep,i,lat,k,vel_merid(k,i)
++            if (.not.ieee_is_finite(vel_merid(k,i))) then
++              write(6,*) 'V73_STOP MERID',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++          endif
++
+           vel_vert(k,i)  = .5*(wi(k,i)+wi(k+1,i)-scheight(k,i)*
+      |         ( w(k,i)-w(k+1,i)) )
++          if (trace_v73) then
++            write(6,*) 'V73_VERT',mytid,istep,i,lat,k,vel_vert(k,i)
++            if (.not.ieee_is_finite(vel_vert(k,i))) then
++              write(6,*) 'V73_STOP VERT',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++          endif
++
+         enddo ! k=lev0,lev1-1
+       enddo ! i=lon0,lon1
+       do i=lon0,lon1
+         do k=lev0,lev1-1
++          trace_v73=(mytid.eq.2.and.i.eq.34.and.lat.eq.31.and.
++     |      k.ge.26.and.k.le.28.and.
++     |      istep.ge.20540.and.istep.le.20541)
++          if (trace_v73) then
++            sq_v73=(/vel_zonal(k,i)**2,vel_merid(k,i)**2,
++     |               vel_vert(k,i)**2/)
++            sum_v73=vel_zonal(k,i)**2+vel_merid(k,i)**2+
++     |              vel_vert(k,i)**2
++            coef_v73=.5*(lam1(k,i)+lam1(k+1,i))
++            hraw_v73=coef_v73*sum_v73
++            write(6,*) 'V73_RECOMPUTE',mytid,istep,i,lat,k,
++     |        sq_v73,sum_v73,coef_v73,hraw_v73
++          endif
+           qji_tn(k,i) = .5*(lam1(k,i)+lam1(k+1,i))*
+      |      (vel_zonal(k,i)**2 + vel_merid(k,i)**2 + 
+      |       vel_vert(k,i)**2)
++          if (trace_v73) then
++            saved_v73=qji_tn(k,i)
++            write(6,*) 'V73_RAW',mytid,istep,i,lat,k,saved_v73
++            if (.not.ieee_is_finite(saved_v73)) then
++              write(6,*) 'V73_STOP RAW',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++          endif
++
+ !
+ ! Apply joule heating factor (formerly in dt.F):
+           qji_tn(k,i) = qji_tn(k,i) * joulefac
++          if (trace_v73) then
++            write(6,*) 'V73_FINAL',mytid,istep,i,lat,k,qji_tn(k,i)
++            if (.not.ieee_is_finite(qji_tn(k,i))) then
++              write(6,*) 'V73_STOP FINAL',mytid,istep,i,lat,k
++              flush(6)
++              stop 73
++            endif
++            if (istep.eq.20541.and.k.eq.28) then
++              write(6,*) 'V73_STOP FINITE_LIMIT',mytid,istep,i,lat,k
++              flush(6)
++              stop 74
++            endif
++            flush(6)
++          endif
++
+         enddo ! k=lev0,lev1-1
+       enddo ! i=lon0,lon1
+ !
