@@ -1,0 +1,26 @@
+{
+  "protocol": "V79 prospective independent reference, metadata screening only",
+  "decision": "BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE",
+  "paired_integration_authorized": false,
+  "event_selection": {
+    "legacy": "Fixed first full calendar year after Swarm launch with vetted F18 SPDF mirror (2014). Scan UTC days in ascending order using eight valid definitive GFZ Kp buckets. Quiet daily maximum <=2 and disturbed >=6. Accept first two of each class, at least seven whole days between selected days, before checking particle files.",
+    "legacy_days_UTC": ["2014-01-05", "2014-01-15", "2014-02-19", "2014-06-08"],
+    "recent": "Four V62 cores with existing model run metadata, two per class; documentation overlap screen only",
+    "AE_Dst": "Contextual descriptors (no retrospective class relabeling); collect official time series and status before transport",
+    "holdout": "Original VAL4 and all V76/V77 records excluded from tolerance and model selection calibration",
+    "matched_events": 0
+  },
+  "comparison": {
+    "candidates": ["A legacy", "C positive log-linear hypothesis", "D nonnegative numerical control", "B flat sensitivity"],
+    "freeze_before_reference_evaluation": ["instrument and exact UTC granules", "response calibration and valid bins", "field-line footprint and time/MLT support", "native ZG/external datum mapping", "cross sections and branch convention", "solver revision and paired input profiles", "uncertainty sources and dependence"],
+    "selection_unit": "Independent event; within-event passes are repeated measurements",
+    "species": ["N+", "O2+", "N2+", "O+"],
+    "separate_channels": ["photoionization and photoelectrons", "background ionization", "electron and ion auroral deposition", "chemical creation and losses", "transport divergence and net state tendency", "N dissociative source qtef", "thermal electron heating and energy closure"],
+    "prospective_metrics": ["top rate", "original-positive median shift", "P95/P99 shift", "vertical gradient", "near-top species aggregate", "species fractions", "partial column on common ZG support", "peak rate and physical height", "time evolution and peak time"],
+    "support_and_denominators": "No height extrapolation or gap fill. Undefined fractions and relative statistics where support or denominator physically unresolved are masked and reported with coverage. Use instrument-derived detection floor only when documented.",
+    "hard_limits": {"independent_physical_ion_production_lower_bound_cm-3_s-1": 0, "V77_engineering_gates": "inherit unchanged"},
+    "physical_tolerances": {"positive_median": null, "positive_P95_P99": null, "near_top_aggregate": null, "gradient": null, "species_fraction": null, "time_evolution_peak": null, "partial_ZG_column": null},
+    "uncertainty_rule": "No probability propagation without defensible marginals and dependence. Report sourced interval scenarios and solver structural spread separately. Missing terms remain missing."
+  },
+  "execution": {"model_launches": 0, "science_sample_download_bytes": 0, "DEN_label_reads": 0}
+}

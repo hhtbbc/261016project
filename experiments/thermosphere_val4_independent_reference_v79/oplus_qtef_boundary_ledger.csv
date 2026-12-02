@@ -1,0 +1,4 @@
+quantity,unit,local_formula,upstream,downstream,actual_support,status
+O+ auroral source,cm^-3 s^-1,delta=1.5 U_Oplus - 0.5 L_Oplus; add to existing qop,aurora.F:1012–1023 and 1120–1121; direct ion qia(3),aurora adds to qrj/qinite qop; dynamics.F:352ff passes qop to elden,own two midpoint operands and pre-rate absent from V77,NO_INDEPENDENT_SPECIES_BUDGET
+qtef N dissociation source,cm^-3 s^-1,delta=1.57*(1.5 U_N2plus - 0.5 L_N2plus); add to existing qtef,qrj.F:57/289–290/332; qinite.F:129–130; aurora.F:1126–1127,comp_n2d.F:57 and comp_n4s.F:127/146,V77 N2+ increments support diagnostic scaling only; no total qtef or independent N branching,INCREMENT_ONLY_NOT_ENERGY
+Electron thermal heating,eV cm^-3 s^-1 for GLOW EHEAT,integrate heat separately from ion creation,GLOW ETRANS EHEAT; TIE-GCM qphoto is photoelectron heating of neutral gas qjion.F:55 and not interchangeable,energy closure requires channel state and units,none for paired events,ENERGY_BUDGET_UNCLOSED

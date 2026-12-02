@@ -1,0 +1,6 @@
+scope,physical_support,O,O2,N2,He,T,datum_and_mapping,status
+V77 native interface 28,555–735 km rounded; hourly internal ZG only,not co-observed,not co-observed,not co-observed,not co-observed,not co-observed,native geopotential height; no external datum validation,protected diagnostic only
+V77 native interface 29,591–797 km rounded; hourly internal ZG only,not co-observed,not co-observed,not co-observed,not co-observed,not co-observed,z=7 native log-pressure boundary; no minute-height assumption,protected diagnostic only
+DMSP F18,nominal 850 km; use actual position at spectrum time,not measured by SSJ,not measured by SSJ,not measured by SSJ,not measured by SSJ,not measured by SSJ,field-line mapping to transport upper boundary; trace validated B and loss cone,unmatched
+NRLMSIS 2.0,generate on external height grid after datum freeze,empirical,empirical,empirical,empirical,empirical,geodetic input; propagate external-to-native mapping uncertainty,reference model only
+GOLD,daylit altitude-weighted column above prescribed N2 depth,O/N2 column,no,no profile,no,disk integrated temperature,footprint and retrieval averaging kernel needed,no co-observed five-variable profile

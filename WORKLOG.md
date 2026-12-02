@@ -1643,3 +1643,8 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 从 `58ef164de805224a592d32cec43dc278f258fe66` 接续。查阅 NCAR 2.0 手册、Roble/Ridley 书目摘要、Fang 2008/2010、Wu 2025 和 Bender 2021，结合生产源码核对电离分配、顶部模板与源项符号。历史论文正文和 DOI 未核实的条目明示。已有数据未定位到独立匹配的顶部种属生产率。保留 V77 工程门槛，七项物理容差均标待依据，选择 C 类 BLOCKED。C 只提名独立离线研究，D 作数值对照。
 
 在 `source scripts/activate_tiegcm.sh` 后运行 `python scripts/verify_val4_physical_basis_audit_v78.py`，验证 V76/V77 文件 SHA、生产源码及 ELF、342 整点高度、61,623 条候选和证据矩阵一致性。报告与准入记录位于 V78 目录，更新 STATUS 顶部并保留全部历史段。无配对积分、MPI、DEN 标签、训练、下载大型资料、外部联系或生产改动。下一步只建议匹配独立沉降谱与输运化学参照并建立误差预算。
+
+
+## 2026-12-02 V79 独立粒子沉降、输运与不确定性
+
+通过 Git 基线核对、SPDF/文献 HTTPS 元数据查询、只读 Fortran 源码检查、Python -B 独立复算和 SHA256 核验，完成 F18 四日文件目录及另四个既有窗口的筛查。静稳和扰动各两日有 F18 文件，完整事件匹配为 0。核实 GLOW 公开提交和输入输出限制。qtef 是氮解离源项，20,541 个既有 N₂⁺ 增量离线复算显示 D 的零增量与 A 的 16,570 个负增量对应。O⁺操作数缺失，独立热预算未闭合。复核 36 项历史散列及生产 ELF，七项物理容差均空缺。无模型/MPI、科学数据样例下载、DEN 标签读取或环境变更。入口 reports/THERMOSPHERE_VAL4_INDEPENDENT_TRANSPORT_REFERENCE_V79.md 和 experiments/thermosphere_val4_independent_reference_v79/。后续先获得同过境粒子谱、角响应、星历及组分，优先完成少量可追溯的离线输运参考。配对积分继续 BLOCKED，本轮停止。
