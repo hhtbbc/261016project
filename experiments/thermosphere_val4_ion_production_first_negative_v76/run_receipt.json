@@ -1,0 +1,30 @@
+{
+  "run_id": "4dd6ab1f05904b8099e1d4bc7bebb184",
+  "UTC_finished": "2026-12-02T07:39:30.785976Z",
+  "returncode": 14,
+  "wall_s": 3220.7932440117,
+  "peak_RSS": 1394245632,
+  "cpu_s": 12902.247615,
+  "cleanup": true,
+  "stop_reason": null,
+  "output_bytes": 3000439764,
+  "volumes": 30,
+  "argv": [
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpirun",
+    "-np",
+    "4",
+    "/workspace/data/20261016/.venv310/bin/python",
+    "/workspace/data/20261016/src/runtime/tiegcm_rank_exit.py",
+    "--model",
+    "/workspace/data/20261016/experiments/thermosphere_val4_ion_production_first_negative_v76/data_local/build/tiegcm2.0",
+    "--run-id",
+    "4dd6ab1f05904b8099e1d4bc7bebb184",
+    "--model-sha",
+    "dd55053ed0f574fe4343ceff215607be6b12cade5374221f17183ca2df2a4219",
+    "--input-sha",
+    "959424a63d5d8fd7b5a4182845440f10d1aa706e312a8b7f3c613bb04103534f"
+  ],
+  "status_SHA256": "ffb011a448563187f7350574f4ad086611fd8a1c2651548557bc26ebe3f4f8b0",
+  "DEN_decodes": 0,
+  "retries": 0
+}

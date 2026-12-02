@@ -1,0 +1,499 @@
+--- production/aurora.F
++++ diagnostic/aurora.F
+@@ -867,6 +867,10 @@
+      |  flx_sp, e30, add_sproton, add_helectron
+       use addfld_module,only: addfld
+       use init_module,only: istep
++      use,intrinsic :: ieee_arithmetic,only: ieee_is_finite
++      use init_module,only: iyear,iday,secs
++      use mpi_module,only: mytid
++      use fields_module,only: itp,itc
+       implicit none
+ !
+ ! Args:
+@@ -880,6 +884,9 @@
+      |  tn,o2,o1,n2,barm
+ !
+ ! Local:
++      logical :: trace76
++      integer :: k76
++      real :: vals76(23)
+       integer :: i,k,nlevs
+       real :: zlev,klev,xn2
+       real,dimension(lev0:lev1,lon0:lon1) :: 
+@@ -898,6 +905,39 @@
+       logical,external :: time2print
+       logical :: use_cion = .false.      ! switch between AION and CION
+ !
++      trace76=(mytid.eq.2.and.lat.eq.31.and.lev1.eq.29.and.
++     |  lon0.le.34.and.lon1.ge.34.and.istep.le.20541)
++      if (trace76) then
++        do k76=28,29
++          if (trace76) then
++            vals76(1:16)=(/
++     |       qnp(k76,34,lat),
++     |       qo2p(k76,34,lat),
++     |       qn2p(k76,34,lat),
++     |       tn(k76,34),
++     |       o2(k76,34),
++     |       o1(k76,34),
++     |       n2(k76,34),
++     |       barm(k76,34),
++     |       alfa1(34),
++     |       alfa2(34),
++     |       alfa3(34),
++     |       eflux1(34),
++     |       eflux2(34),
++     |       eflux3(34),
++     |       cusp(34),
++     |       drizl(34) /)
++            write(6,*) 'V76 AUR_IN',istep,mytid,34,lat,k76,
++     |        itp,itc,iyear,iday,secs,vals76(1:16)
++            if (.not.all(ieee_is_finite(vals76(1:16)))) then
++              write(6,*) 'V76 STOP AUR_IN',istep,mytid,
++     |          34,lat,k76
++              flush(6)
++              stop 76
++            endif
++          endif
++        enddo
++      endif
+       qia(:) = 0.
+ !
+ !     write(6,"('aurora_ions: lat=',i2,' flux1=',/,(10e12.4))")
+@@ -1059,6 +1099,32 @@
+ !     call addfld('QN2P_AUR',' ',' ',qn2p_aur(lev0:lev1-1,:),
+ !    |  'lev',lev0,lev1-1,'lon',lon0,lon1,lat)
+ !
++      if (trace76) then
++        do k76=27,28
++          if (trace76) then
++            vals76(1:11)=(/
++     |       qo2p_aur(k76,34),
++     |       qn2p_aur(k76,34),
++     |       qsum(k76,34),
++     |       denom(k76,34),
++     |       o2(k76,34),
++     |       n2(k76,34),
++     |       o1(k76,34),
++     |       qia(2),
++     |       qia(1),
++     |       rmass_o2,
++     |       rmass_n2 /)
++            write(6,*) 'V76 AUR_LOCAL',istep,mytid,34,lat,k76,
++     |        itp,itc,iyear,iday,secs,vals76(1:11)
++            if (.not.all(ieee_is_finite(vals76(1:11)))) then
++              write(6,*) 'V76 STOP AUR_LOCAL',istep,mytid,
++     |          34,lat,k76
++              flush(6)
++              stop 76
++            endif
++          endif
++        enddo
++      endif
+       call addfld('QAURORA',' ','cm-3 s-1',qaurora,
+      |    'lev',lev0,lev1,'lon',lon0,lon1,lat)
+ !
+@@ -1066,6 +1132,24 @@
+ ! (see qrj_module)
+       do i=lon0,lon1
+         do k=lev0+1,lev1-1
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:7)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat),
++     |       qo2p_aur(k,i),
++     |       qo2p_aur(k-1,i),
++     |       qn2p_aur(k,i),
++     |       qn2p_aur(k-1,i) /)
++            write(6,*) 'V76 AUR_INNER_IN',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:7)
++            if (.not.all(ieee_is_finite(vals76(1:7)))) then
++              write(6,*) 'V76 STOP AUR_INNER_IN',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+           qo2p(k,i,lat) = qo2p(k,i,lat)+sqrt(qo2p_aur(k,i)*
+      |      qo2p_aur(k-1,i))
+           qop (k,i,lat) = qop (k,i,lat)+sqrt(qop_aur (k,i)*
+@@ -1074,6 +1158,20 @@
+      |      qn2p_aur(k-1,i))
+           qnp (k,i,lat) = qnp (k,i,lat)+
+      |      .22/.7 * sqrt(qn2p_aur(k,i)*qn2p_aur(k-1,i))
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:3)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat) /)
++            write(6,*) 'V76 AUR_INNER_OUT',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:3)
++            if (.not.all(ieee_is_finite(vals76(1:3)))) then
++              write(6,*) 'V76 STOP AUR_INNER_OUT',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+           qtef(k,i,lat) = qtef(k,i,lat)+1.57*sqrt(qn2p_aur(k,i)*
+      |      qn2p_aur(k-1,i))
+         enddo ! k=lev0+2,lev1-1
+@@ -1115,6 +1213,31 @@
+ #endif
+ !
+ ! Extrapolate upper boundary:
++          if (trace76.and.i.eq.34) then
++            vals76(1:14)=(/
++     |       qnp(lev1,i,lat),
++     |       qo2p(lev1,i,lat),
++     |       qn2p(lev1,i,lat),
++     |       qo2p_aur(lev1-1,i),
++     |       qo2p_aur(lev1-2,i),
++     |       qn2p_aur(lev1-1,i),
++     |       qn2p_aur(lev1-2,i),
++     |       1.5*qo2p_aur(lev1-1,i),
++     |       0.5*qo2p_aur(lev1-2,i),
++     |       1.5*qn2p_aur(lev1-1,i),
++     |       0.5*qn2p_aur(lev1-2,i),
++     |       1.5*qo2p_aur(lev1-1,i)-0.5*qo2p_aur(lev1-2,i),
++     |       1.5*qn2p_aur(lev1-1,i)-0.5*qn2p_aur(lev1-2,i),
++     |       .22/.7*(1.5*qn2p_aur(lev1-1,i)-0.5*qn2p_aur(lev1-2,i)) /)
++            write(6,*) 'V76 AUR_TOP',istep,mytid,34,lat,lev1,
++     |        itp,itc,iyear,iday,secs,vals76(1:14)
++            if (.not.all(ieee_is_finite(vals76(1:14)))) then
++              write(6,*) 'V76 STOP AUR_TOP',istep,mytid,
++     |          34,lat,lev1
++              flush(6)
++              stop 76
++            endif
++          endif
+         qo2p(lev1,i,lat)= qo2p(lev1,i,lat)+1.5*qo2p_aur(lev1-1,i)-
+      |    0.5*qo2p_aur(lev1-2,i)
+         qop (lev1,i,lat)= qop (lev1,i,lat)+1.5*qop_aur (lev1-1,i)-
+@@ -1123,6 +1246,21 @@
+      |    0.5*qn2p_aur(lev1-2,i)
+         qnp (lev1,i,lat)= qnp (lev1,i,lat)+ .22/.7 * 
+      |    (1.5*qn2p_aur(lev1-1,i)-0.5*qn2p_aur(lev1-2,i))
++          if (trace76.and.i.eq.34) then
++            vals76(1:3)=(/
++     |       qnp(lev1,i,lat),
++     |       qo2p(lev1,i,lat),
++     |       qn2p(lev1,i,lat) /)
++            write(6,*) 'V76 AUR_TOP_OUT',istep,mytid,34,lat,lev1,
++     |        itp,itc,iyear,iday,secs,vals76(1:3)
++            if (.not.all(ieee_is_finite(vals76(1:3)))) then
++              write(6,*) 'V76 STOP AUR_TOP_OUT',istep,mytid,
++     |          34,lat,lev1
++              flush(6)
++              stop 76
++            endif
++          endif
++          if (trace76.and.i.eq.34) flush(6)
+         qtef(lev1,i,lat) = qtef(lev1,i,lat)+1.57*
+      |    (1.5*qn2p_aur(lev1-1,i)-0.5*qn2p_aur(lev1-2,i))
+       enddo ! i=lon0,lon1
+--- production/qrj.F
++++ diagnostic/qrj.F
+@@ -71,6 +71,11 @@
+ !
+ ! Calculate heating and dissociation rates.
+ !
++      use,intrinsic :: ieee_arithmetic,only: ieee_is_finite
++      use init_module,only: iyear,iday,secs
++      use mpi_module,only: mytid
++      use fields_module,only: itp,itc
++      use init_module,only: istep
+       use input_module,only: f107,f107a
+       use init_module,only: sfeps
+       use cons_module,only: t0,expz,avo,rmassinv_n4s,rmassinv_no,
+@@ -94,6 +99,10 @@
+ #endif
+ !
+ ! Local:
++      logical :: trace76
++      integer :: k76
++      real :: vals76(23)
++      real :: old76(3)
+       integer :: k,i,l,ier
+       real,parameter ::
+      |  do2=8.203E-12   ,
+@@ -144,6 +153,34 @@
+ !
+       real,external :: expo ! used only when check_exp is set (util.F)
+ !
++      trace76=(mytid.eq.2.and.lat.eq.31.and.lev1.eq.29.and.
++     |  lon0.le.34.and.lon1.ge.34.and.istep.le.20541)
++      if (trace76) then
++        do k76=28,29
++          if (trace76) then
++            vals76(1:11)=(/
++     |       sco2(k76,34),
++     |       sco1(k76,34),
++     |       scn2(k76,34),
++     |       tn(k76,34),
++     |       o2(k76,34),
++     |       o1(k76,34),
++     |       n2(k76,34),
++     |       n4s(k76,34),
++     |       xnmbari(k76,34),
++     |       f107,
++     |       f107a /)
++            write(6,*) 'V76 QRJ_INPUT',istep,mytid,34,lat,k76,
++     |        itp,itc,iyear,iday,secs,vals76(1:11)
++            if (.not.all(ieee_is_finite(vals76(1:11)))) then
++              write(6,*) 'V76 STOP QRJ_INPUT',istep,mytid,
++     |          34,lat,k76
++              flush(6)
++              stop 76
++            endif
++          endif
++        enddo
++      endif
+       if (debug) write(6,"('Enter qrj: lat=',i3,' lon0,1=',2i3)") 
+      |  lat,lon0,lon1
+ !
+@@ -225,6 +262,24 @@
+       qop   (lev0:lev1,lon0:lon1,lat) = 0.
+       qn2p  (lev0:lev1,lon0:lon1,lat) = 0.
+       qnp   (lev0:lev1,lon0:lon1,lat) = 0.
++      if (trace76) then
++        do k76=28,29
++          if (trace76) then
++            vals76(1:3)=(/
++     |       qnp(k76,34,lat),
++     |       qo2p(k76,34,lat),
++     |       qn2p(k76,34,lat) /)
++            write(6,*) 'V76 QRJ_ZERO',istep,mytid,34,lat,k76,
++     |        itp,itc,iyear,iday,secs,vals76(1:3)
++            if (.not.all(ieee_is_finite(vals76(1:3)))) then
++              write(6,*) 'V76 STOP QRJ_ZERO',istep,mytid,
++     |          34,lat,k76
++              flush(6)
++              stop 76
++            endif
++          endif
++        enddo
++      endif
+       qnop  (lev0:lev1,lon0:lon1,lat) = 0.
+ !
+ ! Initialize local arrays
+@@ -271,11 +326,42 @@
+      |                            ioniz_o2*bro2DIEl(l)
+             di_n2(k,i)=di_n2(k,i)+absorp_n2*brn2DIPh(l)+
+      |                            ioniz_n2*brn2DIEl(l)
++            if (trace76.and.i.eq.34.and.k.ge.28) then
++              old76=(/qnp(k,i,lat),qo2p(k,i,lat),qn2p(k,i,lat)/)
++            endif
+             qnp(k,i,lat) = qnp(k,i,lat)+sigin4s(l)*sum1(k,i)
+             qn2p(k,i,lat) = qn2p(k,i,lat)+ioniz_n2+
+      |                                ioniz_n2*BElectronI(3,l)
+             qo2p(k,i,lat) = qo2p(k,i,lat)+ioniz_o2+
+      |                                ioniz_o2*BElectronI(1,l)
++          if (trace76.and.i.eq.34.and.k.ge.28.and.
++     |        (any(old76.ge.0..and.
++     |         (/qnp(k,i,lat),qo2p(k,i,lat),qn2p(k,i,lat)/).lt.0.)
++     |         .or..not.all(ieee_is_finite(
++     |         (/qnp(k,i,lat),qo2p(k,i,lat),qn2p(k,i,lat)/))))) then
++            vals76(1:13)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat),
++     |       old76(1),
++     |       old76(2),
++     |       old76(3),
++     |       real(l),
++     |       sigin4s(l),
++     |       sum1(k,i),
++     |       ioniz_o2,
++     |       ioniz_n2,
++     |       BElectronI(1,l),
++     |       BElectronI(3,l) /)
++            write(6,*) 'V76 QRJ_BAND_CROSS',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:13)
++            if (.not.all(ieee_is_finite(vals76(1:13)))) then
++              write(6,*) 'V76 STOP QRJ_BAND_CROSS',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+             qop2p(k,i,lat) = qop2p(k,i,lat)+absorp_o*brop2pPh(l)+
+      |                                      ioniz_o*brop2pEl(l) 
+             qop2d(k,i,lat) = qop2d(k,i,lat)+absorp_o*brop2dPh(l)+
+@@ -317,15 +403,68 @@
+ ! transfer frequency (s^-1) to production rates (cm^-3 s^-1)
+       do i=lon0,lon1
+         do k=lev0,lev1
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:9)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat),
++     |       mn_n(k,i),
++     |       mn_o2(k,i),
++     |       mn_n2(k,i),
++     |       xnmbari(k,i),
++     |       di_o2(k,i),
++     |       di_n2(k,i) /)
++            write(6,*) 'V76 QRJ_CONVERT_INPUT',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:9)
++            if (.not.all(ieee_is_finite(vals76(1:9)))) then
++              write(6,*) 'V76 STOP QRJ_CONVERT_INPUT',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+            mn_o2(k,i)=mn_o2(k,i)*xnmbari(k,i)
+            mn_n2(k,i)=mn_n2(k,i)*xnmbari(k,i)
+            mn_o1(k,i)=mn_o1(k,i)*xnmbari(k,i)
+            mn_n(k,i)=mn_n(k,i)*xnmbari(k,i)
+            di_o2(k,i)=di_o2(k,i)*mn_o2(k,i)
+            di_n2(k,i)=di_n2(k,i)*mn_n2(k,i)
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:8)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat),
++     |       mn_n(k,i),
++     |       mn_o2(k,i),
++     |       mn_n2(k,i),
++     |       di_o2(k,i),
++     |       di_n2(k,i) /)
++            write(6,*) 'V76 QRJ_CONVERT',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:8)
++            if (.not.all(ieee_is_finite(vals76(1:8)))) then
++              write(6,*) 'V76 STOP QRJ_CONVERT',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+            qo2p(k,i,lat) = qo2p(k,i,lat)*mn_o2(k,i)-di_o2(k,i)
+            qn2p(k,i,lat) = qn2p(k,i,lat)*mn_n2(k,i)-di_n2(k,i)
+            qnp(k,i,lat)  = qnp(k,i,lat)*mn_n(k,i)+di_n2(k,i)
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:3)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat) /)
++            write(6,*) 'V76 QRJ_OUT',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:3)
++            if (.not.all(ieee_is_finite(vals76(1:3)))) then
++              write(6,*) 'V76 STOP QRJ_OUT',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+            qop(k,i,lat) = qop(k,i,lat)*mn_o1(k,i)+0.54*di_o2(k,i)
+            qop2p(k,i,lat) = qop2p(k,i,lat)*mn_o1(k,i)+0.22*di_o2(k,i)
+            qop2d(k,i,lat) = qop2d(k,i,lat)*mn_o1(k,i)+0.24*di_o2(k,i)
+--- production/qinite.F
++++ diagnostic/qinite.F
+@@ -19,6 +19,11 @@
+      |  qnop,  ! no+ ionization
+      |  qtef   ! n production rate
+       use chemrates_module,only: beta9n
++      use,intrinsic :: ieee_arithmetic,only: ieee_is_finite
++      use init_module,only: iyear,iday,secs
++      use mpi_module,only: mytid
++      use fields_module,only: itp,itc
++      use init_module,only: istep
+       implicit none
+ !
+ ! Args:
+@@ -35,6 +40,9 @@
+ #endif
+ !
+ ! Local:
++      logical :: trace76
++      integer :: k76
++      real :: vals76(23)
+       integer :: i,k,l,nlevs,ier
+       real :: sa(3,3),si(3,3)
+       real,dimension(lev0:lev1,lon0:lon1) ::
+@@ -56,6 +64,33 @@
+       call vtbegin(128,ier)
+ #endif
+ !
++      trace76=(mytid.eq.2.and.lat.eq.31.and.lev1.eq.29.and.
++     |  lon0.le.34.and.lon1.ge.34.and.istep.le.20541)
++      if (trace76) then
++        do k76=28,29
++          if (trace76) then
++            vals76(1:10)=(/
++     |       qnp(k76,34,lat),
++     |       qo2p(k76,34,lat),
++     |       qn2p(k76,34,lat),
++     |       o2(k76,34),
++     |       o1(k76,34),
++     |       n2(k76,34),
++     |       xnmbari(k76,34),
++     |       vo2(k76,34),
++     |       vo1(k76,34),
++     |       vn2(k76,34) /)
++            write(6,*) 'V76 QIN_IN',istep,mytid,34,lat,k76,
++     |        itp,itc,iyear,iday,secs,vals76(1:10)
++            if (.not.all(ieee_is_finite(vals76(1:10)))) then
++              write(6,*) 'V76 STOP QIN_IN',istep,mytid,
++     |          34,lat,k76
++              flush(6)
++              stop 76
++            endif
++          endif
++        enddo
++      endif
+       sa(:,1) = (/1.6E-18,  0.,        0./)
+       sa(:,2) = (/22.0E-18, 10.24E-18, 23.11E-18/)
+       sa(:,3) = (/16.0E-18,  8.40E-18, 11.61E-18/)
+@@ -121,11 +156,47 @@
+ ! Add contributions to o2+, o+, n2+, n+, and no+ ionization rates:
+       do i=lon0,lon1
+         do k=lev0,lev1
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:11)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat),
++     |       qbo2(k,i),
++     |       qbn2(k,i),
++     |       xnmbari(k,i),
++     |       o2i(k,i),
++     |       n2i(k,i),
++     |       0.14*qbn2(k,i)*xnmbari(k,i),
++     |       0.67*qbo2(k,i)*xnmbari(k,i),
++     |       0.86*qbn2(k,i)*xnmbari(k,i) /)
++            write(6,*) 'V76 QIN_ADD',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:11)
++            if (.not.all(ieee_is_finite(vals76(1:11)))) then
++              write(6,*) 'V76 STOP QIN_ADD',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+           qo2p(k,i,lat) = qo2p(k,i,lat)+0.67*qbo2(k,i)*xnmbari(k,i)
+           qop (k,i,lat) = qop (k,i,lat)+(0.33*qbo2(k,i)+qbo1(k,i))*
+      |      xnmbari(k,i)
+           qn2p(k,i,lat) = qn2p(k,i,lat)+0.86*qbn2(k,i)*xnmbari(k,i)
+           qnp (k,i,lat) = qnp (k,i,lat)+0.14*qbn2(k,i)*xnmbari(k,i)
++          if (trace76.and.i.eq.34.and.k.ge.28) then
++            vals76(1:3)=(/
++     |       qnp(k,i,lat),
++     |       qo2p(k,i,lat),
++     |       qn2p(k,i,lat) /)
++            write(6,*) 'V76 QIN_OUT',istep,mytid,34,lat,k,
++     |        itp,itc,iyear,iday,secs,vals76(1:3)
++            if (.not.all(ieee_is_finite(vals76(1:3)))) then
++              write(6,*) 'V76 STOP QIN_OUT',istep,mytid,
++     |          34,lat,k
++              flush(6)
++              stop 76
++            endif
++          endif
+           qtef(k,i,lat) = qtef(k,i,lat)+
+      |                    1.57*(0.86*qbn2(k,i)*xnmbari(k,i))
+         enddo

@@ -1625,3 +1625,9 @@ VAL8 24,480 步工程通过。VAL7/VAL8 共 82 卷、960 个整点场；两次�
 从 `dd4977626f4ac93dc1b78010254ff339af4eb877` 接续。用现有 `activate_tiegcm.sh` 和 `scripts/trace_val4_v75.py build/run`，在 V74 副本仅插桩包含 vquart 的 elden.F，独立重建原对象逐字节相同，保留 GNU Fortran 12.4、Open MPI 5.0.8、O2 和原精度。正常根、负根、零分母、NaN、Inf 合成检查通过。唯一冷启动 `8eaf082ff6994136b881200bfbcde3c2`，3140.713 s 墙钟、12562.912 CPU s、1,064,689,664 字节采样 RSS、30 卷共 3,000,439,764 字节。生产 ELF 未变，无重试或 DEN 读取。
 
 `scripts/analyze_val4_v75.py` 复核 196 项与 V74 六项槽位对照。20538 步第 28 层 NO⁺/O₂⁺ 已为 −101.0535/−5.72306 cm⁻³。该层四个采样步电子密度多项式全正系数无正实根。20541 步捕获 elden.F:308 被开方数 −2.76058065737e−37，原 sqrt 前停止。负分子主导项来自界面 29 已负的离子生产率。下一步隔离 qrj/qinite/aurora 前后与极光上边界外推，未启动 V76。
+
+## 2026-12-02 V76 VAL4 负离子生产率首发
+
+从 `8e40eaf87dd0d1e678668c080b85d4361b20ad51` 接续。用 `source scripts/activate_tiegcm.sh` 和 `scripts/trace_val4_v76.py build/run` 在 V75 副本仅插桩 aurora/qrj/qinite；三个原生产对象独立重建逐字节一致。GNU Fortran 12.4、Open MPI 5.0.8、O2 和原精度。唯一冷启动 `4dd6ab1f05904b8099e1d4bc7bebb184`，4 rank 各一线程，3220.793 s 墙钟、12902.248 CPU s、1,394,245,632 字节采样 RSS、30 卷共 3,000,439,764 字节。无重试或 DEN 解码。
+
+`scripts/analyze_val4_v76.py` 完成 1,745,985 项复算、36 项 V75 产率对照。界面 29 首次负 O₂⁺、N⁺、N₂⁺ 发生在第 1、352、354 步，极光上边界源项两个中点全正且下方超过上方三倍。第 20541 步复现 elden.F:308，被开方数 −2.76058065772e−37。生产公式和 ELF 未变。V77 仅建议先离线比较非负边界构造，未启动。
