@@ -1,0 +1,257 @@
+{
+  "status": "ENGINEERING_GATES_FROZEN_PHYSICAL_LIMITS_PENDING_NO_RUN_AUTHORIZATION",
+  "study": "VAL4 future paired boundary sensitivity on server CPU only if separately authorized",
+  "candidate_proposal": {
+    "primary": "C log-linear",
+    "diagnostic_control": "D nonnegative increment",
+    "reference": "A unchanged",
+    "B": "offline zero-gradient sensitivity bracket",
+    "approval_status": "candidate nomination only; freeze chosen arms before launch"
+  },
+  "source_manifest": "input_manifest.json",
+  "species_order": [
+    "qnp",
+    "qo2p",
+    "qn2p"
+  ],
+  "eligibility": {
+    "baseline_window": "1–20540 shared completed steps; 20541 pre-guard source comparisons only",
+    "beyond_control_failure": "engineering follow-through, no paired physical score",
+    "data_roles": "physics sensitivity only; VAL4 is exposed, no DEN labels authorized here",
+    "references": "Same-state local checks separate from paired evolved-state comparisons."
+  },
+  "hard_metrics": [
+    {
+      "metric": "identity_and_scope",
+      "formula": "SHA256 match and approved Fortran diff plus canonical original build",
+      "unit": "count mismatches",
+      "reference": "V76 seed, GPI, input, production ELF, source, flags and MPI configuration",
+      "threshold": 0,
+      "basis": "Freeze exact environmental inputs, original ELF and allowed patch; new candidate ELF separately identified",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "target_sources_nonnegative_and_finite",
+      "formula": "count(q29<0 or not finite(q29))",
+      "unit": "samples",
+      "reference": "each candidate species and recorded target step",
+      "threshold": 0,
+      "basis": "Ion production cannot be negative; evaluate q_pre separately, do not silently clamp",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "unchanged_nearby_and_background_on_identical_inputs",
+      "formula": "count(bitwise mismatches q28, qrj outputs, qinite outputs) in same-state replay",
+      "unit": "samples",
+      "reference": "unchanged production call sequence on identical operands",
+      "threshold": 0,
+      "basis": "Only the selected top auroral formula may differ; independent evolved trajectories may diverge",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "species_increment_relation",
+      "formula": "abs(delta_Nplus-(0.22/0.7)*delta_N2plus)/max(abs operands,tiny)",
+      "unit": "1",
+      "reference": "original species partition",
+      "threshold": 1e-14,
+      "basis": "Binary64 rounding allowance; scalar independent V77 discrepancy for relation 3.11e-16",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "candidate_formula_implementation",
+      "formula": "abs(compiled-replay)/max(abs(compiled),abs(replay),tiny) on each timestamp and species",
+      "unit": "1",
+      "reference": "same-state offline scalar reference; check transforms and totals separately",
+      "threshold": 6e-13,
+      "basis": "V77 independent verifier tolerance; max measured candidate discrepancy below 1e-14",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "solver_and_model_completion",
+      "formula": "count(guard stops, runtime NaN/Inf, abnormal exit) plus final model step",
+      "unit": "count, step",
+      "reference": "same event and output schedule; candidate numerical viability",
+      "threshold": {
+        "guard_stops": 0,
+        "nonfinite_events": 0,
+        "abnormal_exits": 0,
+        "final_step": 25920
+      },
+      "basis": "Original intended VAL4 end requires 25920 advances; baseline A retains its known stop",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "C_domain_and_monotonic_bound",
+      "formula": "count(U<=0 or L<=0 or invalid exp) and check delta_C<=U*scale for L>=U",
+      "unit": "count and relative numerical tolerance",
+      "reference": "positive domain and analytic ratio sqrt(U/L)",
+      "threshold": {
+        "domain_failures": 0,
+        "overflow_or_underflow": 0,
+        "bound_relative_tolerance": 6e-13
+      },
+      "basis": "C formula requires positive finite operands; no epsilon, fallback or implicit clipping",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    },
+    {
+      "metric": "no_unapproved_side_effect",
+      "formula": "count(diffs outside top branch; changes to communication, indexing, time slots or background physics)",
+      "unit": "count",
+      "reference": "V76 source/diagnostic identities",
+      "threshold": 0,
+      "basis": "Minimal isolated paired build",
+      "requirement": "MANDATORY",
+      "unresolved": []
+    }
+  ],
+  "physical_metrics": [
+    {
+      "metric": "original_positive_relative_shift",
+      "formula": "median((candidate-A)/A) on A>0",
+      "unit": "1",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": [
+        0.03473189999261313,
+        0.0011903483239264381,
+        0.01862532824168835
+      ]
+    },
+    {
+      "metric": "original_positive_tail_p95_p99",
+      "formula": "P95 and P99 of abs(delta)/A on A>0 plus absolute delta quantiles",
+      "unit": "1; cm^-3 s^-1",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": {
+        "qnp": {
+          "abs_relative_p95": 5.5591224316660925,
+          "abs_relative_p99": 27.806481394704882,
+          "absolute_p95": 3.040361210976348e-05,
+          "absolute_p99": 0.004777311803116249
+        },
+        "qo2p": {
+          "abs_relative_p95": 0.02524656363010998,
+          "abs_relative_p99": 7.82068739901116,
+          "absolute_p95": 9.994392198503518e-07,
+          "absolute_p99": 0.0005446450335255526
+        },
+        "qn2p": {
+          "abs_relative_p95": 5.320552125437654,
+          "abs_relative_p99": 27.528714603508384,
+          "absolute_p95": 9.335477560472735e-05,
+          "absolute_p99": 0.014013438589179632
+        }
+      }
+    },
+    {
+      "metric": "near_top_rate_two_native_interfaces",
+      "formula": "per-interface paired difference and descriptive unweighted q28+q29",
+      "unit": "cm^-3 s^-1",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": [
+        1.4832096568241417,
+        0.3614290662201398,
+        1.0562713821425473
+      ]
+    },
+    {
+      "metric": "gradient_continuity",
+      "formula": "difference of (q29-q28); with verified ZG additionally divide by dz",
+      "unit": "cm^-3 s^-1; cm^-4 s^-1",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": [
+        9.526024343255374e-05,
+        1.0437201790573167e-05,
+        0.0003031007745581254
+      ]
+    },
+    {
+      "metric": "species_fraction",
+      "formula": "change in q_s/sum(q_s) on timestamps with all species positive in both arms",
+      "unit": "1",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": [
+        0.0019275497440996946,
+        -0.0020207701806963145,
+        9.322043659662156e-05
+      ]
+    },
+    {
+      "metric": "time_evolution",
+      "formula": "paired peak timing, per-step rate changes and cumulative time integral on common support",
+      "unit": "steps; cm^-3 s^-1; cm^-3",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": [
+        1.0267005085725439e-06,
+        1.0119907501531705e-07,
+        3.2667743454580972e-06
+      ]
+    },
+    {
+      "metric": "partial_column",
+      "formula": "spatial trapezoid 0.5*(q28+q29)*dz and cumulative on matched hours",
+      "unit": "cm^-2 s^-1; cm^-2",
+      "reference": "common A/B candidate support; V76 same-state A for replay",
+      "threshold": null,
+      "basis": "Single-column V76 replay characterizes effect size; no independent physical accuracy or uncertainty bound",
+      "requirement": "PENDING_PHYSICAL_BASIS",
+      "unresolved": [
+        "No independent physical tolerance for this column"
+      ],
+      "V77_C_diagnostic_reference": [
+        0.23965137913628554,
+        0.0857015814940274,
+        0.11049863939833093
+      ]
+    }
+  ],
+  "physical_requirements": [
+    "Freeze independent uncertainty or justified tolerances before a confirmatory run.",
+    "Use native ZG matched in step, interface, and column. Retain natively sampled hourly range separately.",
+    "Run a representative strong and quiet control set only under later explicit authorization.",
+    "Report absolute deviations near zero; do not score full-column behavior using only top interval.",
+    "No result-dependent retuning or PASS promotion from numerical viability alone."
+  ]
+}

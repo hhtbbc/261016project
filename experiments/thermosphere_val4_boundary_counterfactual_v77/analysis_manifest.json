@@ -1,0 +1,33 @@
+{
+  "definitions": {
+    "A": "recorded V76 assignment; diagnostic (1.5*U-0.5*L)*scale",
+    "B": "U*scale",
+    "C": "exp(1.5*ln(U)-0.5*ln(L))*scale",
+    "D": "max(0,1.5*U-0.5*L)*scale",
+    "scale": [
+      0.31428571428571433,
+      1,
+      1
+    ]
+  },
+  "near_zero": {
+    "rule": "absolute A at or below each species P1 of |A|, overlaps sign strata",
+    "cutoffs_cm3_s": {
+      "qnp": 1.1917309671035582e-10,
+      "qo2p": 8.106172954594366e-09,
+      "qn2p": 4.0726933441094816e-10
+    }
+  },
+  "relative_rule": "(candidate-A)/abs(A), omitted for A=0",
+  "beyond_ulp": "8 times binary64 eps times sum of operand magnitudes; diagnostic roundoff scale",
+  "quantiles": "linear interpolation",
+  "negative_duration": "number of sampled steps times 60 seconds",
+  "C_domain": {
+    "nonpositive_or_nonfinite_operands": 0,
+    "overflow": 0,
+    "underflow_or_subnormal": 0,
+    "invalid_sample_species": 0
+  },
+  "comparison_scope": "frozen same-state data, no model feedback",
+  "analyzer_SHA256": "4750531d712019335167383e4f666e790269c214776b69f4d1461407f3acce40"
+}

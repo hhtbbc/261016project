@@ -1631,3 +1631,9 @@ VAL8 24,480 步工程通过。VAL7/VAL8 共 82 卷、960 个整点场；两次�
 从 `8e40eaf87dd0d1e678668c080b85d4361b20ad51` 接续。用 `source scripts/activate_tiegcm.sh` 和 `scripts/trace_val4_v76.py build/run` 在 V75 副本仅插桩 aurora/qrj/qinite；三个原生产对象独立重建逐字节一致。GNU Fortran 12.4、Open MPI 5.0.8、O2 和原精度。唯一冷启动 `4dd6ab1f05904b8099e1d4bc7bebb184`，4 rank 各一线程，3220.793 s 墙钟、12902.248 CPU s、1,394,245,632 字节采样 RSS、30 卷共 3,000,439,764 字节。无重试或 DEN 解码。
 
 `scripts/analyze_val4_v76.py` 完成 1,745,985 项复算、36 项 V75 产率对照。界面 29 首次负 O₂⁺、N⁺、N₂⁺ 发生在第 1、352、354 步，极光上边界源项两个中点全正且下方超过上方三倍。第 20541 步复现 elden.F:308，被开方数 −2.76058065772e−37。生产公式和 ELF 未变。V77 仅建议先离线比较非负边界构造，未启动。
+
+## 2026-12-02 V77 VAL4 非负外推离线比较
+
+从 `b3f57717f11cdb64b7b4fcd77802e097012836b4` 接续。用 `source scripts/activate_tiegcm.sh` 及 `scripts/analyze_val4_boundary_counterfactual_v77.py` 从 V76 原 CSV 独立重建 A/B/C/D。标量复核脚本 `scripts/verify_val4_boundary_counterfactual_v77.py` 校验 61,623 条候选行、符号、分位、物种关系及几何求积。仅从原有历史卷读取目标列 342 个整点的原生 ZG，得到界面 28–29 部分柱，分钟缺失不补。无 DEN 读取、模型/MPI 启动或生产物理更改。
+
+B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原界面差但 N⁺/N₂⁺ 增量 80.67%、O₂⁺ 增量 99.48% 为零。C 保持正且连续的对数外推，原正样本尾部变化仍大。冻结配对数值门槛及可比较窗口，物理验收值待依据，未启动配对积分或 V78。

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checked_candidate_rows": 61623,
+  "implementation": "stdlib scalar CSV, math.sqrt form C, statistics inclusive quantiles",
+  "checks": {
+    "four_formulas": 246492,
+    "four_formula_totals": 246492,
+    "N_plus_to_N2_plus": 82164,
+    "independent_counts": 216,
+    "independent_time_sum": 36,
+    "independent_statistics": 2520,
+    "independent_sign_fraction": 192,
+    "independent_difference_of_fractions": 84,
+    "hourly_native_column": 4104,
+    "hourly_accumulated_column": 12,
+    "hourly_column_mean": 12
+  },
+  "max_scaled_difference": {
+    "four_formulas": 9.376250144521208e-15,
+    "four_formula_totals": 7.364959582338168e-15,
+    "N_plus_to_N2_plus": 3.102551415927763e-16,
+    "independent_time_sum": 2.498537618014224e-16,
+    "independent_statistics": 4.3796097959171686e-15,
+    "independent_sign_fraction": 0.0,
+    "independent_difference_of_fractions": 1.1102230246251565e-16,
+    "hourly_native_column": 1.3291250765245089e-16,
+    "hourly_accumulated_column": 1.0885831285941584e-15,
+    "hourly_column_mean": 2.3807946001501993e-16
+  },
+  "column_integral": "342 hourly paired native ZG intervals, no minute imputation and no DEN reads",
+  "verifier_SHA256": "a5cd805c2ec9ae2a9d78a7ab2f36fd1e562ca8b1394a045a21e7c3032b4230c0"
+}

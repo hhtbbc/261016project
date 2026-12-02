@@ -1,0 +1,42 @@
+{
+  "hashes": {
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/aurora_boundary_trace.csv": "619264e148b95730c7a3527310883692c4dbe7d9572ed08b1c74be68a8a31682",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/build_manifest.json": "9c538e6b34e76419d0cc80a63a26501c4dc056885290209f877d5045d61a7bc0",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/diagnostic_source.diff": "cd013bbc98d55608570a1cd53dece69572b253e0731a0a5829e0ef4c183c6e64",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/execution_claim.json": "1f6bd5c5cce7512c8dba548ef9d911de3a1893e689efa0b3ad164702672b3aaf",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/figures/auroral_top_extrapolation.png": "b6a35334536f123e1318d5cef4e730064e57dcd3065206278c3e9cac1ae62ed9",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/figures/first_negative_stage_comparison.png": "d3d3a095ece3f7da8871d9fd8ecdf6f9119a2e480f5451a0a9fdafb19ca50868",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/figures/ion_rates_full_window.png": "3a271788327074b2c2030c3d25755ce7c628fc65a1e1c2357e0f54dba6e024f4",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/first_negative_evidence.json": "0ec255d3d55491c9118db5a9beb5fdd184e31a87cac86d71f5299ef626f97d09",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/ion_source_stage_comparison.csv": "f4d6e08c1b7f02acfc8075b17069cbd7a8a15eeae7b2e376e658244d6b36d46f",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/qinite_production_trace.csv": "c3a10dec3cdadd2e54202e84ed8f53ab895d91c8552840be6788ecaa8293636d",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/qrj_production_trace.csv": "2e6e396300539e2b843ef642917331ef08ad9a3aaa263afa0b410cfe0177785f",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/run_receipt.json": "6205daeb0b85bc1f146cfe2d3d144b5854c242c7c2f9127827fe1c0452dac941",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/source_identity.json": "238a5c7e9e06def0e6fa40a5528130e1a428d51e0a20a2e4e3d223d90a42f2ce",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/data_local/repro/rank_000.log": "3576e8b5aedeff54b3a3c0d158e2fbc96d28fdd2c2b92e5c9647ee3f6d9d151e",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/data_local/repro/rank_001.log": "1333d54bef7e5e5990e8f3eeafec7c7f228d47320642cf69bcafcb094ed4b8d2",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/data_local/repro/rank_002.log": "a67c632066fce6c3d8ff7cf6bb195a3f3ad41533bdc4e87f069f1e2452cde9ce",
+    "experiments/thermosphere_val4_ion_production_first_negative_v76/data_local/repro/rank_003.log": "f9cfd7af3b2680b5969250d1e0b03cce250a5a5f13bf339265dc0ee6df8fd7c3"
+  },
+  "CSV_rows": {
+    "stage_comparison": 41082,
+    "aurora_boundary": 164328,
+    "qrj": 205410,
+    "qinite": 123246
+  },
+  "samples": 20541,
+  "seconds_per_step": 60,
+  "first_UTC": "2025-10-29T00:01:00+00:00",
+  "last_UTC": "2025-11-12T06:21:00+00:00",
+  "interfaces": [
+    28,
+    29
+  ],
+  "rank": 2,
+  "i": 34,
+  "j": 31,
+  "missing": 0,
+  "duplicate": 0,
+  "imputed": 0,
+  "weighting": "minute interface records are unweighted; hourly ZG subanalysis is separate"
+}
