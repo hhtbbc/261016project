@@ -1,0 +1,80 @@
+{
+  "lamdas": {
+    "field": "lam1",
+    "actual_source": "lamdas.F",
+    "source_SHA256": "dcd4b42d10053d9a7d2692827f93771d6824d2850a910bba385846d442097230",
+    "production_object_SHA256": "d1b2e2ea32d47864db1e8c6fa4ca633a3fbf6aaebab429ffc86b90e4b400d0e8",
+    "reproduced_object_SHA256": "d1b2e2ea32d47864db1e8c6fa4ca633a3fbf6aaebab429ffc86b90e4b400d0e8",
+    "compile": [
+      "/workspace/data/20261016/.envs/tiegcm/bin/mpifort",
+      "-fdefault-real-8",
+      "-fno-range-check",
+      "-I.",
+      "-I/workspace/data/20261016/third_party/TIEGCM2.0/src",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-I/workspace/data/20261016/.envs/tiegcm/mod",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-O2",
+      "-DLINUX",
+      "-DMPI",
+      "-c",
+      "-o",
+      "lamdas.o",
+      "/workspace/data/20261016/third_party/TIEGCM2.0/src/lamdas.F"
+    ],
+    "dependency_source_SHA256": {
+      "dynamics.F": "1823849bbdf3a5ff97e20276b5187518edc69fd6b857045ba372992cdb6ba3c1",
+      "fields.F": "3182f3c4993ee8252f3168bfe4a0fa8a4f04d1f4f2c9f8bfaf60cd92e5598004",
+      "hdif.F": "3f0a2f81c18e97e893e36fd2aca8aa253397a7692e0fb04bc879d4c1920ebab1",
+      "qjoule.F": "4155ba246b55f188b90b3d1593f22e4403b83eb631f52715e0e223d6ef97c3db"
+    },
+    "output": "lamda1(28,34)",
+    "caller_latitude": 31,
+    "producer_line": 358,
+    "producer_statement": "lamda1(k+1,i) = sqrt(lamda1tmp(k,i)*lamda1tmp(k+1,i))",
+    "k_in_producer_loop": 27,
+    "unobserved_midpoints": [
+      27,
+      28
+    ],
+    "f3d_registry_index": 43,
+    "hdif_pack_count": 16,
+    "physical_longitude_is_interior": true,
+    "proof_boundary": "Unique compiled local producer identified; runtime sqrt arguments were not sampled."
+  },
+  "qjoule": {
+    "source": "third_party/TIEGCM2.0/src/qjoule.F",
+    "source_SHA256": "4155ba246b55f188b90b3d1593f22e4403b83eb631f52715e0e223d6ef97c3db",
+    "production_object": "experiments/tiegcm2_apex2023_v1/qjoule.o",
+    "production_object_SHA256": "da395a9b2aaef5c8187d5d214b2e84571fe3da1e4da4b2cb8e1fdf2ce76ab722",
+    "reproduced_SHA256": "da395a9b2aaef5c8187d5d214b2e84571fe3da1e4da4b2cb8e1fdf2ce76ab722",
+    "exact_object_identity": true,
+    "original_compile": [
+      "/workspace/data/20261016/.envs/tiegcm/bin/mpifort",
+      "-fdefault-real-8",
+      "-fno-range-check",
+      "-I.",
+      "-I/workspace/data/20261016/third_party/TIEGCM2.0/src",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-I/workspace/data/20261016/.envs/tiegcm/mod",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-I/workspace/data/20261016/.envs/tiegcm/include",
+      "-O2",
+      "-DLINUX",
+      "-DMPI",
+      "-c",
+      "-o",
+      "qjoule.o",
+      "/workspace/data/20261016/third_party/TIEGCM2.0/src/qjoule.F"
+    ],
+    "production_ELF_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776"
+  },
+  "build_inputs": {
+    "Makefile": "08a70a47e7793bba73a9ead5d26fa997718c14d0599ea9488e28dd2339fc51cc",
+    "Make.env": "4c7ce67f7c7052fc1ba5862cc43155eadfa5c62f59895d8046de21c9c15708a5",
+    "Srcfiles": "8a7a7d15c7f5bd5d491b7e5542c9e3e12e12b2791257ef58d2ee31e788e5127a"
+  }
+}

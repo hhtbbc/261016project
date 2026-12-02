@@ -1,0 +1,123 @@
+{
+  "first_observed_nonfinite": {
+    "stage": "INPUT",
+    "UTC": "2025-11-12T06:21:00+00:00",
+    "step": 20541,
+    "itp": 1,
+    "itc": 2,
+    "rank": 2,
+    "i": 34,
+    "j": 31,
+    "k": 28,
+    "values": {
+      "nop": "nan"
+    }
+  },
+  "upstream_producer": {
+    "caller": "dynamics.F:351\u2013372; same-step producer before line 395",
+    "output_assignment": "elden.F:218\u2013221",
+    "quartic_solver_call": "elden.F:191",
+    "proof": "Static source mapping. Its operands were not instrumented.",
+    "source_and_object_SHA256": {
+      "elden.F": "2f2d474fd263bd6ecf60ee7acbe86ad617df220315c63b23bb609b4f3db58d77",
+      "elden.o": "80fef564eff707ca82dde540e988c29f4a35998faa75687f1c70f6c7f7ffff64",
+      "dynamics.F": "1823849bbdf3a5ff97e20276b5187518edc69fd6b857045ba372992cdb6ba3c1"
+    }
+  },
+  "rank_2_exit": 74,
+  "launch_count": 1,
+  "stop": [
+    {
+      "reason": "INPUT",
+      "step": 20541,
+      "rank": 2,
+      "i": 34,
+      "j": 31,
+      "k": 28
+    }
+  ],
+  "products": [
+    {
+      "stage": "PRODUCT",
+      "step": 20540,
+      "rank": 2,
+      "i": 34,
+      "j": 31,
+      "k": 27,
+      "itp": 2,
+      "itc": 1,
+      "UTC": "2025-11-12T06:20:00+00:00",
+      "line": 358,
+      "midpoint_27": 3.3710916113818957e-07,
+      "midpoint_28": 1.041982192368996e-07,
+      "product": 3.512617427904439e-14,
+      "negative": false,
+      "zero": false,
+      "finite": true,
+      "overflow": false,
+      "tiny_result": false,
+      "invalid_zero_times_inf": false
+    }
+  ],
+  "actual_sqrt_outputs": [
+    {
+      "stage": "SQRT_OUTPUT",
+      "step": 20540,
+      "rank": 2,
+      "i": 34,
+      "j": 31,
+      "k": 27,
+      "itp": 2,
+      "itc": 1,
+      "UTC": "2025-11-12T06:20:00+00:00",
+      "line": 358,
+      "lamda1_interface_28": 1.8741978091718172e-07
+    }
+  ],
+  "diagnostic_arithmetic": [
+    {
+      "step": 20540,
+      "k": 27,
+      "pedersen_terms_before_qe_fac": {
+        "O+": 0.0023686644449112107,
+        "O2+": 1.2486236074742127e-05,
+        "NO+": 0.000133609053899815,
+        "electron": 4.953699623756435e-06
+      },
+      "electron_collision_terms_before_gyro_and_factor": {
+        "N2": 0.00036395600834359597,
+        "O2": 8.570147040028773e-06,
+        "O": 0.03147554105120757
+      },
+      "electron_factor": 0.4999682014047294,
+      "rnu_ne": 1.463631809365808e-08
+    },
+    {
+      "step": 20540,
+      "k": 28,
+      "pedersen_terms_before_qe_fac": {
+        "O+": 0.0005612123929368334,
+        "O2+": -5.5037581758999625e-06,
+        "NO+": -0.00018302135057483187,
+        "electron": -1.057042315384324e-07
+      },
+      "electron_collision_terms_before_gyro_and_factor": {
+        "N2": 2.920829077223182e-08,
+        "O2": 2.184304758396739e-08,
+        "O": 0.012746396515960875
+      },
+      "electron_factor": 0.46464459627929733,
+      "rnu_ne": 5.857845625260284e-09
+    }
+  ],
+  "independent_check_count": 8,
+  "max_absolute_recalculation_difference": 0.0,
+  "traced_records": 16,
+  "production_ELF_SHA256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "rank_log_SHA256": {
+    "rank_000.log": "0bc2862f92219030873483e8b566eb942ef63000a41843be8e793e138cc5971d",
+    "rank_001.log": "295933e7f384e93fec0e93bc7d8a85b3dec698dd404b58864ba211d10ee8933e",
+    "rank_002.log": "e4850e8806852bb58693b82ae23806602ff3d892a18fa0eced5173e8f89bf893",
+    "rank_003.log": "c70cb656ca8c6a1f2ea7db2b49eae1ddfa62d613d938bd7e08539702e6048fbb"
+  }
+}

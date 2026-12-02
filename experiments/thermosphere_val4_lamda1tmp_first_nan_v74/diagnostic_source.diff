@@ -1,0 +1,180 @@
+--- production/lamdas.F
++++ diagnostic/lamdas.F
+@@ -20,6 +20,10 @@
+       use addfld_module,only: addfld
+       use diags_module,only: mkdiag_SIGMAPED,mkdiag_SIGMAHAL,
+      |                       mkdiag_LAMDAPED,mkdiag_LAMDAHAL
++      use,intrinsic :: ieee_arithmetic,only: ieee_is_finite
++      use init_module,only: istep,iyear,iday,secs
++      use mpi_module,only: mytid
++      use fields_module,only: itp,itc
+       implicit none
+ !
+ ! Input args:
+@@ -47,6 +51,8 @@
+      |  hall_out ! hall conductivity (siemens/m) (will be input to dynamo)
+ !
+ ! Local:
++      logical :: trace74
++      real :: probe74(20),prod74,ion74(4)
+       integer :: k,i,l,lonbeg,lonend,i0,i1
+       real :: sqrt_te         ! sqrt(te)
+       real,parameter :: qe=1.602e-19,  ! electron charge (coulomb)
+@@ -113,6 +119,13 @@
+ !    |  op,   ! O+  number density (1/cm3)
+ !    |  nop   ! NO+ number density (1/cm3)
+ 
++      trace74=(mytid.eq.2.and.lat.eq.31.and.
++     |  istep.ge.20540.and.istep.le.20541)
++      if (mytid.eq.2.and.lat.eq.31.and.istep.eq.20542) then
++        write(6,*) 'V74 STOP FINITE_WINDOW',istep,mytid,34,lat,27
++        flush(6)
++        stop 75
++      endif
+       i0 = lon0 ; i1 = lon1
+ 
+ !     call addfld('TN_lam',' ',' ',tn(:,i0:i1),
+@@ -188,6 +201,20 @@
+ !
+       do i=lon0,lon1
+         do k=lev0,lev1-1
++          if (trace74.and.i.eq.34.and.k.ge.27.and.k.le.28) then
++            probe74=(/ tn(k,i),ti(k,i),te(k,i),barm(k,i),barm(k+1,i),
++     |        o1(k,i),o2(k,i),n2(k,i),op(k,i),o2p(k,i),nop(k,i),
++     |        bgauss(i),qe_fac(i),colfac,p0,expz(k),boltz,avo,
++     |        omega_e_inv(i),omega_op_inv(i) /)
++            write(6,*) 'V74 INPUT', istep, mytid, i,lat,k,
++     |        itp,itc,iyear,iday,secs,probe74
++            flush(6)
++            if (.not.all(ieee_is_finite(probe74))) then
++              write(6,*) 'V74 STOP INPUT',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           tnti(k,i) = 0.5*(ti(k,i)+tn(k,i))           ! ave of tn & ti
+ !
+ ! O2 collision frequencies:
+@@ -248,6 +275,19 @@
+ !
+       do i=lon0,lon1
+         do k=lev0,lev1-1
++          if (trace74.and.i.eq.34.and.k.ge.27.and.k.le.28) then
++            probe74=(/ tnti(k,i),rnu_o2p_o2(k,i),rnu_op_o(k,i),
++     |        xnmbar(k,i),o1_cm3(k,i),o2_cm3(k,i),n2_cm3(k,i),
++     |        omega_o2p_inv(i),omega_nop_inv(i), (0.,l=1,11) /)
++            write(6,*) 'V74 PRE_COLLISION', istep, mytid, i,lat,k,
++     |        itp,itc,iyear,iday,secs,probe74
++            flush(6)
++            if (.not.all(ieee_is_finite(probe74))) then
++              write(6,*) 'V74 STOP PRE_COLLISION',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           rnu_o2p(k,i) = (rnu_o2p_o2(k,i)*o2_cm3(k,i) +
+      |                    rnu_o2p_o (k,i)*o1_cm3(k,i) +
+      |                    rnu_o2p_n2(k,i)*n2_cm3(k,i))*omega_o2p_inv(i)
+@@ -307,6 +347,20 @@
+           ne(k,i) = op(k,i)+o2p(k,i)+nop(k,i) 
+ !
+ ! Pedersen conductivity [S/m] (half level):
++          if (trace74.and.i.eq.34.and.k.ge.27.and.k.le.28) then
++            probe74=(/ rnu_op(k,i),rnu_o2p(k,i),
++     |        rnu_nop(k,i),rnu_ne(k,i),
++     |        op(k,i),o2p(k,i),nop(k,i),ne(k,i),qe_fac(i),
++     |        1.-1.21e-4*te(k,i),sqrt(te(k,i)),(0.,l=1,9) /)
++            write(6,*) 'V74 SIG_INPUT', istep, mytid, i,lat,k,
++     |        itp,itc,iyear,iday,secs,probe74
++            flush(6)
++            if (.not.all(ieee_is_finite(probe74))) then
++              write(6,*) 'V74 STOP SIG_INPUT',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           sigma_ped(k,i) = qe_fac(i)*
+      |      ((op (k,i)*rnu_op (k,i)/(1.+rnu_op (k,i)**2))+
+      |       (o2p(k,i)*rnu_o2p(k,i)/(1.+rnu_o2p(k,i)**2))+
+@@ -314,6 +368,17 @@
+      |       (ne (k,i)*rnu_ne (k,i)/(1.+rnu_ne (k,i)**2)))
+ !
+ ! Hall conductivity [S/m] (half level):
++          if (trace74.and.i.eq.34.and.k.ge.27.and.k.le.28) then
++            probe74=(/ sigma_ped(k,i), (0.,l=1,19) /)
++            write(6,*) 'V74 PEDERSEN', istep, mytid, i,lat,k,
++     |        itp,itc,iyear,iday,secs,probe74
++            flush(6)
++            if (.not.all(ieee_is_finite(probe74))) then
++              write(6,*) 'V74 STOP PEDERSEN',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           sigma_hall(k,i) = qe_fac(i)*
+      |      (ne (k,i)/(1.+rnu_ne (k,i)**2)-
+      |       op (k,i)/(1.+rnu_op (k,i)**2)-
+@@ -340,8 +405,33 @@
+ !
+       do i=lon0,lon1
+         do k=lev0,lev1-1
++          if (trace74.and.i.eq.34.and.k.ge.27.and.k.le.28) then
++            probe74=(/ sigma_ped(k,i),bgauss(i),avo,xnmbar(k,i),
++     |        (1.e-4*bgauss(i))**2,1.e3*xnmbar(k,i),
++     |        (sigma_ped(k,i)*(1.e-4*bgauss(i))**2)*avo,
++     |        (0.,l=1,13) /)
++            write(6,*) 'V74 MIDPOINT_INPUT', istep, mytid, i,lat,k,
++     |        itp,itc,iyear,iday,secs,probe74
++            flush(6)
++            if (.not.all(ieee_is_finite(probe74))) then
++              write(6,*) 'V74 STOP MIDPOINT_INPUT',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           lamda1tmp(k,i) = (sigma_ped(k,i)*(1.e-4*bgauss(i))**2)*avo/
+      |                     (1.e3*xnmbar(k,i))
++          if (trace74.and.i.eq.34.and.k.ge.27.and.k.le.28) then
++            probe74=(/ lamda1tmp(k,i), (0.,l=1,19) /)
++            write(6,*) 'V74 MIDPOINT', istep, mytid, i,lat,k,
++     |        itp,itc,iyear,iday,secs,probe74
++            flush(6)
++            if (.not.all(ieee_is_finite(probe74))) then
++              write(6,*) 'V74 STOP MIDPOINT',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           lamda2tmp(k,i) = (sigma_hall(k,i)*(1.e-4*bgauss(i))**2)*avo/
+      |                     (1.e3*xnmbar(k,i))
+         enddo ! k=lev0,lev1-1
+@@ -355,7 +445,29 @@
+ !    |      e12.4,' lamda1tmp(k+1,i)=',e12.4)") lat,i,k,
+ !    |      lamda1tmp(k,i),lamda1tmp(k+1,i)         
+ 
++          if (trace74.and.i.eq.34.and.k.eq.27) then
++            prod74=lamda1tmp(k,i)*lamda1tmp(k+1,i)
++            write(6,*) 'V74 PRODUCT',istep,mytid,i,lat,k,
++     |        itp,itc,iyear,iday,secs,lamda1tmp(k,i),
++     |        lamda1tmp(k+1,i),prod74
++            flush(6)
++            if (.not.ieee_is_finite(prod74).or.prod74.lt.0.) then
++              write(6,*) 'V74 STOP SQRT_INPUT',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           lamda1(k+1,i) = sqrt(lamda1tmp(k,i)*lamda1tmp(k+1,i))
++          if (trace74.and.i.eq.34.and.k.eq.27) then
++            write(6,*) 'V74 SQRT_OUTPUT',istep,mytid,i,lat,k,
++     |        itp,itc,iyear,iday,secs,lamda1(k+1,i)
++            flush(6)
++            if (.not.ieee_is_finite(lamda1(k+1,i))) then
++              write(6,*) 'V74 STOP SQRT_OUTPUT',istep,mytid,i,lat,k
++              flush(6)
++              stop 74
++            endif
++          endif
+           lamda2(k+1,i) = sqrt(lamda2tmp(k,i)*lamda2tmp(k+1,i))
+         enddo ! k=lev0,lev1-1
+ ! Bottom boundary:

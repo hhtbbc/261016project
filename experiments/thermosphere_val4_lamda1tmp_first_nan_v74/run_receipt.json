@@ -1,0 +1,30 @@
+{
+  "run_id": "ae18c5aed01749f0ac8d65a71459a3ee",
+  "UTC_finished": "2026-12-02T02:15:13.429612Z",
+  "returncode": 14,
+  "wall_s": 3078.0984259694815,
+  "peak_RSS": 1088974848,
+  "cpu_s": 6157.942819,
+  "cleanup": true,
+  "stop_reason": null,
+  "output_bytes": 3000439764,
+  "volumes": 30,
+  "argv": [
+    "/workspace/data/20261016/.envs/tiegcm/bin/mpirun",
+    "-np",
+    "4",
+    "/workspace/data/20261016/.venv310/bin/python",
+    "/workspace/data/20261016/src/runtime/tiegcm_rank_exit.py",
+    "--model",
+    "/workspace/data/20261016/experiments/thermosphere_val4_lamda1tmp_first_nan_v74/data_local/build/tiegcm2.0",
+    "--run-id",
+    "ae18c5aed01749f0ac8d65a71459a3ee",
+    "--model-sha",
+    "4f34b70119b1d9a34ce857c65f95e7546848a5bc7698721f177f72cfc5b87c74",
+    "--input-sha",
+    "959424a63d5d8fd7b5a4182845440f10d1aa706e312a8b7f3c613bb04103534f"
+  ],
+  "status_SHA256": "c05278e5c1cd772d23de8301d1301c31be3e5e14caf9ed333a86612dbcb4fba1",
+  "DEN_decodes": 0,
+  "retries": 0
+}
