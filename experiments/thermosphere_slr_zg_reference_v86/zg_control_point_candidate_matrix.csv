@@ -1,0 +1,9 @@
+candidate,external_evidence,native_evidence,decision
+NCAR TIE-GCM 2.0 guide and reference cases,no matched UTC/XYZ found,defines native grid,NO_ACCEPTED_PAIR
+NCAR gcmprocpy,none independently validated in reviewed example,ZG column coordinates exist,NO_ACCEPTED_PAIR
+Swarm COM or SLR,external orbit or range available,no paired native ZG,NO_ACCEPTED_PAIR
+External atmospheric profiles,independent geolocation possible,no authoritative matched native ZG and uncertainty located,NO_ACCEPTED_PAIR
+Kodikara et al. 10.1029/2017JA025118,independent satellite geolocation,along-track interpolation with no native-to-external control pairs identified,NO_ACCEPTED_PAIR
+10.1029/2025SW004472,Swarm positions and density comparison,interpolation sensitivity without zero-surface controls,NO_ACCEPTED_PAIR
+Maintainer-supplied transform,not received,not received,MANUAL_REVIEW_REQUIRED
+Synthetic geometry,generated XYZ,generated assumptions,SOFTWARE_TEST_ONLY

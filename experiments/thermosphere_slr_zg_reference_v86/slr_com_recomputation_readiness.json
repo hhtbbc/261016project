@@ -1,0 +1,10 @@
+{
+  "status": "BLOCKED_PHYSICAL_RANGE_MODEL_INPUTS",
+  "COM_reference": "CONDITIONAL_COM_REFERENCE",
+  "satellite": {"name": "Swarm-A", "ILRS_ID": 1306702, "SIC": 8007, "NORAD": 39452, "SP3_ID": "L47"},
+  "confirmed": ["pinned SP3ACOM 0201 IGb14 CoM P/V", "dated CRD1 two-way normal points", "H4 correction flags, C0, calibration, weather and session records inventoried", "frozen time and Earth-orientation data available", "ILRS published LRA phase center in spacecraft frame in mm: [-2420,520,-31]"],
+  "not_admitted": ["dated station XYZ, velocities and eccentricities at exact system reference points, frame transformations and station displacement models", "time-aligned spacecraft attitude and dated CoM to LRA correction including optical signature", "verified tropospheric model and station range bias, EOP and consistent tide conventions", "report-specific pass/normal-point selection, residual sign and fitted versus withheld status"],
+  "future_computation": "Use transmit UTC (event 2); solve for bounce and receive times with station and satellite in a common inertial frame, accounting for Earth rotation without double-counting Sagnac, applicable relativistic delay, atmosphere and reflector corrections. Honor every CRD correction flag before computing observed minus computed one-way-equivalent range.",
+  "range_residual_samples_computed": 0,
+  "full_rate_downloaded": false
+}

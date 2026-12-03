@@ -1,0 +1,4 @@
+V86 audited main against local/tracking/remote 89e061add6d1ebf5b79bb553fd0ad3071252cd4a and preserved existing STATUS/WORKLOG edits. Rechecked V85 checksum list and staged V83/V85 immutability.
+Re-rendered actual SP3AVAL pages 6–9 from V85 pinned originals with fitz. No density products opened. Inspected official ILRS/EDC/NCAR references and targeted only two dated EDC Normal Point granules. First exploratory parser needed integer CRD-version normalization and case-insensitive H1 boundaries; audited exact bytes and valid session headers in final script.
+Ran frozen orbit environment PYTHONPATH=src OPENBLAS_NUM_THREADS=1 python -B scripts/verify_sp3_interpolation_v86.py with ulimit CPU 600 s and address-space 4 GiB. Initial smoke test corrected UTC midnight derivation; final completed in 9.807 s wall, 9.686 s user, 0.120 s system.
+No range residual prediction, density reads, spatial registration, forecast, scoring, orbit propagation, model run or external outreach.

@@ -1676,3 +1676,7 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V85 Swarm-A 轨道参考质量与 ZG 登记
 
 项目轨道环境与 Python -B 执行 ESA 精确目录核对、无登录六份 ZIP 获取、独立 CRC/SHA/XML 和冻结 GPS 到 UTC 校验。两份 0201 COM 均 8640 个 10 s P/V；SP3AVAL 页 8 SLR 图注分别 −0.2±0.2 cm 与 −0.5±2.8 cm。DNSAVAL 只审结构和图例，历史目录无 DNSAACC/TDAAVAL 目标日配对。0504 输出点与 ZG 外部基准仍未验证，控制点 0；2022 单年仅设计。V37 和 V83 协议保持，未运行模型、评分、轨道传播或解封密度。入口 reports/THERMOSPHERE_SWARM_REFERENCE_QUALITY_AND_ZG_REGISTRATION_V85.md。
+
+## 2026-12-03 V86 SLR 轨道证据与 ZG
+
+核验 V85 文件和真实 SP3AVAL 页 6–9；公开 EDC 两日 CRD v1 共 56,073 字节，28/244 条正常点，经 SHA、系统编号及会话清单独立复核。项目轨道环境 Python -B 执行 0201 留点，无测距复算、密度解封、轨道传播或对外联系。ZG 未找到权威外部零面或合格控制点；V2.2 咨询包待人工审核。下一步闭合测距配置、SLR 星历对应和模型外部控制点。入口 reports/THERMOSPHERE_SLR_TO_COM_TRACEABILITY_AND_ZG_DATUM_V86.md。

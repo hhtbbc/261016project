@@ -1,0 +1,7 @@
+source,confirmed,limit
+https://www.hao.ucar.edu/modeling/tgcm/tiegcm2.0/userguide/html/grid.html,5 deg geographic grid and east-positive longitude; pressure interfaces,exact geodetic latitude and terrestrial realization unspecified
+https://download.hao.ucar.edu/pub/stans/tgcm/ZCoordinates.pdf,Zp logarithmic pressure; Z fixed-g geopotential height; ZG variable-gravity geometric height; ZGMID midpoint,no independently checked external zero surface
+https://www.hao.ucar.edu/modeling/tgcm/tiegcm2.0/userguide/html/diags.html,2.0 diagnostics and units,compiled source and real local metadata govern grid staggering
+https://github.com/NCAR/tiegcm/tree/da712811d925376ff8ef40ff64bda7cc070ca661/src,cons/lbc set background or default zbound plus configured perturbations; addiag bottom Z equals z_lbc; calczg bottom ZG equals bottom Z; getapex bridges to magnetic grid,apex convention and effective gravity radius do not define dynamic ZG datum
+https://www.hao.ucar.edu/modeling/tgcm/tiegcm2.0/release/html/release_notes.html,optional climatological lower boundary and ZGMID output,climatology provenance does not establish external reference surface
+https://github.com/NCAR/gcmprocpy,height interpolation within model using ZG,no independently validated 2.0 ITRS-to-ZG transform found
