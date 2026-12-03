@@ -1,0 +1,33 @@
+{
+  "density_layer": {
+    "primary": "DNSAPOD_2_ 0301 sealed",
+    "secondary": "DNSAACC only following day/product/quality admission",
+    "agreement_interpretation": "different retrieval paths with correlated errors",
+    "require": [
+      "exact identity and quality reports",
+      "matched UTC and orbit footprint",
+      "prefrozen quality and common masks",
+      "matched usable bandwidth and orbit/day statistics"
+    ]
+  },
+  "orbit_layer": {
+    "primary_candidate": "SP3ACOM_2_ with same-release SP3AVAL",
+    "MOD_0504": "lineage and consistency checks; reference point unresolved",
+    "independent_orbit_quality": "day-specific evidence such as SLR"
+  },
+  "vertical_layer": {
+    "status": "EXTERNAL_DATUM_UNVERIFIED",
+    "verified_external_control_points": 0,
+    "require": "authoritative physically defined and independently checked external-to-model mapping"
+  },
+  "formal_state": "V37_FORMAL_VALIDATION_BLOCKED",
+  "2022_exploration": "separately authorized design only; never a substitute for the frozen pair",
+  "labels_accessed": false,
+  "forecast_protocol_changed": false,
+  "runs_launched": 0,
+  "sequence": [
+    "qualify density and orbit assets and ZG mapping",
+    "admit independent density validation under frozen protocol",
+    "only then authorize real matched SGP4/NRLMSIS/TIE-GCM orbit comparison"
+  ]
+}

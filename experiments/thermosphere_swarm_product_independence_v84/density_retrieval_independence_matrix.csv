@@ -1,0 +1,8 @@
+dimension,DNSxPOD,DNSxACC,independence_assessment,evidence
+density signal,GPS/POD estimated non-gravitational acceleration,Onboard accelerometry corrected and calibrated,Distinct sensors and retrieval paths with GPS calibration coupling,10.1016/j.asr.2020.01.004;10.1186/s40623-016-0474-5
+orbit auxiliary,MOD for ancillary coordinates,MOD ancillary coordinates plus SP3 COM in processing,Shared MOD with additional correlated POD dependencies,ESA product definitions and V83 HDR
+time,UTC nominal 30 s,UTC nominal 10 s,Common time convention; actual exact epoch overlap needs admitted ACC files,ESA product definitions
+frame,MOD source and density ancillary geodetic fields,MOD source for position; SP3 COM state input,Shared frame chain; per-release realization and reference point require checking,ESA product definitions and V83 HDR
+aerodynamics,Attitude and dynamics feed density inversion,Attitude and dynamics feed density inversion,Shared susceptibility to projected area mass accommodation and radiation; actual model revisions unverified,ESA product definitions;10.1016/j.asr.2024.02.057
+bandwidth,GPS smoothing in published retrieval,Accelerometer has additional short-scale information subject to noise and calibration,Some higher-frequency information differs; low-frequency calibration can retain GPS error,10.1016/j.asr.2020.01.004;10.1186/s40623-016-0474-5
+scientific evaluation,Sealed 0301 labels,Potential same-day second estimator,Correlated robustness comparison; independence from training requires disjoint events and frozen protocol,V83 freeze

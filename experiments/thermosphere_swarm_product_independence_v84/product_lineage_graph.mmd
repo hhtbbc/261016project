@@ -1,0 +1,22 @@
+flowchart LR
+  G["GPS observations / GPSx_RO_1B"] -->|L1B algorithm §8.2| M["MODx_SC_1B"]
+  X["Precise GNSS orbits and EOP"] -->|L1B algorithm §8.2| M
+  G -->|COM catalogue| C["SP3xCOM · CoM"]
+  M -->|COM catalogue| C
+  A["STRxATT · attitude"] -->|COM catalogue| C
+  Y["SC_xDYN · mass and geometry"] -->|COM catalogue| C
+  Z["IGS / IERS / CODE"] -->|COM catalogue| C
+  G -.->|published POD estimation| P["ACCxPOD"]
+  P -->|POD catalogue| D["DNSxPOD"]
+  M -->|POD catalogue and 0301 HDR · ancillary position| D
+  A -->|POD catalogue| D
+  Y -->|POD catalogue| D
+  R["Onboard accelerometer"] -.->|calibration study| E["ACCx_AE"]
+  P -.->|documented GPS calibration path · target release unverified| E
+  E -->|ACC catalogue| F["DNSxACC"]
+  C -->|ACC catalogue · exact SP3_COM release unverified| F
+  M -->|ACC catalogue · ancillary position| F
+  A -->|ACC catalogue| F
+  Y -->|ACC catalogue| F
+  Q["AUX IER / AER / F10 / KP"] -->|ACC catalogue| F
+  D ---|shared inputs can correlate errors| F

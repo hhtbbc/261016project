@@ -1,0 +1,8 @@
+item,evidence,confirmed,status
+MODA_0504,V83 actual SP3 and HDR; ESA L1B algorithm 6.15 §8.2,IGS08 GPS L47 1 s and antenna calibration label,OUTPUT_POINT_PCO_WORKFLOW_TIDE_UNVERIFIED
+IGS08,https://www.ngs.noaa.gov/web/news/mycs1.shtml,IGS realization aligned to ITRF2008 with frame reference epoch 2005.0,FRAME_CONVENTION_ONLY
+SP3xCOM,ESA product definition 10.57780/esa-8579355,ITRF spacecraft CoM state,PRODUCT_FAMILY_CONFIRMED_SUMMER_FILE_HEADER_PENDING
+SP3ACOM_0203,V84 local headers and SHA,IGS20 GPS L47 position and velocity at 10 s,DAY_SPECIFIC_VAL_NOT_LOCAL
+0301 coordinates,V82 and V83; 10.57780/esa-ef59315,GRS80 geodetic ancillary coordinates and exact MOD lineage,RELEASE_FRAME_POINT_AND_COPY_RULE_UNVERIFIED
+ZG lower boundary,docs/TIEGCM_SWARM_COORDINATE_DATUM.md; NCAR ZCoordinates and diagnostics,Native geometric height reconstructed from model hydrostatics; bottom tied to model lower boundary,EXTERNAL_DATUM_UNVERIFIED
+ZG registration,NCAR ZCoordinates and v2 grid/diagnostics; V83,0 independent external height control points,NO_VERIFIED_ITRS_TO_NATIVE_ZG_TRANSFORM

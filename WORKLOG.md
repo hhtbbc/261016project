@@ -1668,3 +1668,7 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V83 ESA 0504 实物核验与主线协议
 
 显式检查根目录和一级目录，找到两份 0504 ZIP 与 11 月请求 PDF。Python -B 以现有轨道环境验六成员 ZIP CRC、SHA、HDR、EEF、SP3 和冻结时间数据。两轨 IGS08/GPS/L47，各 86,400 个完整 P/V 历元；0301 各 2,880 共时，参考点与 0301 精确地固实现缺失，空间配准未执行。两个 0301 HDR 均直接引用对应 0504，产品有共同处理血缘。12 月发件为用户转述，原文件留服务器。预检发现 EOF 补空格后修正审计器，成功 CPU 7.932 s、峰 RSS 265780 KiB。冻结原生 +1/+3/+6h、方法角色和指标。2021 官方 Fobs 两处缺测、2022 驱动完整；V37 与 ZG 外部登记仍阻断。无密度解封、积分、训练、预测、评分、传播或科学数据下载。报告 reports/THERMOSPHERE_ESA_0504_SP3_DELIVERY_AND_MAINLINE_PROTOCOL_V83.md。完成即停。
+
+## 2026-12-03 V84 Swarm-A 密度与轨道产品血缘
+
+使用项目轨道环境、Python -B、ESA 目录和 SHA/头部只读核验。两日 COM/VAL 0201、DNSAVAL 0301 有目录项，无同日 DNSAACC/TDAAVAL；五份 2023 0203 文件头与保护 SHA 一致，逐日质量资料待取。项目内独立复核和保护 V83 证据。交付见 reports/THERMOSPHERE_SWARM_DENSITY_REFERENCE_INDEPENDENCE_AND_PRODUCT_LINEAGE_V84.md 及 V84 实验目录。密度继续封存，无科学下载、模型运行、评分、轨道传播或对外发信。下一步优先验收同版数据和质量资料并闭合 ZG。

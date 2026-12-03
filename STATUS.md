@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（2026-12-03，V84 Swarm-A 产品血缘）：DNSAPOD 0301 继续封存并保留为主参考。两日有公开 SP3ACOM/SP3AVAL 0201 与 DNSAVAL 0301 目录项，所查 Swarm-A 目录无 DNSAACC/TDAAVAL 同日记录。五份 2023 0203 质心轨道头和 SHA 已核验，逐日质量报告待取。0504 输出点待证。EXTERNAL_DATUM_UNVERIFIED / V37_FORMAL_VALIDATION_BLOCKED。2021 GFZ 缺测保持，2022 仅驱动通过。报告 reports/THERMOSPHERE_SWARM_DENSITY_REFERENCE_INDEPENDENCE_AND_PRODUCT_LINEAGE_V84.md。
+
 > 最新（2026-12-03，V83 ESA 0504 与预测协议）：根目录两份 0504 已取得，SP3-c/V、IGS08、GPS、L47。冻结时间表转换后各日与 0301 共 2,880 个精确 UTC；参考点及 0301 精确地固实现待证，未作空间配准。PDF 是 11 月请求记录，12 月交付为用户转述。+1/+3/+6h 协议已冻结，**EXTERNAL_DATUM_UNVERIFIED / V37 BLOCKED**，密度继续封存。报告 reports/THERMOSPHERE_ESA_0504_SP3_DELIVERY_AND_MAINLINE_PROTOCOL_V83.md。
 
 > 主线目标：以 TIE-GCM 提供背景，使用独立 Swarm-A 观测验证 +1/+3/+6h 密度预测，与 Persistence、线性外推和原生 TIE-GCM 公平比较。外部高度基准、Restart、DART 和真实轨道门禁仍保持。VAL4 为物理可信度子任务。
