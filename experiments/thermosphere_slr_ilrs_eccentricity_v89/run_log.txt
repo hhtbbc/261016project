@@ -1,0 +1,9 @@
+2026-12-03 UTC
+Initial local HEAD, origin/main and GitHub main matched 11b71b2f42eda80167e2a1250befd269e643fb0e.
+STATUS.md and WORKLOG.md had pre-existing unstaged updates, retained separately.
+Official ILRS UNE curl returned HTTP 200 / 113246 bytes. Source and SHA in receipt.
+python -B scripts/audit_ilrs_eccentricity_v89.py generated the static geometry and admission tables.
+Existing orbit environment, Python -B, ran scripts/verify_ilrs_eccentricity_v89.py.
+Checks: 8 SODs, 16 date matches, 16 raw CRD sessions, 272 points, V88 manifest intact.
+Public ILRS site history, survey and spacecraft correction definitions reviewed; no added archive downloads.
+Formal O-C 0; no density reads, model runs, propagation or external contact.

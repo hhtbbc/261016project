@@ -1,0 +1,27 @@
+{
+  "url": "https://ilrs.cddis.eosdis.nasa.gov/docs/2026/slrecc.260527.ILRS.une.snx",
+  "http_status": 200,
+  "bytes": 113246,
+  "sha256": "a66476b2f811f87073d0fcc8e7ae92a92d1b68c4f2deabbad317b1b5d5c625c5",
+  "downloaded_utc": "2026-12-03T08:24:37Z",
+  "distribution_filename": "slrecc.260527.ILRS.une.snx",
+  "sinex_header": "%=SNX 2.02 GSC 26:036:12000 GSC 68:041:00000 00:000:00000 L 00558 0 X",
+  "description": "UNE 250513 ILRS eccentricities file",
+  "input": "Official ILRS eccentricity file (version: 260205) based on the",
+  "input_history_header": "=SNX 2.02 GSC 26:036:12000 GSC 68:041:00000 26:036:00000 L 00558 0 X",
+  "previous_file": "slrecc.250513.ILRS.une.snx",
+  "nominal_distribution_date": "2026-05-27",
+  "internal_generation_epoch": "26:036:12000",
+  "earliest_header_epoch": "68:041:00000",
+  "end_epoch": "00:000:00000 (open sentinel)",
+  "blocks": [
+    "FILE/REFERENCE",
+    "INPUT/HISTORY",
+    "FILE/COMMENT",
+    "SITE/ID",
+    "SITE/ECCENTRICITY"
+  ],
+  "scope": "ILRS station occupation eccentricities, not station clock or calibration",
+  "uncertainty": "Per-record covariance not supplied",
+  "publisher_checksum": "UNAVAILABLE"
+}
