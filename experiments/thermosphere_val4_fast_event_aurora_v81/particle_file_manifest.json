@@ -1,0 +1,246 @@
+{
+  "product": "FA_ESA_L2_EEB",
+  "doi": "10.48322/m36d-wr84",
+  "files": [
+    {
+      "file": "fa_esa_l2_eeb_19970207204104_01843_v02.cdf",
+      "bytes": 10475203,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/fast/esa/l2/eeb/1997/02/fa_esa_l2_eeb_19970207204104_01843_v02.cdf",
+      "sha256": "e54a3a575d13054f90eb6f106327fbd38f51ec53f239c2b27545a46c4c1551cf",
+      "epoch_start": "1997-02-07T20:41:04.740000000",
+      "epoch_end": "1997-02-07T21:09:56.740000000",
+      "records": 1361,
+      "diagnostic": {
+        "first_in_diagnostic": "1997-02-07T20:52:32.512000000",
+        "last_in_diagnostic": "1997-02-07T20:52:35.676000000",
+        "previous_record": "1997-02-07T20:52:32.433000000",
+        "next_record": "1997-02-07T20:52:35.756000000",
+        "records": 41,
+        "median_sample_spacing_s": 0.079,
+        "max_internal_gap_s": 0.08,
+        "largest_gap_edges": [
+          "1997-02-07T20:52:33.065000000",
+          "1997-02-07T20:52:33.145000000"
+        ],
+        "format": {
+          "nbins": [
+            32
+          ],
+          "nenergy": [
+            48
+          ],
+          "mode_ind": [
+            0
+          ],
+          "bins_ind": [
+            0
+          ],
+          "valid": [
+            1
+          ],
+          "data_quality": [
+            0
+          ]
+        },
+        "eflux_shape": [
+          41,
+          64,
+          96
+        ],
+        "median_integration_s": 0.07911920547485352,
+        "bins_mask_shape": [
+          32,
+          96
+        ],
+        "native_angle_mask_zero_cells_including_padding": 1568,
+        "native_active_mask_zero_cells": 0,
+        "native_active_mask_zero_cells_by_direction": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_angles_with_some_flagged_energies_zero_based": [],
+        "native_angles_all_masked_zero_based": [],
+        "finite_positive_width_grid_cells": 61664,
+        "positive_width_fill_value_count": 0,
+        "energy_centers_eV_on_positive_width": [
+          5.880000114440918,
+          30105.599609375
+        ],
+        "units": "eV/(cm^2-s-sr-eV)",
+        "calibration_fields": [
+          "bins",
+          "bins_ind",
+          "theta",
+          "dtheta",
+          "theta_shift",
+          "geom_factor",
+          "gf",
+          "gf_ind",
+          "eff",
+          "dead",
+          "bkg",
+          "sc_pot",
+          "pitch_angle",
+          "domega",
+          "energy_full",
+          "denergy_full"
+        ]
+      }
+    },
+    {
+      "file": "fa_esa_l2_eeb_19970207225053_01844_v02.cdf",
+      "bytes": 11159924,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/fast/esa/l2/eeb/1997/02/fa_esa_l2_eeb_19970207225053_01844_v02.cdf",
+      "sha256": "281f5b851f6389e0a070aedab9499244f2a07304e562e9b8103e454b600262e7",
+      "epoch_start": "1997-02-07T22:50:53.170000000",
+      "epoch_end": "1997-02-07T23:18:25.845000000",
+      "records": 1359
+    },
+    {
+      "file": "fa_esa_l2_eeb_19970209081116_01859_v02.cdf",
+      "bytes": 8279808,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/fast/esa/l2/eeb/1997/02/fa_esa_l2_eeb_19970209081116_01859_v02.cdf",
+      "sha256": "46f042eb6cbe45a9bf9aaf1008f3a58bddfc6444b5e492e36a56fa3b73152eaa",
+      "epoch_start": "1997-02-09T08:11:16.359000000",
+      "epoch_end": "1997-02-09T08:42:09.261000000",
+      "records": 1151,
+      "diagnostic": {
+        "first_in_diagnostic": "1997-02-09T08:22:00.819000000",
+        "last_in_diagnostic": "1997-02-09T08:23:10.614000000",
+        "previous_record": "1997-02-09T08:11:24.668000000",
+        "next_record": "1997-02-09T08:25:53.944000000",
+        "records": 628,
+        "median_sample_spacing_s": 0.079,
+        "max_internal_gap_s": 13.136,
+        "largest_gap_edges": [
+          "1997-02-09T08:22:41.018000000",
+          "1997-02-09T08:22:54.154000000"
+        ],
+        "format": {
+          "nbins": [
+            32
+          ],
+          "nenergy": [
+            48
+          ],
+          "mode_ind": [
+            0
+          ],
+          "bins_ind": [
+            0
+          ],
+          "valid": [
+            1
+          ],
+          "data_quality": [
+            0
+          ]
+        },
+        "eflux_shape": [
+          628,
+          64,
+          96
+        ],
+        "median_integration_s": 0.0791327953338623,
+        "bins_mask_shape": [
+          32,
+          96
+        ],
+        "native_angle_mask_zero_cells_including_padding": 1568,
+        "native_active_mask_zero_cells": 0,
+        "native_active_mask_zero_cells_by_direction": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_angles_with_some_flagged_energies_zero_based": [],
+        "native_angles_all_masked_zero_based": [],
+        "finite_positive_width_grid_cells": 944512,
+        "positive_width_fill_value_count": 0,
+        "energy_centers_eV_on_positive_width": [
+          5.880000114440918,
+          30105.599609375
+        ],
+        "units": "eV/(cm^2-s-sr-eV)",
+        "calibration_fields": [
+          "bins",
+          "bins_ind",
+          "theta",
+          "dtheta",
+          "theta_shift",
+          "geom_factor",
+          "gf",
+          "gf_ind",
+          "eff",
+          "dead",
+          "bkg",
+          "sc_pot",
+          "pitch_angle",
+          "domega",
+          "energy_full",
+          "denergy_full"
+        ]
+      }
+    }
+  ],
+  "science_cdf_bytes_total": 72471755
+}

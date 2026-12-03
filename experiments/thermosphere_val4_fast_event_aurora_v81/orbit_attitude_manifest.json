@@ -1,0 +1,61 @@
+{
+  "1843": {
+    "orbit": 1843,
+    "nearest_ephemeris_utc": "1997-02-07T20:52:33.753601074",
+    "nearest_alt_km": 3850.501953125,
+    "nearest_MLT": 23.209766387939453,
+    "nearest_gei_pos": [
+      -1756.2974853515625,
+      3622.49609375,
+      9403.087890625
+    ],
+    "ephemeris_utc": [
+      "1997-02-07T20:15:44.753600835",
+      "1997-02-07T22:28:46.753600835"
+    ],
+    "spin_utc": [
+      "1997-02-07T20:15:10.100326538",
+      "1997-02-07T22:28:51.362243652"
+    ],
+    "attitude_fields": [
+      "Spin_Epoch",
+      "Spin_Phase",
+      "Spin_Axis",
+      "Spin_Phase_Delta"
+    ],
+    "field_radial_cosine_nearest_center": -0.9711288809776306,
+    "mag_quality_flags": [
+      0
+    ]
+  },
+  "1859": {
+    "orbit": 1859,
+    "nearest_ephemeris_utc": "1997-02-09T08:21:59.718185186",
+    "nearest_alt_km": 3867.250732421875,
+    "nearest_MLT": 21.05970573425293,
+    "nearest_gei_pos": [
+      -1767.5831298828125,
+      4198.0498046875,
+      9177.1484375
+    ],
+    "ephemeris_utc": [
+      "1997-02-09T07:46:57.718185424",
+      "1997-02-09T09:59:59.718185544"
+    ],
+    "spin_utc": [
+      "1997-02-09T07:46:17.056030273",
+      "1997-02-09T09:59:59.725936889"
+    ],
+    "attitude_fields": [
+      "Spin_Epoch",
+      "Spin_Phase",
+      "Spin_Axis",
+      "Spin_Phase_Delta"
+    ],
+    "field_radial_cosine_nearest_center": -0.9722515940666199,
+    "mag_quality_flags": [
+      32
+    ]
+  },
+  "decision": "Co-temporal position and attitude-related fields present. No independently calibrated look transform for either event; orbit 1859 has spin phase object set to zero."
+}

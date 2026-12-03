@@ -1,10 +1,12 @@
 # 当前状态
 
-> 最新（2026-12-03，VAL4 V80 AURORA 多流审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。指定提交和逐文件 SHA 核验通过。800 km 请求网格最高 797.083 km，目标高度与全谱物理支持未验证。FAST 有历史角分辨候选，合格事件 0。Julia、输运、C/D 对照均未启动。报告 reports/THERMOSPHERE_VAL4_AURORA_MULTISTREAM_PILOT_V80.md。
+> 最新（2026-12-03，VAL4 V81 FAST UTC 配对）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。轨道 1843 的粒子 CDF 内部 Epoch 覆盖 20:52:34 UTC，磁场及轨道共时。1859 备用有时间空档和姿态相位标志。两事件均未证明完整损失锥及顶部映射，0 次 AURORA，C/D 未准入。报告 reports/THERMOSPHERE_VAL4_FAST_EVENT_AURORA_PILOT_V81.md。
 
 > 主线目标：以 TIE-GCM 提供背景，使用独立 Swarm-A 观测验证 +1/+3/+6h 密度预测，与 Persistence、线性外推和原生 TIE-GCM 公平比较。外部高度基准、Restart、DART 和真实轨道门禁仍保持。VAL4 为物理可信度子任务。
 
 ## 历史状态摘要
+
+> 最新（2026-12-03，VAL4 V80 AURORA 多流审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。指定提交和逐文件 SHA 核验通过。800 km 请求网格最高 797.083 km，目标高度与全谱物理支持未验证。FAST 有历史角分辨候选，合格事件 0。Julia、输运、C/D 对照均未启动。报告 reports/THERMOSPHERE_VAL4_AURORA_MULTISTREAM_PILOT_V80.md。
 
 > 最新（2026-12-02，VAL4 V79 独立粒子沉降与输运审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。核实 F18 四个静稳/扰动候选日的目录文件，完整匹配 0 例。GLOW 可作受限谱驱动参照，角分辨输运及共址组分缺失，七项物理容差仍空缺。源码确认 qtef 是氮解离生产率，电子加热单列且能量预算未闭合。0 次模型/MPI、0 字节科学样例、0 次 DEN 标签读取。报告 reports/THERMOSPHERE_VAL4_INDEPENDENT_TRANSPORT_REFERENCE_V79.md。
 

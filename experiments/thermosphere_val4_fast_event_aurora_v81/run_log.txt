@@ -1,0 +1,6 @@
+V81: baseline 28ed03e5971ba6a16e1a962f49b64517d27223f4. Read V80 handoff and existing ledgers.
+Fetched NASA archive metadata for two fixed dates and relevant product entries. Publisher figure/PDF requests returned HTTP 403 via shell; text confirms 10 s and explicit landmark times. Used only stated landmark interval for diagnostic, not as figure-axis bounds.
+Science retrieval: five SPDF CDF files retained under data_local, 72471755 bytes in total. No third event or orbit archive download.
+Default .venv had no NumPy, cdflib or pip. Reused project .venv310 and existing cdflib 1.3.6 without installation.
+Executed .venv310/bin/python -B scripts/audit_fast_event_v81.py. Retained SHA256, read actual file epochs and relevant values. Independent raw TT2000/CDF_EPOCH reads checked.
+0 Julia installations or calls, 0 simulation/energy/C-D calculations, 0 production MPI, GPU, training, DART, orbit propagation or DEN label reads. Stop on observation and mapping gates.

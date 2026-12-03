@@ -1,0 +1,107 @@
+{
+  "product": "FAST_HR_DCB",
+  "doi": "10.48322/86pq-hb06",
+  "coordinate_frame": "GEI for B_GEI",
+  "files": [
+    {
+      "file": "fast_hr_dcb_19970207201544_01843_v02.cdf",
+      "bytes": 21854050,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/fast/dcf/l2/dcb/1997/02/fast_hr_dcb_19970207201544_01843_v02.cdf",
+      "sha256": "89fb422bac7ad617ec2fbc528e3e6aaf1926f6fc2d1a4e9ccb94c04030fe62d3",
+      "epoch_start": "1997-02-07T20:15:44.523376464",
+      "epoch_end": "1997-02-07T22:28:47.648376464",
+      "records": 162362,
+      "diagnostic": {
+        "field_radial_cosine_nearest_center": -0.9711288809776306,
+        "nearest_B_GEInT": [
+          3964.480712890625,
+          -7118.3349609375,
+          -10856.9755859375
+        ],
+        "nearest_B_utc": "1997-02-07T20:52:34.003356933",
+        "joined_magnetic_window_rows": 410,
+        "mag_quality_flags": [
+          0
+        ],
+        "B_GEI_nT_norm_range": [
+          13565.3466796875,
+          13583.244140625
+        ],
+        "median_magnetic_spacing_s": 0.0078125,
+        "nearest_ephemeris_utc": "1997-02-07T20:52:33.753601074",
+        "nearest_alt_km": 3850.501953125,
+        "nearest_MLT": 23.209766387939453,
+        "nearest_gei_pos": [
+          -1756.2974853515625,
+          3622.49609375,
+          9403.087890625
+        ],
+        "orbit": 1843,
+        "ephemeris_utc": [
+          "1997-02-07T20:15:44.753600835",
+          "1997-02-07T22:28:46.753600835"
+        ],
+        "spin_utc": [
+          "1997-02-07T20:15:10.100326538",
+          "1997-02-07T22:28:51.362243652"
+        ],
+        "attitude_fields": [
+          "Spin_Epoch",
+          "Spin_Phase",
+          "Spin_Axis",
+          "Spin_Phase_Delta"
+        ]
+      }
+    },
+    {
+      "file": "fast_hr_dcb_19970209074657_01859_v02.cdf",
+      "bytes": 20702770,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/fast/dcf/l2/dcb/1997/02/fast_hr_dcb_19970209074657_01859_v02.cdf",
+      "sha256": "064a5a2f6cfe2ee7e7747508fb9b853d450e4115bc1e95917181a72530d917e0",
+      "epoch_start": "1997-02-09T07:46:57.130355834",
+      "epoch_end": "1997-02-09T10:00:00.255355834",
+      "records": 153369,
+      "diagnostic": {
+        "field_radial_cosine_nearest_center": -0.9722515940666199,
+        "nearest_B_GEInT": [
+          2308.873291015625,
+          -8359.47265625,
+          -10580.7109375
+        ],
+        "nearest_B_utc": "1997-02-09T08:22:00.002304077",
+        "joined_magnetic_window_rows": 17920,
+        "mag_quality_flags": [
+          32
+        ],
+        "B_GEI_nT_norm_range": [
+          13376.416015625,
+          14097.728515625
+        ],
+        "median_magnetic_spacing_s": 0.0078125,
+        "nearest_ephemeris_utc": "1997-02-09T08:21:59.718185186",
+        "nearest_alt_km": 3867.250732421875,
+        "nearest_MLT": 21.05970573425293,
+        "nearest_gei_pos": [
+          -1767.5831298828125,
+          4198.0498046875,
+          9177.1484375
+        ],
+        "orbit": 1859,
+        "ephemeris_utc": [
+          "1997-02-09T07:46:57.718185424",
+          "1997-02-09T09:59:59.718185544"
+        ],
+        "spin_utc": [
+          "1997-02-09T07:46:17.056030273",
+          "1997-02-09T09:59:59.725936889"
+        ],
+        "attitude_fields": [
+          "Spin_Epoch",
+          "Spin_Phase",
+          "Spin_Axis",
+          "Spin_Phase_Delta"
+        ]
+      }
+    }
+  ]
+}

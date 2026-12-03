@@ -1653,3 +1653,8 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V80 AURORA 多流输运准入审查
 
 以 Git 和 SHA256 核对指定提交的 165 文件，保留独立 GPL 源码。用 Python -B 复算高度、能量网格并登记逐通道碰撞拟合与谱导入契约。800 km 请求最高节点 797.083 km，高空和全观测谱仍缺物理认证。FAST 1997-02-07 是真实角分辨候选，粒子文件 HEAD 核实 11,159,924 字节，论文过境、UTC、磁场姿态和完整损失锥未闭合。0 科学样例下载、0 Julia 运行、0 模型/MPI，生产 ELF 一致，未读取 DEN。无物种数值参考、能量闭合或 C/D 排名。报告 reports/THERMOSPHERE_VAL4_AURORA_MULTISTREAM_PILOT_V80.md。下轮优先完成历史过境和受支持范围的试算预检，配对积分保持 BLOCKED。
+
+
+## 2026-12-03 V81 FAST UTC 配对与 AURORA 试算门槛
+
+通过 SPDF 目录/CDAS 和项目既有 .venv310 cdflib 1.3.6 检查两候选、下载五份原始 CDF 共 72,471,755 字节。20:52:34 UTC 由 1843 文件直接夹住，V80 的 1844 排除。主窗 41 帧；图 1 图轴获取 HTTP 403，按正文地标做局部诊断。1859 有 628 帧、最大空档 13.136 s、磁场标志 32。磁场和位置共时，未闭合视轴姿态与损失锥。原件五份 SHA 复核通过。0 次安装 Julia 或 AURORA、TIE-GCM、MPI、DART、GPU、AI、轨道和 DEN 标签。能量预算无数值，C/D 及 VAL4 继续 BLOCKED。建议暂停搜索并回归获准的 +1/+3/+6h 主线。报告 reports/THERMOSPHERE_VAL4_FAST_EVENT_AURORA_PILOT_V81.md。V81 后停止。
