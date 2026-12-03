@@ -1,0 +1,65 @@
+target,channel,function,channel_loss_eV,ejected_electrons,source_span,explicit_piecewise_E_breaks_eV,fit_implementation_flags,validation
+N2,elastic,e_N2elastic,,,e_N2_cross_sections.jl:3–35,1 1.733 2.006 2.317 2.554 2.775 2.981 3.215 3.457 4.33 1000,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,rot0_2,e_N2rot0_2,0.00148010556,0,e_N2_cross_sections.jl:36–79,0.001480105560000 10,ExtrapolationType.Linear; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,rot0_4,e_N2rot0_4,0.004933884,0,e_N2_cross_sections.jl:80–131,0.004933884000000 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,rot0_6,e_N2rot0_6,0.01036181244,0,e_N2_cross_sections.jl:132–156,0.010361812440000 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,rot0_8,e_N2rot0_8,0.01776464064,0,e_N2_cross_sections.jl:157–181,0.017764640640000 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_1,e_N2vib0_1,0.2888,0,e_N2_cross_sections.jl:182–206,0.2888 10,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_2,e_N2vib0_2,0.5742,0,e_N2_cross_sections.jl:207–229,0.2888 10,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_3,e_N2vib0_3,0.8559,0,e_N2_cross_sections.jl:230–245,0.8559 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_4,e_N2vib0_4,1.1342,0,e_N2_cross_sections.jl:246–269,1.1342 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_5,e_N2vib0_5,1.4088,0,e_N2_cross_sections.jl:270–287,1.4088 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_6,e_N2vib0_6,1.6801,0,e_N2_cross_sections.jl:288–303,1.68 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,vib0_7,e_N2vib0_7,1.9475,0,e_N2_cross_sections.jl:304–319,1.9 10,ExtrapolationType.Extension; PCHIPInterpolation; TODO,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,a3sup,e_N2a3sup,6.1688,0,e_N2_cross_sections.jl:320–353,6.1688 6.17 11.096 17.05 25 100.0 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,b3pg,e_N2b3pg,7.3532,0,e_N2_cross_sections.jl:354–385,7.35 7.3532 15.52 43.1 95 100.0 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,w3du,e_N2w3du,7.3622,0,e_N2_cross_sections.jl:386–414,7.36 7.3622 28.25 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,bp3sum,e_N2bp3sum,8.1647,0,e_N2_cross_sections.jl:415–445,8.16 8.1647 29.55 30 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,ap1sum,e_N2ap1sum,8.3987,0,e_N2_cross_sections.jl:446–476,8.3987 8.4 29.937 45 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,w1du,e_N2w1du,8.8895,0,e_N2_cross_sections.jl:477–509,8.8895 8.89 20.487 35 40 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,e3sgp,e_N2e3sgp,11.875,0,e_N2_cross_sections.jl:510–529,11.88 30.35 50,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,ab1sgp,e_N2ab1sgp,12.255,0,e_N2_cross_sections.jl:530–550,12.25 24.98 50,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,a1pg,e_N2a1pg,8.5489,0,e_N2_cross_sections.jl:551–579,8.5489 8.55 31.25 100.0,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,c3pu,e_N2c3pu,11.032,0,e_N2_cross_sections.jl:580–610,11.03 11.032 20.169 24.4 100,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,bp1sup,e_N2bp1sup,12.85,0,e_N2_cross_sections.jl:611–628,12.85 152,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,cp1sup,e_N2cp1sup,12.94,0,e_N2_cross_sections.jl:629–646,12.94 151,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,cp3pu,e_N2cp3pu,12.08,0,e_N2_cross_sections.jl:647–666,12.08 18.36 90,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,d3sup,e_N2d3sup,12.85,0,e_N2_cross_sections.jl:667–684,12.85 50,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,f3pu,e_N2f3pu,12.75,0,e_N2_cross_sections.jl:685–704,12.75 23.28 90,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,g3pu,e_N2g3pu,12.8,0,e_N2_cross_sections.jl:705–724,12.8 18.84 80,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,M1M2,e_N2M1M2,13.15,0,e_N2_cross_sections.jl:725–744,13.15 24.0 80,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,o1pu,e_N2o1pu,13.1,0,e_N2_cross_sections.jl:745–762,13.1 150,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,dissociation,e_N2dissociation,20.6,0,e_N2_cross_sections.jl:763–782,20.6,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,ionx2sgp,e_N2ionx2sgp,15.581,1,e_N2_cross_sections.jl:783–804,15.58 42.71 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,iona2pu,e_N2iona2pu,16.73,1,e_N2_cross_sections.jl:805–826,16.73 42.85 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,ionb2sup,e_N2ionb2sup,18.75,1,e_N2_cross_sections.jl:827–848,18.75 43.4 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,dion,e_N2dion,24.0,1,e_N2_cross_sections.jl:849–870,24.00 42.82 600,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+N2,ddion,e_N2ddion,42.0,2,e_N2_cross_sections.jl:871–893,42.00 44.45 550,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,elastic,e_O2elastic,,,e_O2_cross_sections.jl:4–19,1e-2,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,_OO3S,e_O2_OO3S,15.6,0,e_O2_cross_sections.jl:20–35,15.6,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,_9p97,e_O2_9p97,9.97,0,e_O2_cross_sections.jl:36–51,9.97,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,_8p4,e_O2_8p4,8.4,0,e_O2_cross_sections.jl:52–67,8.67,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,_6,e_O2_6,6.0,0,e_O2_cross_sections.jl:68–83,6,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,_4p5,e_O2_4p5,4.5,0,e_O2_cross_sections.jl:84–99,4.9,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,b1Sgp,e_O2b1Sgp,1.627,0,e_O2_cross_sections.jl:100–115,1.9,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,a1Dg,e_O2a1Dg,0.977,0,e_O2_cross_sections.jl:116–131,0.977,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,vib,e_O2vib,0.193,0,e_O2_cross_sections.jl:132–147,0.24,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,ionx2pg,e_O2ionx2pg,12.072,1,e_O2_cross_sections.jl:148–163,12.1 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,iona4pu,e_O2iona4pu,16.1,1,e_O2_cross_sections.jl:164–180,16.1 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,ion16p9,e_O2ion16p9,16.9,1,e_O2_cross_sections.jl:181–198,16.9 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,ionb4sgm,e_O2ionb4sgm,18.2,1,e_O2_cross_sections.jl:199–215,18.2 250,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,dion,e_O2dion,18.9,1,e_O2_cross_sections.jl:216–231,18.9 200,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O2,ddion,e_O2ddion,32.51,2,e_O2_cross_sections.jl:232–247,32.51 200 300,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,elastic,e_Oelastic,,,e_O_cross_sections.jl:3–18,0.2 10000,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,1D,e_O1D,1.967,0,e_O_cross_sections.jl:19–36,1.967 6.867 30,,Code branches and thresholds only; laboratory validity and covariance not certified
+O,1S,e_O1S,4.19,0,e_O_cross_sections.jl:37–52,4.17 30,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,3s5S0,e_O3s5S0,9.14,0,e_O_cross_sections.jl:53–68,9.14 23,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,3s3S0,e_O3s3S0,9.521,0,e_O_cross_sections.jl:69–86,9.521,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O,3p5P,e_O3p5P,10.74,0,e_O_cross_sections.jl:87–104,10.73 31.614 200,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,3sp3D0,e_O3sp3D0,12.54,0,e_O_cross_sections.jl:105–122,12.54,ExtrapolationType.Linear; ExtrapolationType.Extension; PCHIPInterpolation,Code branches and thresholds only; laboratory validity and covariance not certified
+O,3p3P,e_O3p3P,10.99,0,e_O_cross_sections.jl:123–141,10.99 60,ExtrapolationType.Extension; PCHIPInterpolation; log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,ion4S0,e_Oion4S0,13.618,1,e_O_cross_sections.jl:142–160,13.6 250,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,ion2D0,e_Oion2D0,16.9,1,e_O_cross_sections.jl:161–179,16.9 250,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,ion2P0,e_Oion2P0,18.6,1,e_O_cross_sections.jl:180–198,18.6 250,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+O,ionion,e_Oionion,28.5,2,e_O_cross_sections.jl:199–217,28.5 250,log(,Code branches and thresholds only; laboratory validity and covariance not certified
+He,no built-in,,,,src/physics/cross_sections/channels.jl,,,No validated He dataset selected

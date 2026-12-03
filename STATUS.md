@@ -1,10 +1,12 @@
 # 当前状态
 
-> 最新（2026-12-02，VAL4 V79 独立粒子沉降与输运审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。核实 F18 四个静稳/扰动候选日的目录文件，完整匹配 0 例。GLOW 可作受限谱驱动参照，角分辨输运及共址组分缺失，七项物理容差仍空缺。源码确认 qtef 是氮解离生产率，电子加热单列且能量预算未闭合。0 次模型/MPI、0 字节科学样例、0 次 DEN 标签读取。报告 reports/THERMOSPHERE_VAL4_INDEPENDENT_TRANSPORT_REFERENCE_V79.md。
+> 最新（2026-12-03，VAL4 V80 AURORA 多流审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。指定提交和逐文件 SHA 核验通过。800 km 请求网格最高 797.083 km，目标高度与全谱物理支持未验证。FAST 有历史角分辨候选，合格事件 0。Julia、输运、C/D 对照均未启动。报告 reports/THERMOSPHERE_VAL4_AURORA_MULTISTREAM_PILOT_V80.md。
 
 > 主线目标：以 TIE-GCM 提供背景，使用独立 Swarm-A 观测验证 +1/+3/+6h 密度预测，与 Persistence、线性外推和原生 TIE-GCM 公平比较。外部高度基准、Restart、DART 和真实轨道门禁仍保持。VAL4 为物理可信度子任务。
 
 ## 历史状态摘要
+
+> 最新（2026-12-02，VAL4 V79 独立粒子沉降与输运审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。核实 F18 四个静稳/扰动候选日的目录文件，完整匹配 0 例。GLOW 可作受限谱驱动参照，角分辨输运及共址组分缺失，七项物理容差仍空缺。源码确认 qtef 是氮解离生产率，电子加热单列且能量预算未闭合。0 次模型/MPI、0 字节科学样例、0 次 DEN 标签读取。报告 reports/THERMOSPHERE_VAL4_INDEPENDENT_TRANSPORT_REFERENCE_V79.md。
 
 > 最新（2026-12-02，VAL4 V78 独立物理依据审查）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。V77 的 20,541 步离线结果和工程门槛有效。V78 经 2.0/3.0 源码与论文审查，确认电离生产源项硬下限为 0，七项物理误差容差均待独立依据，配对积分未准入。优先离线检验对数候选 C，D 保留为数值对照。生产源码、ELF 与既有门禁保持，0 次模型/MPI、无 DEN 标签读取。报告 reports/THERMOSPHERE_VAL4_PHYSICAL_BASIS_AUDIT_V78.md。
 

@@ -1648,3 +1648,8 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-02 V79 独立粒子沉降、输运与不确定性
 
 通过 Git 基线核对、SPDF/文献 HTTPS 元数据查询、只读 Fortran 源码检查、Python -B 独立复算和 SHA256 核验，完成 F18 四日文件目录及另四个既有窗口的筛查。静稳和扰动各两日有 F18 文件，完整事件匹配为 0。核实 GLOW 公开提交和输入输出限制。qtef 是氮解离源项，20,541 个既有 N₂⁺ 增量离线复算显示 D 的零增量与 A 的 16,570 个负增量对应。O⁺操作数缺失，独立热预算未闭合。复核 36 项历史散列及生产 ELF，七项物理容差均空缺。无模型/MPI、科学数据样例下载、DEN 标签读取或环境变更。入口 reports/THERMOSPHERE_VAL4_INDEPENDENT_TRANSPORT_REFERENCE_V79.md 和 experiments/thermosphere_val4_independent_reference_v79/。后续先获得同过境粒子谱、角响应、星历及组分，优先完成少量可追溯的离线输运参考。配对积分继续 BLOCKED，本轮停止。
+
+
+## 2026-12-03 V80 AURORA 多流输运准入审查
+
+以 Git 和 SHA256 核对指定提交的 165 文件，保留独立 GPL 源码。用 Python -B 复算高度、能量网格并登记逐通道碰撞拟合与谱导入契约。800 km 请求最高节点 797.083 km，高空和全观测谱仍缺物理认证。FAST 1997-02-07 是真实角分辨候选，粒子文件 HEAD 核实 11,159,924 字节，论文过境、UTC、磁场姿态和完整损失锥未闭合。0 科学样例下载、0 Julia 运行、0 模型/MPI，生产 ELF 一致，未读取 DEN。无物种数值参考、能量闭合或 C/D 排名。报告 reports/THERMOSPHERE_VAL4_AURORA_MULTISTREAM_PILOT_V80.md。下轮优先完成历史过境和受支持范围的试算预检，配对积分保持 BLOCKED。

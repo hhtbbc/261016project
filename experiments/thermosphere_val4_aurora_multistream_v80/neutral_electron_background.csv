@@ -1,0 +1,6 @@
+quantity,source_option,status,limitation
+O/O2/N2,native user profiles or NRLMSIS via pymsis,UNINSTANTIATED,empirical reference only; validate at actual grid nodes
+He,user-defined species hooks,NO_VALIDATED_COLLISION_SET,no built-in He scattering/ionization; influence unbounded
+TN,co-located observations or MSIS context,UNMATCHED,temperature profile and physical datum needed
+ne/Te,user profiles or IRI interface,UNINSTANTIATED,empirical if IRI; sensitive Coulomb rates and topside support
+p and ZG,independent co-registered physical column,UNMATCHED,geometric altitude is not V77 log-pressure; external datum pending

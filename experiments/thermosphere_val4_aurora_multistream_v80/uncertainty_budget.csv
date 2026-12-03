@@ -1,0 +1,11 @@
+component,quantified_source_input,event_uncertainty,status
+particle calibration,none,,RESPONSE_AND_COVARIANCE_NOT_INGESTED
+energy channels,SSJ nominal 30 eV–30 keV; actual FAST sweep edges not extracted,,UNMATCHED
+angular,FAST burst nominal 32 directions and 11.25 degrees; 0.156 s product,,LOSS_CONE_RESPONSE_NOT_CERTIFIED
+magnetic field and attitude,none,,NO_SYNCHRONIZED_MATCH
+orbit and altitude,FAST published event near 3870 km; source grid capped below requested endpoint,,NO_ACTUAL_EPHEMERIS_OR_DATUM_MATCH
+O/O2/N2/He/T,none,,NO_COLOCATED_BACKGROUND_OR_HE_MODEL
+ne/Te,none,,IRI_OPTION_ONLY
+collision cross sections and branching,explicit source-fit breaks and secondary-law knots only,,LABORATORY_UNCERTAINTY_NOT_ESTABLISHED
+grid discretization,Python translation node/edge counts; no convergence results,,NO_NUMERICAL_ERROR_BOUND
+transport structure,fixed-angle one-dimensional column; no observed comparator,,NO_PROBABILITY_ASSIGNED

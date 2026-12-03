@@ -1,0 +1,10 @@
+term,source_definition,snapshot_unit,measured_value,status
+input,downward top beam energy flux projected with |mu|,eV m^-2 s^-1,,NOT_RUN
+escape,upward top output includes backscattering; no tracing above top,eV m^-2 s^-1,,NOT_RUN
+bottom_escape,downward flux via near-bottom row above absorbing boundary,eV m^-2 s^-1,,NOT_RUN
+inelastic,excitation plus ionization thresholds summed along column,eV m^-2 s^-1,,NOT_RUN
+ionization,subset of inelastic; do not add twice,eV m^-2 s^-1,,NOT_RUN
+excitation,subset of inelastic; do not add twice,eV m^-2 s^-1,,NOT_RUN
+heating,Coulomb energy transferred to thermal electrons,eV m^-2 s^-1,,NOT_RUN
+subfloor,collision and Coulomb energy carried below lowest edge/effective thermalisation,eV m^-2 s^-1,,NOT_RUN
+residual,input minus escape bottom inelastic heating and subfloor,eV m^-2 s^-1,,NOT_RUN

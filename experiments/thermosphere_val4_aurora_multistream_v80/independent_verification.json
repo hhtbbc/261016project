@@ -1,0 +1,21 @@
+{
+  "status": "PASS_AUDIT_CONSISTENCY_ONLY",
+  "git_blobs_verified": 165,
+  "source_tree_clean": true,
+  "table_rows": {
+    "species_channel_mapping.csv": 7,
+    "uncertainty_budget.csv": 10,
+    "collision_cross_section_audit.csv": 64,
+    "altitude_energy_coverage.csv": 7,
+    "energy_budget.csv": 9,
+    "neutral_electron_background.csv": 5,
+    "C_D_offline_comparison.csv": 2
+  },
+  "production_elf_sha256": "f60832a66caf7f95d5de8e7aafa44f0b6981ae38d130fe237b9df28fdf896776",
+  "qualified_events": 0,
+  "scientific_payload_bytes": 0,
+  "julia_runs": 0,
+  "model_launches": 0,
+  "DEN_label_reads": 0,
+  "physics_validated": false
+}

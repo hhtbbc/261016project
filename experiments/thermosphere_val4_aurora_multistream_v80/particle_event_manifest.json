@@ -1,0 +1,21 @@
+{
+  "qualified_events": 0,
+  "scientific_payload_bytes": 0,
+  "ssj5_mode_b": "No verified granule with separate looks and synchronized metadata from V79. Mode A excluded.",
+  "fast_historical_candidate": {
+    "date_UTC": "1997-02-07",
+    "primary_event_reference": "https://doi.org/10.1029/2010JA016192",
+    "event_report": "Figure 1 shows a real ten-second angular electron and magnetic-field observation at about 3870 km and 23 MLT. MLT does not identify UTC.",
+    "particle_product": "FA_ESA_L2_EEB, calibrated L2 Electron Burst, 0.156 s; 32 nominal 11.25-degree simultaneous looks; energy swept",
+    "doi": "10.48322/m36d-wr84",
+    "rights": "NASA Heliophysics CC0 per product SPASE",
+    "archive_directory": "https://spdf.gsfc.nasa.gov/pub/data/fast/esa/l2/eeb/1997/02/",
+    "dated_granule_example": "https://spdf.gsfc.nasa.gov/pub/data/fast/esa/l2/eeb/1997/02/fa_esa_l2_eeb_19970207225053_01844_v02.cdf",
+    "http_head": {"status": 200, "content_length_bytes": 11159924},
+    "granule_match": "Filename date and exact size confirmed. Identity with the paper's ten-second interval not established; no science CDF transferred.",
+    "magnetic_product": "FAST_HR_DCB, DOI 10.48322/86pq-hb06; co-temporal granule not verified",
+    "missing": ["UTC event-to-granule join", "valid angular response and complete downward loss-cone sampling", "synchronized magnetic field magnitude/direction plus attitude and actual ephemeris", "calibrated channel boundaries and per-event quality/uncertainty", "validated mapping from spacecraft to model top"],
+    "role": "HISTORICAL_CANDIDATE_ONLY"
+  },
+  "elfin": "High-energy complement only; not substitutes for low-energy auroral input."
+}
