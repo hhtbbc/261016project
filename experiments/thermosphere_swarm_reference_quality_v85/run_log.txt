@@ -1,0 +1,4 @@
+V85 start: main, HEAD/origin/main/remote bc06af6dcea0ef11306800b3bc0953ca4a088f03. Preserved pre-existing STATUS.md and WORKLOG.md edits.
+Ran Python -B ESA exact-list and bounded download with no login, cookies or redirects, then independent archive SHA/CRC/XML/epoch verification using project orbit environment and frozen GPS/UTC data. Initial verification import required PYTHONPATH=src; completed after using the project source path.
+Inspected rendered SP3AVAL report pages 1–9. Read DNSAVAL PDF structure and descriptive labels only; avoided plots revealing density. NetCDF read limited to variable metadata. No DNS density arrays, prediction, scoring, propagation, model runs or external contact.
+ESA Algorithm Issue 6.15 returned 2390787 bytes in memory with SHA256 db5b9cb4632c476bf0b48ba2c0d40306c5420e5680ae7ae78db35dce2905ea91, matching V83. Reviewed §8.2 and actual 0504 header comments and EEF.

@@ -1,0 +1,14 @@
+{
+  "V37": "FORMAL_VALIDATION_BLOCKED",
+  "V83_forecast_protocol": "UNCHANGED",
+  "labels": "SEALED",
+  "2021_driver": {"Fobs": "99/101", "Kp": "168/168", "gaps": ["2021-05-09", "2021-06-16 20 UTC"], "status": "GFZ_2021_GAP_UNRESOLVED"},
+  "2022_driver": {"Fobs": "101/101", "Kp": "168/168", "status": "DRIVER_COMPLETE_ONLY"},
+  "both_COM": "INTEGRITY_PASS_CONDITIONAL_REFERENCE",
+  "both_DNSAVAL": "PRODUCT_CHAIN_SUPPORT_ONLY_DENSITY_CURVES_SEALED",
+  "MOD_0504": "OUTPUT_POINT_UNVERIFIED",
+  "ZG": "EXTERNAL_DATUM_UNVERIFIED",
+  "accepted_independent_ZG_control_points": 0,
+  "2022_branch": "DESIGN_ONLY",
+  "open_gates": ["2021 official drivers", "external coordinates and ZG control", "date-specific density QA and shared-error accounting", "initial state and spin-up", "new formal authorization", "real spacecraft aerodynamics and force model for orbit comparisons"]
+}

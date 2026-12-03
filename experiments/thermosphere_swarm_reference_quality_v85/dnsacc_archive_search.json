@@ -1,0 +1,60 @@
+[
+  {
+    "folder": "swarm/Level2daily/Entire_mission_data/DNS/ACC/Sat_A",
+    "receipts": [
+      {
+        "http": 200,
+        "count": 700,
+        "first": "20140201",
+        "last": "20160118",
+        "sha256": "479455baa31350f912b3876f7788a577cc9f23972bb0661d65f0ed4ab003692d"
+      },
+      {
+        "http": 200,
+        "count": 700,
+        "first": "20160119",
+        "last": "20241230",
+        "sha256": "96b58a38ebf426999eee6b30ca2c5fb25f56b57139403428140c6d0bc08c9de9"
+      }
+    ],
+    "matches": {
+      "20210621": [],
+      "20220621": []
+    },
+    "complete": true
+  },
+  {
+    "folder": "swarm/Level2daily/Entire_mission_data/DNS/ACC_VAL/Sat_A",
+    "receipts": [
+      {
+        "http": 200,
+        "count": 700,
+        "first": "20140201",
+        "last": "20160118",
+        "sha256": "59691daf93c37f7ed212216a6ca3d4fe27e3ff1f9a9ccf88220fdeac04a15b79"
+      },
+      {
+        "http": 200,
+        "count": 700,
+        "first": "20160119",
+        "last": "20241230",
+        "sha256": "1a04bb19b255e2a9ea8c3b59bef25024b6601728716e3046d42fe32f1ef76461"
+      }
+    ],
+    "matches": {
+      "20210621": [],
+      "20220621": []
+    },
+    "complete": true
+  },
+  {
+    "folder": "swarm/Level2daily/Entire_mission_data/ACC/AE/Sat_A",
+    "receipts": [],
+    "matches": {
+      "20210621": [],
+      "20220621": []
+    },
+    "complete": false,
+    "error": "HTTPError"
+  }
+]

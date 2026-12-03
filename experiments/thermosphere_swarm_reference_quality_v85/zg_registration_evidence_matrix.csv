@@ -1,0 +1,10 @@
+topic,source,verified_definition,external_registration_status
+Zp,NCAR ZCoordinates and Grid,ln(P0/P) dimensionless with P0=5e-5 Pa; native ilev -7 to 7 in 0.5 steps,pressure coordinate alone provides no geometric height
+Z,addiag.F and native history metadata,cm on ilev from hydrostatic integration with constant reference gravity,not surface gravity geopotential height
+bottom,lbc.F 105–115 and cons.F 315 and addiag.F 161/267,background or default zbound about 96.37229 km then tides or other configured terms; ZG inherits Z at the bottom,physical external zero surface unverified
+ZG,addiag.F calczg 221–282 and native V67 history metadata,cm on ilev integrating TN and mixture mean particle mass with empirical latitudinal and height-dependent gravity; constructed top interface,no documented ITRS or ellipsoid transformation
+ZGMID,diags.F 1327–1353,cm on lev from neighboring interface ZG with upper boundary construction,not present in inspected summer secondary header
+DEN,native V67 secondary_010 header and diagnostic implementation,g/cm3 on time ilev lat lon (24 29 36 72),units and dimensions read only
+horizontal,NCAR grid and getapex.F,5 deg east-positive periodic longitude; latitude centers ±87.5 deg; magnetic mapping receives geographic geodetic-style input,dynamical grid latitude relation and exact datum unverified
+vertical axis,calczg and NCAR documentation,height integrated per geographic column using empirical gravity,orientation relative to ellipsoid normal and ITRS not independently verified
+control points,V83–V85 provenance audits,0 accepted independent pairs covering native and external coordinates,EXTERNAL_DATUM_UNVERIFIED

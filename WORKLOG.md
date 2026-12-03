@@ -1672,3 +1672,7 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V84 Swarm-A 密度与轨道产品血缘
 
 使用项目轨道环境、Python -B、ESA 目录和 SHA/头部只读核验。两日 COM/VAL 0201、DNSAVAL 0301 有目录项，无同日 DNSAACC/TDAAVAL；五份 2023 0203 文件头与保护 SHA 一致，逐日质量资料待取。项目内独立复核和保护 V83 证据。交付见 reports/THERMOSPHERE_SWARM_DENSITY_REFERENCE_INDEPENDENCE_AND_PRODUCT_LINEAGE_V84.md 及 V84 实验目录。密度继续封存，无科学下载、模型运行、评分、轨道传播或对外发信。下一步优先验收同版数据和质量资料并闭合 ZG。
+
+## 2026-12-03 V85 Swarm-A 轨道参考质量与 ZG 登记
+
+项目轨道环境与 Python -B 执行 ESA 精确目录核对、无登录六份 ZIP 获取、独立 CRC/SHA/XML 和冻结 GPS 到 UTC 校验。两份 0201 COM 均 8640 个 10 s P/V；SP3AVAL 页 8 SLR 图注分别 −0.2±0.2 cm 与 −0.5±2.8 cm。DNSAVAL 只审结构和图例，历史目录无 DNSAACC/TDAAVAL 目标日配对。0504 输出点与 ZG 外部基准仍未验证，控制点 0；2022 单年仅设计。V37 和 V83 协议保持，未运行模型、评分、轨道传播或解封密度。入口 reports/THERMOSPHERE_SWARM_REFERENCE_QUALITY_AND_ZG_REGISTRATION_V85.md。
