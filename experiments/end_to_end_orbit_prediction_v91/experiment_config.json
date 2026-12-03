@@ -1,0 +1,57 @@
+{
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_ORBIT_COMPARISON",
+    "PROVISIONAL_SP3_REFERENCED_ORBIT_RESIDUAL",
+    "PROVISIONAL_COORDINATE_A",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "EXPOSED_HISTORICAL_DEVELOPMENT_DATE"
+  ],
+  "date": "2023-01-04",
+  "aero": {
+    "m_kg": 400,
+    "Cd": 2.2,
+    "A_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "force": "H6 EGM2008 40x40 + ERFA Sun/Moon",
+  "config_SHA256": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+  "tight": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15.0
+  },
+  "DOP853_short": {
+    "rtol": 2.5e-13,
+    "atol": [
+      1e-06,
+      1e-06,
+      1e-06,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "max_step": 15.0
+  },
+  "order": [
+    "C",
+    "D",
+    "B",
+    "E",
+    "F"
+  ],
+  "wall_limit_s": 10800,
+  "RSS_limit_MiB": 4096,
+  "AI_initial_UTC": "2023-01-04T01:00:00",
+  "subsequent_AI_reference_field_updates": 0,
+  "AI_future_TLBC_auxiliary": true
+}

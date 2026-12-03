@@ -1,0 +1,31 @@
+{
+  "scope": "Jan4 independent 600 s C integration plus prior long-span evidence",
+  "full_window_DOP_replayed": false,
+  "short": {
+    "propagate": {
+      "wall_s": 18.02361188828945,
+      "nfev": 266,
+      "rhs_calls": 266,
+      "density_queries": 266,
+      "query_mean_s": 0.0009068070553747335,
+      "query_p95_s": 0.0009425561875104904,
+      "sampled_drag_mean_m_s2": 1.3882171922080993e-07,
+      "total_s": 18.30183520168066,
+      "peak_single_process_RSS_MiB": 332.1640625
+    },
+    "dop853_segment": {
+      "wall_s": 44.6829953789711,
+      "nfev": 662,
+      "rhs_calls": 662,
+      "density_queries": 662,
+      "query_mean_s": 0.0008992759561520689,
+      "query_p95_s": 0.0009333394467830658,
+      "sampled_drag_mean_m_s2": 1.388217192131796e-07,
+      "total_s": 44.960968133062124,
+      "peak_single_process_RSS_MiB": 332.1640625
+    }
+  },
+  "max_short_position_difference_m": 8.43124907130515e-06,
+  "max_short_velocity_difference_m_s": 2.2402392627159063e-08,
+  "RK45_short_prefix_difference_m": 2.7626414232803336e-06
+}
