@@ -1,0 +1,11 @@
+item,official_definition,actual_product_or_check,admission
+Component ordering,ESA Processor Algorithms Issue 6.15 Appendix B Eq B-10 and B-40: vector first and scalar q4 last,0601 q has 4 components,CONVENTION_DOCUMENTED
+Transform direction,ESA Product Definition 5.27 §6.12: ITRF <- S/C,confirmed by actual 0601 CDF attribute,PASS_COMPONENT_DIRECTION
+Action,ESA Issue 6.15 Eq B-20 passive coordinate transformation v_B=q_conj times v_A times q,verified on documented synthetic example; do not apply standard active q directly,CONVENTION_DOCUMENTED
+Spacecraft frame,ESA Issue 6.15 Appendix C.1 origin at bottom center of face plate; X nominal flight Y right Z nadir,family definition; dated LRA fiducial and 0402 tie unverified,PARTIAL
+Earth-fixed realization,ITRF output family,exact 0601 realization and compatibility with IGb14 0201 unknown,UNKNOWN
+UTC epoch,CDF_EPOCH UTC; one-second observations in both STRAATT files,all 272 transmit epochs have bracket finite per V87,PARTIAL_NO_STATION_CLOCK_TIE
+Interpolation,Issue 6.15 §6.4.2.5 documents upstream sign-continuous normalized spline for STR processing,that is not a downstream range interpolation admission; no SLERP run,BLOCKED_FOR_DATED_ROTATION
+Flags_q,5.27 Table 6-1: 0 nominal; 5 is missing 3 or 4 CHU2 attitudes; 17 CHU2 obscured in four nearest samples,2021 zero affected points; 2022 53 points touch 5 or 17,PARTIAL
+SyncStatus,5.27 Appendix D: 0 synchronized with onboard GPS; 1 time known PPS not received; 2 PPS only,2022 support includes 1 and tracked by point; station UTC trace still separate,PARTIAL
+Maneuver_Id,5.27 §6.12 current maneuver identification code,0 and 4 present; precise operational meaning and valid exposure intervals not established,UNKNOWN

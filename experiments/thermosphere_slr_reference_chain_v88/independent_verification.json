@@ -1,0 +1,41 @@
+{
+  "status": "PASS_AUDIT_INTEGRITY_ONLY",
+  "point_rows": 272,
+  "clock_sessions": 16,
+  "station_rows": 8,
+  "admitted_point_rows": 0,
+  "ready_for_V89": false,
+  "weather_counts": {
+    "matched": 192,
+    "bracket_only": 61,
+    "unbracketed": 19
+  },
+  "orbit_residuals_computed": 0,
+  "esa_appendix_B_reference_vector_test": [
+    -0.35355339059327373,
+    0.35355339059327373,
+    0.8660254037844387
+  ],
+  "catalogue_pages_verified": 12,
+  "public_documents": [
+    {
+      "local_name": "Circular-T-402.txt",
+      "URL": "https://webtai.bipm.org/ftp/pub/tai/Circular-T/cirt/cirt.402",
+      "bytes": 32388,
+      "sha256": "333854ba5e8df5fabaa7304e32c6b796b09c486d5971cd893a9153331607a93c"
+    },
+    {
+      "local_name": "Circular-T-414.txt",
+      "URL": "https://webtai.bipm.org/ftp/pub/tai/Circular-T/cirt/cirt.414",
+      "bytes": 33039,
+      "sha256": "e6a11498c2d958310e4b6ec74c7d557a9b50447a32a1cd680c90b181a5049b7b"
+    },
+    {
+      "local_name": "esa_algorithms_retry.pdf",
+      "URL": "https://earth.esa.int/eogateway/documents/20142/37627/swarm-level-1b-processor-algorithms.pdf",
+      "bytes": 2390787,
+      "sha256": "db5b9cb4632c476bf0b48ba2c0d40306c5420e5680ae7ae78db35dce2905ea91"
+    }
+  ],
+  "V83_protocol_sha256": "962a9ca97afc121b587b0f75227fe779c69270e2e0042ddf197a7e07d96ebc6e"
+}

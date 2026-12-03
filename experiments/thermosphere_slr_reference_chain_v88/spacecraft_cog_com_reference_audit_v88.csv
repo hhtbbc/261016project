@@ -1,0 +1,7 @@
+item,version_or_source,evidence,physical_use
+r_CoG m,SC_ADYN 0601 CDF and ESA 5.27 §6.16,S/C coordinates in m; 2021 X near -1.959 to -1.958; 2022 -1.966; Y 0.001 Z -0.334,PARTIAL
+mass m_SC kg,SC_ADYN 0601 CDF,finite dated samples; reviewed metadata and supporting flags,PARTIAL
+S/C origin and axes,ESA Algorithms 6.15 Appendix C.1,bottom center of face plate and nominal flight/right/nadir,PARTIAL_PRODUCT_FAMILY
+COM state,SP3ACOM 0201 header and official catalogue,IGb14 center of mass; software setup and 0402 input names from actual headers,PASS_DELIVERED_IDENTITY_ONLY
+LRA nominal center,ILRS Swarm reflector catalogue,-2.420 0.520 -0.031 m; geometric nominal phase center,PARTIAL_DATED_TIE_AND_OPTICAL_RESPONSE_UNVERIFIED
+r_LRA minus r_CoM,two-vector relation in a proven common frame and origin,no 0402 versus 0601 relation and no dated cross-product COM or optical validation,BLOCKED_NO_ACTUAL_VECTOR_APPLIED

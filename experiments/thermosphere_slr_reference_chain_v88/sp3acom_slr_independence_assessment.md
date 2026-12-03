@@ -1,0 +1,5 @@
+# Track-specific independence remains UNKNOWN
+
+ESA product-family documentation lists GNSS, attitude, MOD, dynamics and IGS/IERS/CODE inputs. Actual delivery headers identify four daily 0402 input files and RDOD_AR_WGT with dated RDOD_AR.inp. The configuration file itself and processing logs are absent. Absence of SLR in the public list leaves SLR, station bias and SLR-derived calibration use unproven. The actual SP3AVAL pages 8–9 label the solution Swarm-A POD without identifying a particular internal SP3. Pages 6 and 7 show different orbit comparisons. Coincident stations/time groups do not identify the exact retained normal points, optical corrections or fit roles. No exact orbit-equivalence proof or withheld-observation manifest was located.
+
+Keep the delivered COM file identity separate from the fit and validation claims. Formal proof requires the actual orbit fit manifest with any direct or indirect SLR use, a report-to-delivery link and the selected observation and correction ledger. Both dates remain CONDITIONAL_COM_REFERENCE.

@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（2026-12-03，V88 SLR 参考链）：交付 HDR 指明两日 MOD/姿态/动力学等 0402 精确输入名；所查公开窗口仅有 0601。ESA 四元数约定已确认，版本/质心、历史系统参考点、本地 UTC 链及 Swarm 光学改正仍待证。SLR 留出未知，准入 0/272，正式 O−C 为 0，V37/ZG/密度门禁保持。报告 reports/THERMOSPHERE_SLR_REFERENCE_CHAIN_CLOSURE_V88.md。
+
 > 最新（2026-12-03，V87 SLR 双程测距）：CRD v1 解码通过 28/244 点；8 站有历史坐标候选，最终系统参考点未验收。两日 0601 姿态/动力学取得，0402 血缘和 Swarm 按站光学改正未闭合。交付 COM O−C 两年均 0，条件参考保持。V37 BLOCKED，V83 冻结，密度封存，ZG 独立控制点仍为 0。报告 reports/THERMOSPHERE_SLR_PHYSICAL_RANGE_VALIDATION_V87.md。
 
 > 最新（2026-12-03，V86 SLR 与 ZG）：取得两个目标日 EDC CRD v1 正常点 28/244 条。SP3AVAL 的 SLR 所用轨道文件与独立留出状态未证，交付 COM 测距复算仍受阻。完成 0201 原生轨道时间留点测试；实际分数历元无真值。ZG 独立控制点 0，EXTERNAL_DATUM_UNVERIFIED。V37 BLOCKED，V83 冻结，密度封存。报告 reports/THERMOSPHERE_SLR_TO_COM_TRACEABILITY_AND_ZG_DATUM_V86.md。
