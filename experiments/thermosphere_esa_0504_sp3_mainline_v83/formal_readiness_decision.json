@@ -1,0 +1,32 @@
+{
+  "status": "V37_FORMAL_VALIDATION_BLOCKED",
+  "external_datum": "EXTERNAL_DATUM_UNVERIFIED",
+  "qualified_height_control_points": 0,
+  "delivery_status": "EXACT_0504_AVAILABLE_USER_RELAYED_DELIVERY_NOT_IN_PDF",
+  "dates": {
+    "2021-06-21": {
+      "metadata_0301": "PASS",
+      "SP3_identity": "PASS",
+      "SP3_time": "PASS",
+      "common_UTC": 2880,
+      "orbit_coordinate_registration": "BLOCKED_REFERENCE_POINT_AND_EXACT_DNS_FRAME",
+      "GFZ": "BLOCKED_TWO_OBSERVED_FOBS",
+      "height": "UNVERIFIED",
+      "formal_integration_allowed": false,
+      "formal_validation_allowed": false
+    },
+    "2022-06-21": {
+      "metadata_0301": "PASS",
+      "SP3_identity": "PASS",
+      "SP3_time": "PASS",
+      "common_UTC": 2880,
+      "orbit_coordinate_registration": "BLOCKED_REFERENCE_POINT_AND_EXACT_DNS_FRAME",
+      "GFZ": "COMPLETE_DRIVERS_ONLY",
+      "height": "UNVERIFIED",
+      "formal_integration_allowed": false,
+      "formal_validation_allowed": false
+    }
+  },
+  "no_density_unlock": true,
+  "no_2022_only_switch": true
+}

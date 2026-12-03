@@ -1,0 +1,47 @@
+{
+  "source_kind": "USER_RELAYED_OFFICIAL_CORRESPONDENCE_SUMMARY",
+  "hashes": [
+    {
+      "path": "data/raw/thermosphere_external_handoff_v55/staging/GFZ_2021_evidence.json",
+      "SHA256": "fffbb243f7b8e90f84249ebb583ab43804efe8d0de1d6715464deceab3282013"
+    },
+    {
+      "path": "experiments/thermosphere_gfz_gap_fill_v66/gfz_reply_evidence.json",
+      "SHA256": "fa6a56283045c7e44bb2d17e6144b11feaf2cc417639f236f497653dbcad94b5"
+    },
+    {
+      "path": "experiments/thermosphere_mainline_swarm_readiness_v82/gfz_driver_summary.json",
+      "SHA256": "bd9b5737693e56241748b435b66486aebed2d52be2ed0ae990a2b31924455b37"
+    }
+  ],
+  "original_mail_verified": false,
+  "missing": {
+    "2021-05-09": "no source value",
+    "2021-06-16": "no 20 UTC observed value"
+  },
+  "non_substitutes": {
+    "2021-06-16_17UTC": 76.9,
+    "2021-06-16_23UTC": 77.1
+  },
+  "official_approved_fill": false,
+  "original_archive_changed": false,
+  "coverage": {
+    "2021-06-21": {
+      "Fobs_valid": 99,
+      "Fobs_gaps": [
+        "2021-05-09",
+        "2021-06-16"
+      ],
+      "Kp_valid": 168,
+      "Kp_gaps": [],
+      "centered_81_day_windows": 0
+    },
+    "2022-06-21": {
+      "Fobs_valid": 101,
+      "Fobs_gaps": [],
+      "Kp_valid": 168,
+      "Kp_gaps": [],
+      "centered_81_day_windows": 21
+    }
+  }
+}

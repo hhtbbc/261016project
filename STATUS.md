@@ -1,10 +1,12 @@
 # 当前状态
 
-> 最新（2026-12-03，V82 Swarm-A 主线）：两夏季 0301 候选各 2,880 条非密度元数据通过，八日 16 个开发截点复用既有历史系数。2022 官方驱动完整，2021 两个原始 Fobs 仍缺。0504 SP3、可信来源及独立 ZG 控制点缺失，**EXTERNAL_DATUM_UNVERIFIED / V37 BLOCKED**。维持密度封存，无新积分或评分。报告 reports/THERMOSPHERE_MAINLINE_SWARM_READINESS_V82.md。
+> 最新（2026-12-03，V83 ESA 0504 与预测协议）：根目录两份 0504 已取得，SP3-c/V、IGS08、GPS、L47。冻结时间表转换后各日与 0301 共 2,880 个精确 UTC；参考点及 0301 精确地固实现待证，未作空间配准。PDF 是 11 月请求记录，12 月交付为用户转述。+1/+3/+6h 协议已冻结，**EXTERNAL_DATUM_UNVERIFIED / V37 BLOCKED**，密度继续封存。报告 reports/THERMOSPHERE_ESA_0504_SP3_DELIVERY_AND_MAINLINE_PROTOCOL_V83.md。
 
 > 主线目标：以 TIE-GCM 提供背景，使用独立 Swarm-A 观测验证 +1/+3/+6h 密度预测，与 Persistence、线性外推和原生 TIE-GCM 公平比较。外部高度基准、Restart、DART 和真实轨道门禁仍保持。VAL4 为物理可信度子任务。
 
 ## 历史状态摘要
+
+> 最新（2026-12-03，V82 Swarm-A 主线）：两夏季 0301 候选各 2,880 条非密度元数据通过，八日 16 个开发截点复用既有历史系数。2022 官方驱动完整，2021 两个原始 Fobs 仍缺。0504 SP3、可信来源及独立 ZG 控制点缺失，**EXTERNAL_DATUM_UNVERIFIED / V37 BLOCKED**。维持密度封存，无新积分或评分。报告 reports/THERMOSPHERE_MAINLINE_SWARM_READINESS_V82.md。
 
 > 最新（2026-12-03，VAL4 V81 FAST UTC 配对）：**BLOCKED_NO_INDEPENDENT_PHYSICAL_TOLERANCE**。轨道 1843 的粒子 CDF 内部 Epoch 覆盖 20:52:34 UTC，磁场及轨道共时。1859 备用有时间空档和姿态相位标志。两事件均未证明完整损失锥及顶部映射，0 次 AURORA，C/D 未准入。报告 reports/THERMOSPHERE_VAL4_FAST_EVENT_AURORA_PILOT_V81.md。
 

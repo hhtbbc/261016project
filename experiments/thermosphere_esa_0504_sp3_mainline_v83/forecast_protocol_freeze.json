@@ -1,0 +1,152 @@
+{
+  "status": "PROTOCOL_FROZEN_NO_EXECUTION_AUTHORIZATION",
+  "input_offsets_hours": [
+    -3,
+    -2,
+    -1
+  ],
+  "output_leads_hours": [
+    1,
+    3,
+    6
+  ],
+  "grid": {
+    "vertical": "native ilev log-pressure interfaces (not geometry)",
+    "shape_ilev_lat_lon": [
+      29,
+      36,
+      72
+    ],
+    "density": "g/cm3 x1000 to kg/m3; native coordinate indexing fixed"
+  },
+  "native_baseline_contract": {
+    "elapsed_hours": "h+1 from last input",
+    "Persistence": "rho(t-1)",
+    "TwoFrameLinear": "rho(t-1)+(h+1)*(rho(t-1)-rho(t-2))",
+    "LogLinear": "exp(log(rho(t-1))+(h+1)*(log(rho(t-1))-log(rho(t-2))))",
+    "LocalTimePersistence": "east source index +3*(h+1) modulo longitude count at 5 deg",
+    "DailyPersistence": "rho(t+h-24), requires allowed same-event record; hard stop on unauthorized history",
+    "LT-AlignedDampedTrend": "fixed tau=3h and V69 implementation",
+    "Native_TIE_GCM": "archived as-of/retrospective driver policy declared; simulator-as-target excluded from ranking against itself",
+    "method_matrix": {
+      "path": "experiments/thermosphere_esa_0504_sp3_mainline_v83/forecast_method_role_matrix.csv",
+      "SHA256": "4c60e8681d1eec583feb0968566e0ae98c75dd26405b4af05f1e329867066b22"
+    }
+  },
+  "development_days": [
+    "2021-03-23",
+    "2021-03-24",
+    "2021-03-25",
+    "2021-09-23",
+    "2022-03-23",
+    "2022-03-24",
+    "2022-03-25",
+    "2022-09-23"
+  ],
+  "role_anchors": [
+    {
+      "path": "experiments/thermosphere_independent_event_prediction_v64/evaluation_v64b/event_exposure_registry.json",
+      "SHA256": "53215c473c25781391f0c1282b7b050ad243b3b4e869f1f455fde275e11a2e21"
+    },
+    {
+      "path": "experiments/thermosphere_multi_event_training_dataset_v65/event_role_registry.json",
+      "SHA256": "85b6358fdc9eb529c0266a8773e7860c70b56551edfd8bf68ba20b0e6de35a83"
+    },
+    {
+      "path": "experiments/thermosphere_matched_validation_v67/event_exposure_registry.json",
+      "SHA256": "cc29dd2b63bf3b6c288bfb8f3d1277416e67243ed3429ca75467465e198eacbc"
+    },
+    {
+      "path": "experiments/thermosphere_conservative_residual_v68/event_role_registry.json",
+      "SHA256": "b4f897da892c2da8657d648874231aa342da5b661dc7e472cf5edb29fc04e83d"
+    },
+    {
+      "path": "experiments/thermosphere_conservative_residual_v68/event_exposure_registry.json",
+      "SHA256": "c1b93a4868738a557bb28d6db8d50679df4d3f2a763b24a84c2f805c82231545"
+    },
+    {
+      "path": "experiments/thermosphere_local_time_aligned_v69/event_exposure_registry.json",
+      "SHA256": "2c67e0a3bda3a3ef5b680fc3cf5bd015db41d587e90581fbb09b3f61e3f9ff7e"
+    },
+    {
+      "path": "experiments/thermosphere_trend_residual_v70/event_exposure_registry.json",
+      "SHA256": "fd9e79bcee79d46bb51c3b21bc4fdbf92a1de77ef4922c9eb8e7dd1040753be2"
+    }
+  ],
+  "locked_native_tests": [
+    "quiet_20231009T21",
+    "disturbed_20231105T09"
+  ],
+  "locked_swarm_candidates": [
+    "2021-06-21",
+    "2022-06-21"
+  ],
+  "protected_winter_candidates": [
+    "2021-12-21",
+    "2022-12-21"
+  ],
+  "engineering_failure_excluded": [
+    "disturbed_20251112T00"
+  ],
+  "native_metrics": {
+    "primary": "event macro average of cosine-latitude weighted log RMSE per lead, event is statistical unit",
+    "other": [
+      "RMSE kg/m3",
+      "relative RMSE",
+      "MAE kg/m3",
+      "Bias prediction minus target",
+      "coverage"
+    ],
+    "regions": [
+      "global",
+      "each native ilev",
+      "same V67/V70 low density P5",
+      "north >=60",
+      "south <=-60"
+    ],
+    "low_density_p5_kg_m3": [
+      9.956799317478727e-07,
+      6.671165891702913e-07,
+      3.787752987705062e-07,
+      1.9297639113347033e-07,
+      9.129749543035359e-08,
+      4.244312226120428e-08,
+      2.0445559378856613e-08,
+      1.0206159473113985e-08,
+      5.225282118104247e-09,
+      2.68687413429447e-09,
+      1.3880217253348093e-09,
+      7.257617895550794e-10,
+      3.8746999914129885e-10,
+      2.1128993207830682e-10,
+      1.173363878281819e-10,
+      6.613463977844792e-11,
+      3.7727885225657956e-11,
+      2.1740406697112745e-11,
+      1.2630554848541698e-11,
+      7.38348666061428e-12,
+      4.338082042025515e-12,
+      2.5579925872799837e-12,
+      1.5107762913954549e-12,
+      8.915068851330851e-13,
+      5.238374512807342e-13,
+      3.048115809777853e-13,
+      1.7368646871760394e-13,
+      9.501395777469259e-14,
+      7.965260124653122e-14
+    ],
+    "own_mask": "physically valid target and own positive finite prediction",
+    "common_mask": "physically valid target and intersection of paired method valid masks; same ordered IDs and no future tuning"
+  },
+  "prior_metric_anchors": [
+    {
+      "path": "experiments/thermosphere_matched_validation_v67/frozen_evaluation_protocol.json",
+      "SHA256": "ca12d0f6334331495e73a630bf233b255d3a142b2801c7bcf96594f7a0ee811d"
+    },
+    {
+      "path": "experiments/thermosphere_trend_residual_v70/frozen_evaluation_protocol.json",
+      "SHA256": "5ddcf51da499ac5a667d2e81d9daddb48b4bafb05931b7d32dcf52bd5be46415"
+    }
+  ],
+  "scoring_gate": "Separate native HINDCAST from independent Swarm science. V37 metrics and lambdas unchanged. Freeze identities and predictions before target unlock, temporal isolation and future poison gates remain. No predictions, training or scoring in V83."
+}
