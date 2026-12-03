@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "oracle": "stdlib math scalar weighted oracle checked against unchanged V64 scoring kernel",
+  "own_expected": {
+    "log_RMSE": 0.6931471805599453,
+    "RMSE": 1.9696538502071796,
+    "relative_RMSE": 0.5569846094660216,
+    "MAE": 1.9598454298786554,
+    "bias": -1.7189180091505893,
+    "coverage": 0.75
+  },
+  "common_expected": {
+    "log_RMSE": 0.6931471805599453,
+    "RMSE": 1.9683741415254712,
+    "relative_RMSE": 0.5304486871917643,
+    "MAE": 1.9581655870087118,
+    "bias": -1.874496761026135,
+    "coverage": 0.5
+  },
+  "checks": [
+    "log RMSE",
+    "RMSE",
+    "relative RMSE",
+    "MAE",
+    "signed Bias",
+    "cosine weights",
+    "own/common intersection",
+    "valid-target coverage",
+    "polar/P5/ilev bins",
+    "event macro equally weighted"
+  ]
+}

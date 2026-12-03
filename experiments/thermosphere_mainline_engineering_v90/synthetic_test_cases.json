@@ -1,0 +1,26 @@
+{
+  "test_count": 14,
+  "cases": [
+    "test_bad_unit_and_values",
+    "test_constant_all_methods",
+    "test_daily_history_24_hours",
+    "test_eastward_periodic_index_and_local_time",
+    "test_event_macro_and_native_self_target_exclusion",
+    "test_exponential_elapsed_and_fixed_tau",
+    "test_external_datum_fails_before_native_io",
+    "test_future_poison_and_real_scoring_gate",
+    "test_linear_elapsed",
+    "test_metric_scalar_oracle_and_regions",
+    "test_missing_authorized_daily_frame",
+    "test_missing_required_frame_raises",
+    "test_overflow_visible",
+    "test_whitelist_and_roles_fail_before_loader"
+  ],
+  "grid": [
+    29,
+    36,
+    72
+  ],
+  "fixture": "synthetic_input_example.json",
+  "actual_model_or_observation_values": false
+}

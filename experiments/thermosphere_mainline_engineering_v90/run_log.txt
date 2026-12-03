@@ -1,0 +1,11 @@
+2026-12-03 UTC
+HEAD, origin/main, and remote main agreed at ce6cbac8e976d0e278be4f95e7dfe1f5cd4daed3 before work.
+V89 published checksum manifest passed. Existing uncommitted STATUS and WORKLOG additions preserved.
+Used source scripts/activate_orbit.sh and PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1.
+Ran python -B -m unittest discover -s tests -p test_native_forecast_v90.py -v.
+Ran python -B scripts/run_native_forecast_v90.py --v69-worker-parity.
+Ran portable NumPy path in local/portable and independently compared all 1188 metric keys.
+Main end-to-end path consumed about 2.6 CPU seconds with 126404 KiB maximum single-process RSS.
+Opened known V51 NetCDF headers plus time/grid coordinate arrays only. No model target DEN or observation density read.
+Queried two official GFZ API day windows. The separate annual GFZ HTTPS request timed out.
+No model launch, MPI, production changes, training, propagation, O-C, SLR searches, or external correspondence.

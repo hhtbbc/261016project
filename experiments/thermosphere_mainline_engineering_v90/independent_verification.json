@@ -1,0 +1,35 @@
+{
+  "status": "PASS_SYNTHETIC_AND_METADATA_ONLY",
+  "V83_role_and_metric_anchor_SHAs": 9,
+  "asset_rows": 94,
+  "header_inspections": 4,
+  "metadata_target_lead_keys": 72,
+  "independent_bracket_seconds": [
+    8,
+    2
+  ],
+  "synthetic_metric_rows": 1188,
+  "tests": 14,
+  "official_legacy_worker": {
+    "methods": [
+      "Persistence",
+      "LogLinear",
+      "LocalTimePersistence",
+      "DailyPersistence",
+      "LT-AlignedDampedTrend"
+    ],
+    "compared_cells": 1127520,
+    "maximum_relative_delta": 2.864375403532904e-14,
+    "source_SHA256": "21b0ce21f5727bc1ebebee90864238086565b10c8162e6536eeb84775918aa80"
+  },
+  "protected_density_reads": 0,
+  "unittest_warning": "Existing NumPy/NetCDF extension ABI size warning at import; header/time and datum tests passed",
+  "portable_vs_original_worker_metric_rows": 1188,
+  "max_absolute_metric_difference": {
+    "log_rmse": 3.3306690738754696e-15,
+    "relative_rmse": 4.191091917959966e-15,
+    "rmse": 5.69100261436483e-22,
+    "bias": 4.160718481141729e-22,
+    "mae": 7.411538288475128e-22
+  }
+}

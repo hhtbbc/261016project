@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "poison": "three synthetic positive lead labels replaced with NaN",
+  "arrays_elementwise_equal": 18,
+  "read_whitelist_hours": [
+    -3.0,
+    -2.0,
+    -1.0,
+    -23.0,
+    -21.0,
+    -18.0
+  ],
+  "cutoff_and_after_rejected": true,
+  "missing_daily_authorized_marked_invalid": true,
+  "unauthorized_daily_rejected_before_load": true,
+  "locked_role_rejected_before_load": true,
+  "tests": [
+    "test_future_poison_and_real_scoring_gate",
+    "test_whitelist_and_roles_fail_before_loader"
+  ]
+}

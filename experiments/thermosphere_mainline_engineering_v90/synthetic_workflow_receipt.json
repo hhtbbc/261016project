@@ -1,0 +1,32 @@
+{
+  "data_role": "SYNTHETIC_ENGINEERING_TEST",
+  "model_target_DEN_reads": 0,
+  "Swarm_density_reads": 0,
+  "matched_metadata_rows": 72,
+  "synthetic_metric_rows": 1188,
+  "forecast_count": 18,
+  "history_offsets": [
+    -3.0,
+    -2.0,
+    -1.0,
+    -23.0,
+    -21.0,
+    -18.0
+  ],
+  "protocol_SHA256": "962a9ca97afc121b587b0f75227fe779c69270e2e0042ddf197a7e07d96ebc6e",
+  "V69_worker_replay": {
+    "methods": [
+      "Persistence",
+      "LogLinear",
+      "LocalTimePersistence",
+      "DailyPersistence",
+      "LT-AlignedDampedTrend"
+    ],
+    "compared_cells": 1127520,
+    "maximum_relative_delta": 2.864375403532904e-14,
+    "source_SHA256": "21b0ce21f5727bc1ebebee90864238086565b10c8162e6536eeb84775918aa80"
+  },
+  "wall_seconds": 2.480126954615116,
+  "cpu_seconds": 2.594135,
+  "peak_single_process_RSS_KiB": 126404
+}

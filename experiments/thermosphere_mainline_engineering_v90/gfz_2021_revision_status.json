@@ -1,0 +1,37 @@
+{
+  "status": "GFZ_2021_GAP_UNRESOLVED",
+  "official_API": [
+    {
+      "day": "2021-05-09",
+      "URL": "https://kp.gfz.de/app/json/?start=2021-05-09T00:00:00Z&end=2021-05-09T23:59:59Z&index=Fobs",
+      "HTTP": "2xx curl -f success",
+      "retrieved_UTC": "2026-12-03T08:55:05.532712+00:00",
+      "version": "unversioned daily GFZ API response",
+      "SHA256": "90114f1b2c07aa22ab5254286079a00015fa8eb898f6719ece7f1608c323c7fe",
+      "Fobs_sfu": -1.0,
+      "published_revision": false
+    },
+    {
+      "day": "2021-06-16",
+      "URL": "https://kp.gfz.de/app/json/?start=2021-06-16T00:00:00Z&end=2021-06-16T23:59:59Z&index=Fobs",
+      "HTTP": "2xx curl -f success",
+      "retrieved_UTC": "2026-12-03T08:55:06.768724+00:00",
+      "version": "unversioned daily GFZ API response",
+      "SHA256": "68e26703fcdf3caeb10853a119d4255d95e0bdbafbac0cbdaa45c89860229296",
+      "Fobs_sfu": -1.0,
+      "published_revision": false
+    }
+  ],
+  "yearly_file": {
+    "URL": "https://ftp.gfz.de/pub/home/obs/Kp_ap_Ap_SN_F107/Kp_ap_Ap_SN_F107_2021.txt",
+    "tried_UTC_date": "2026-12-03",
+    "status": "12S_TIMEOUT_NO_NEW_FILE",
+    "SHA256": null
+  },
+  "frozen_annual_source": "experiments/thermosphere_mainline_swarm_readiness_v82/gfz_driver_summary.json",
+  "earlier_Fobs_valid": "99/101",
+  "observation": "DRAO/NRCan local-noon observed 10.7 cm flux; V66 correspondence identifies 20:00 UTC target reading. API timestamps label days.",
+  "correction": "No substitution or interpolation",
+  "GPI_writes": 0,
+  "exploration": "C engineering only; D formal block retained; B requires independent authorization"
+}

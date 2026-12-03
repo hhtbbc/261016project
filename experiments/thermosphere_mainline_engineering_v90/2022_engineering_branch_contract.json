@@ -1,0 +1,15 @@
+{
+  "branch": "2022_SUMMER_ENGINEERING_ONLY_V90",
+  "isolation": "Separate experiment directory and synthetic-only CLI",
+  "status": "ENGINEERING_TESTED",
+  "target_role": "INDEPENDENT_CANDIDATE_METADATA_ONLY",
+  "formal_V37_unchanged": true,
+  "allowed": [
+    "existing receipts",
+    "safe time and grid coordinates",
+    "DEN/ZG header only",
+    "generated synthetic arrays"
+  ],
+  "real_density_access": false,
+  "V83_SHA256": "962a9ca97afc121b587b0f75227fe779c69270e2e0042ddf197a7e07d96ebc6e"
+}

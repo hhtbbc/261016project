@@ -1692,3 +1692,7 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V89 ILRS 官方 UNE 与参考点审计
 
 获取官方 UNE SINEX 113246 字节，按 SOD、DOMES、点代码和有效期完成 16 个站日匹配。运行 audit_ilrs_eccentricity_v89.py 和现有轨道环境 verify_ilrs_eccentricity_v89.py，独立复核 16 会话与 272 点，重建 8 站的静态轴交点。瞬时 IGb14 和会话光学、计时、SLR 独立性仍未闭合。O−C 0，未传播、积分、接触密度标签或外部联系。咨询草稿待人工审阅。详见 reports/THERMOSPHERE_ILRS_STATION_REFERENCE_REASSESSMENT_V89.md。
+
+## 2026-12-03 V90 2022 单年主线工程
+
+用项目轨道环境运行 run_native_forecast_v90.py 和 test_native_forecast_v90.py。复核 V51 资产及 V83 冻结 SHA，运行 18 个合成方法×时效输出、1188 指标行和 14 项测试。原 V69 worker 对照及独立指标、时间隔离和 ZG 拒绝验证通过。GFZ 两个日窗仍缺，人工交接见 V90 实验目录。未解封、评分、积分、训练、传播或对外发信。下一阶段仅可在单独授权下验证已暴露开发窗。
