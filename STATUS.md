@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（2026-12-03，V87 SLR 双程测距）：CRD v1 解码通过 28/244 点；8 站有历史坐标候选，最终系统参考点未验收。两日 0601 姿态/动力学取得，0402 血缘和 Swarm 按站光学改正未闭合。交付 COM O−C 两年均 0，条件参考保持。V37 BLOCKED，V83 冻结，密度封存，ZG 独立控制点仍为 0。报告 reports/THERMOSPHERE_SLR_PHYSICAL_RANGE_VALIDATION_V87.md。
+
 > 最新（2026-12-03，V86 SLR 与 ZG）：取得两个目标日 EDC CRD v1 正常点 28/244 条。SP3AVAL 的 SLR 所用轨道文件与独立留出状态未证，交付 COM 测距复算仍受阻。完成 0201 原生轨道时间留点测试；实际分数历元无真值。ZG 独立控制点 0，EXTERNAL_DATUM_UNVERIFIED。V37 BLOCKED，V83 冻结，密度封存。报告 reports/THERMOSPHERE_SLR_TO_COM_TRACEABILITY_AND_ZG_DATUM_V86.md。
 
 > 最新（2026-12-03，V85 轨道参考质量与 ZG）：六个目标资产实收 1,921,086 字节，0201 COM 两日均通过完整性，IGb14/GPS/L47/CoM，8,640 个 10 s P/V。SP3AVAL 有当日 SLR，但其统计非全日三维真值。COM 与 0301 30 s 网格无精确共同 UTC。DNSAVAL 仅提供产品链路诊断，密度继续封存。DNSAACC 无目标日配对，0504 输出点与 ZG 外部登记未证，V37 BLOCKED，2022 仅工程设计。报告 reports/THERMOSPHERE_SWARM_REFERENCE_QUALITY_AND_ZG_REGISTRATION_V85.md。

@@ -1,0 +1,6 @@
+source,scope,observation,decision
+https://ilrs.gsfc.nasa.gov/missions/spacecraft_parameters/center_of_mass.html,ILRS published satellite CoM page,no Swarm entry identified,NO_DATE_STATION_SWARM_CORRECTION
+https://datos-geodesia.ign.es/SLR/centre_of_mass_models/models/readme.txt,linked IGN detector-specific table,lists LAGEOS/Starlette/Stella/Ajisai/Etalon/LARES families; no Swarm,DO_NOT_TRANSFER_SPHERICAL_SATELLITE_CORRECTIONS
+https://ilrs.gsfc.nasa.gov/missions/satellite_missions/current_missions/swmb_reflector.html,Swarm reflector geometry,nominal phase center [-2420 520 -31] mm; four prisms,cannot resolve system-specific optical return dependence
+https://ilrs.gsfc.nasa.gov/docs/2026/ILRS_Data_Handling_File_20260527.snx,ILRS data handling exclusions and biases,station entries refer to their own target codes and intervals,no applicable Swarm target-specific values confirmed
+https://www.sciencedirect.com/science/article/pii/S0263224121007399,primary Swarm detector sensitivity study,detector/nadir and operating-condition sensitivity,independent same-system date calibration still needed

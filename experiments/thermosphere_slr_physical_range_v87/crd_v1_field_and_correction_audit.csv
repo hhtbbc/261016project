@@ -1,0 +1,18 @@
+record,field,meaning,observed,V87_decision
+H1,format version,CRD major version,1 and 01 with mixed-case CRD,V1.01 field layout used
+H2,station code and system/occupation and time scale,station epoch reference with UTC realization,3 UTC USNO; 4 UTC GPS; 7 UTC BIPM,UTC realizations retained; code 4 is not GPS time
+H3,target identity and SIC,ILRS satellite identifier,1306702 / 8007,NORAD optional missing sentinel occurs; preserve
+H4,data type and UTC bounds,1 normal points; session start/end,16 sessions,retain bounds; not one session per pass
+H4,release,station data release,0 or 1,retain separately from correction flags
+H4,tropospheric refraction applied,whether correction already applied,0 all,calculate correct optical delay only after geometry and weather admission
+H4,CoM applied,whether CoM correction already applied,0 all,model matching reflector optical phase-center geometry
+H4,receive amplitude applied,whether amplitude correction applied,0 all,no independent detector correction established
+H4,station system delay applied,station system delay was removed,1 all,do not apply record 40 delay again
+H4,spacecraft delay applied,spacecraft system delay flag,0 all,passive reflection handled by optics model
+H4,range type,2 two-way,2 all,c times roundtrip TOF divided by 2 in m
+H4,quality alert,archive-declared data quality flag,0 all,does not clear target-specific screening
+C0,wavelength and configuration ID,optical nm and active linked equipment,532 to 532.2 nm,select C0 by record 11 configuration
+C1 C2 C3,laser detector and timing,configuration components keyed by C0,present in 15/16 sessions,Simeiz lacks C1 C2 C3; site log verification needed
+11,UTC seconds and TOF and event,normal-point time and measured double-leg flight time in s; event 2 ground transmit,272 points all event 2,retain numeric source strings and NP bin/shots/RMS
+20,UTC epoch weather and origin,pressure mbar/hPa; temperature K; RH percent,16/16 sessions present; Simeiz 1 record for 20 points,match or bracket only; do not substitute standard atmosphere
+40 50,calibration and session statistics,system diagnostics and per-session summaries,all 16 sessions have both,quality inputs; no reapplication of calibrated delay

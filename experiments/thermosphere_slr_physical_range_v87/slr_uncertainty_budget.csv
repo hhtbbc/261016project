@@ -1,0 +1,12 @@
+term,uncertainty_source,propagation_or_check,status
+normal point statistics,CRD 11 shot-bin RMS and counts; per session code 50,ps times c/2 to m; correlated or edited shots prevent automatic SEM claim,COMPONENT_ONLY
+station XYZ and velocity,SINEX formal uncertainties at reference epoch,position and VV covariance with PSD and SI epoch propagation then line-of-sight projection,PARTIAL_NOT_AT_VALIDATED_SRP
+site eccentricity,three dated survey candidates with millimeter uncertainties; five without numbers,rotate local tie using station latitude and longitude; account for correlated datum and offsets,PARTIAL
+attitude and CoM,0601 q and r_CoG fields,orientation error cross lever arm then projected along each leg; CoM uncertainty and version tie missing,NO_VALIDATED_NUMERIC_BOUND
+optical target signature,nominal LRA and literature on detector response,coupled nadir/detector/wavelength model; calibration identity required,UNAVAILABLE
+atmosphere,time match pressure temperature RH and C0 wavelength,propagate measured meteorological and map uncertainties by elevation for both paths,PARTIAL_SIMEIZ_EDGE_AND_NO_GEOMETRY
+clock and station delay,H4 flags and CRD calibration records,model time transfer and calibration stability with accepted station origin; do not reapply calibrated delay,PARTIAL
+EOP and terrestrial frame,frozen IERS B plus IGb14 documentation,propagate station satellite transformation coherently and distinguish frame from station realization,PARTIAL
+ephemeris interpolation,within-orbit Hermite-vs-quintic at actual transmit epochs,method sensitivity only; validated subsecond truth or model-based bound needed at bounce,NOT_A_TRUE_ERROR_BOUND
+relativistic light time,consistent IERS conventions,verify against independent SLR reference implementation,MODEL_NOT_RUN
+combined measurement uncertainty,above cross terms and uncertainties,do not sum formal values as independent; no invented total,UNAVAILABLE

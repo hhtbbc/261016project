@@ -1,0 +1,4 @@
+V87 initial local HEAD/tracking/remote main 54e69e52e0622a0b9d28c7056786b84ffc4a3fac. Existing STATUS and WORKLOG edits preserved.
+Read V86 checksums and verified original CRD and SP3 hashes. Python -B in orbit environment with PYTHONPATH=src:scripts, OPENBLAS_NUM_THREADS=1, CPU limit 600 s and address-space cap 4 GiB. CRD smoke test normalized mixed-case H1 and the integer spelling 01. Final CRD and transmit interpolant audit wall 1.628 s; station/CDF audit wall 8.834 s.
+Downloaded bounded official candidate station solutions/site logs and four ESA 0601 ancillary files; CDDIS account redirect was not followed into authentication. Local decoded normal points, ZIPs, CDFs, station archive files, and official PDF excluded from Git.
+No density array access, model/propagation, ranging residual calculation, fitting or outreach.
