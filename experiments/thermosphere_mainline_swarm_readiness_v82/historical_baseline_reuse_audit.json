@@ -1,0 +1,69 @@
+{
+  "date_count": 8,
+  "windows": 16,
+  "method_rows": 48,
+  "V36_windows_reused": 8,
+  "B14_history_only_windows_reused": 8,
+  "missing_windows": 0,
+  "estimator": "median(log(observed)-log(model)); b_H reused",
+  "new_fits": 0,
+  "historical_raw_density_reads": 0,
+  "target_density_reads": 0,
+  "future_density_reads": 0,
+  "publication_hash_anchors": {
+    "experiments/causal_density_correction_v1/correction_parameters.json": [
+      "experiments/causal_density_correction_v1/sha256_manifest.json",
+      "experiments/cross_year_causal_density_validation_v1/sha256_manifest.json"
+    ],
+    "experiments/causal_density_late_day_v1/correction_parameters.json": [
+      "experiments/causal_density_late_day_v1/sha256_manifest.json"
+    ],
+    "experiments/causal_density_latitude_correction_v1/correction_parameters.json": [
+      "experiments/causal_density_latitude_correction_v1/sha256_manifest.json"
+    ],
+    "experiments/cross_year_causal_density_validation_v1/correction_parameters.json": [
+      "experiments/cross_year_causal_density_validation_v1/sha256_manifest.json",
+      "experiments/cross_year_causal_density_validation_v1/sha256_manifest.json"
+    ],
+    "experiments/thermosphere_causal_shrinkage_development_v36/parameter_freeze.json": [
+      "experiments/thermosphere_causal_shrinkage_development_v36/publication_SHA256.json"
+    ]
+  },
+  "model_hindcast_references": {
+    "V59": {
+      "path": "experiments/thermosphere_native_density_baselines_v59/metrics.csv",
+      "SHA256": "83856eb657cff452b484e7600515ca919bfa20c26b17ca1e104a06e8cb2429b2",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    },
+    "V60": {
+      "path": "experiments/thermosphere_tiny_direct_cpu_v60/metrics.csv",
+      "SHA256": "1d18a9035e190a51f5be26017c298448f23c2079e5adb1c27dfe7fe6b52ef83e",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    },
+    "V64": {
+      "path": "experiments/thermosphere_independent_event_prediction_v64/evaluation_v64b/global_metrics.csv",
+      "SHA256": "3f9e2b712fdbdd575551a712a84d3b5d4c129d3416149bd7a98f1c5c6cda1236",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    },
+    "V67": {
+      "path": "experiments/thermosphere_matched_validation_v67/global_metrics.csv",
+      "SHA256": "fab655fb976b45b9cc1dae8cf1c54049eac7b7cd6127474e241d4cc214341675",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    },
+    "V68": {
+      "path": "experiments/thermosphere_conservative_residual_v68/global_metrics.csv",
+      "SHA256": "3313cb78781d3cb8392ca54a659178114edd8e368c784f81581c47c9ed9e9ad2",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    },
+    "V69": {
+      "path": "experiments/thermosphere_local_time_aligned_v69/global_metrics.csv",
+      "SHA256": "6e11a4dcdc1bdb3a6af4d4843f1d08b443ad4f2dfffd543a56385424f0884302",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    },
+    "V70": {
+      "path": "experiments/thermosphere_trend_residual_v70/global_metrics.csv",
+      "SHA256": "13ba83a93d42cdc5b185ea2533f0692dcfd50eec1aadba4890656a9a2f5bf500",
+      "role": "TIEGCM_INTERNAL_HINDCAST"
+    }
+  }
+}

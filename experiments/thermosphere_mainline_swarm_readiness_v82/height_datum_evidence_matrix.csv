@@ -1,0 +1,8 @@
+item,evidence,scope,status
+GRS80 Swarm geodetic coordinates,VirES HAPI info for SW_OPER_DNSAPOD_2_ and V54 audit,product family; exact 0301 processing section and reference point unavailable,SUPPORTED_PRODUCT_FAMILY_ONLY
+Height_GD,0301 CDF altitude field in m and two independent CRC and metadata receipts,5760 real height records; official delivery origin unverified,BYTE_AND_FIELD_IDENTITY_PASS
+WGS84 vs GRS80,same XYZ ERFA conversion by audit_swarm_mainline_v82.py,ellipsoid geometry only; per-day result in independent_date_metadata.csv,NUMERICAL_CHECK_ONLY
+0504 SP3,V54 and current ESA MOD directory probes,0601 listings not 0504; exact frame time epoch and point unknown,NOT_ACQUIRED
+ZG bottom and vertical,third_party/TIEGCM2.0/src/addiag.F calczg and cons.F zbound; NCAR grid manual,geometric ZG from internal lower boundary and atmosphere/gravity; nominal zbound 96.37229 km,EXTERNAL_ZERO_UNPROVEN
+Native grid,docs/TIEGCM_SWARM_COORDINATE_DATUM.md and V54 released model metadata,DEN and ZG both ilev; g/cm3 and cm; model geographic latitude convention lacks external registration,INTERNAL_ONLY
+Independent external controls,SP3 provenance status and HEIGHT_DATUM_OFFICIAL_EVIDENCE_UPDATE_V1.md,0 matched controls; no metric of ZG registration error,EXTERNAL_DATUM_UNVERIFIED

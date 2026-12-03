@@ -1658,3 +1658,8 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V81 FAST UTC 配对与 AURORA 试算门槛
 
 通过 SPDF 目录/CDAS 和项目既有 .venv310 cdflib 1.3.6 检查两候选、下载五份原始 CDF 共 72,471,755 字节。20:52:34 UTC 由 1843 文件直接夹住，V80 的 1844 排除。主窗 41 帧；图 1 图轴获取 HTTP 403，按正文地标做局部诊断。1859 有 628 帧、最大空档 13.136 s、磁场标志 32。磁场和位置共时，未闭合视轴姿态与损失锥。原件五份 SHA 复核通过。0 次安装 Julia 或 AURORA、TIE-GCM、MPI、DART、GPU、AI、轨道和 DEN 标签。能量预算无数值，C/D 及 VAL4 继续 BLOCKED。建议暂停搜索并回归获准的 +1/+3/+6h 主线。报告 reports/THERMOSPHERE_VAL4_FAST_EVENT_AURORA_PILOT_V81.md。V81 后停止。
+
+
+## 2026-12-03 V82 Swarm-A 主线就绪性
+
+接续 V81，核验 14 项发布 SHA 和 5 份 FAST 原件 SHA，不开展 FAST 后续。通过 .venv310 Python -B、ZIP/CDF/HDR SHA 与 CRC、字段白名单和独立复核查两日各 2880 个有效非密度点。历史八日期 16 截点已有 b_H，复用 V36 和 B14 历史冻结收据并核对三种 λ 的乘数。V62 年表与 V38 API 原件交叉一致，2022 101/101 Fobs 与 168/168 definitive Kp，2021 两日 Fobs 仍 −1。两 ESA 元数据目录 HTTP 200，仅匹配 0601；正式外部高度、精确 0504 与来源认证仍未闭合。初始 CRC 文本比较改为整数比较，成功主体 CPU 0.301 秒、峰 RSS 60596 KiB。无新科学数据下载、密度解码、积分、评分、训练或外部联系。报告 reports/THERMOSPHERE_MAINLINE_SWARM_READINESS_V82.md。V37 BLOCKED，后续推进独立控制点和冻结主线基准，本轮停止。

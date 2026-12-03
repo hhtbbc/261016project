@@ -1,0 +1,31 @@
+{
+  "status": "EXACT_0504_NOT_ACQUIRED",
+  "fresh_directory_queries": [
+    {
+      "URL": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=450&pos=2555&file=swarm%2FLevel1b%2FEntire_mission_data%2FMODx_SC%2FSat_A",
+      "HTTP": 200,
+      "response_bytes": 140448,
+      "response_SHA256": "5c0415f1e656e5f8da979ac30f7b433155c6b65f69948b1241585c0701c0bd51",
+      "V54_hash_matches": true,
+      "listed": "SW_OPER_MODA_SC_1B_20210621T000000_20210621T235959_0601.ZIP",
+      "exact_expected": "SW_OPER_MODA_SC_1B_20210621T000000_20210621T235959_0504.sp3",
+      "exact_0504_listed": false
+    },
+    {
+      "URL": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=450&pos=2920&file=swarm%2FLevel1b%2FEntire_mission_data%2FMODx_SC%2FSat_A",
+      "HTTP": 200,
+      "response_bytes": 140446,
+      "response_SHA256": "a04c15fc738837cf09176b7d40fa491b8cd1d06e6639646c32d47b786948b370",
+      "V54_hash_matches": true,
+      "listed": "SW_OPER_MODA_SC_1B_20220621T000000_20220621T235959_0601.ZIP",
+      "exact_expected": "SW_OPER_MODA_SC_1B_20220621T000000_20220621T235959_0504.sp3",
+      "exact_0504_listed": false
+    }
+  ],
+  "local_filename_hits": [],
+  "historical_receipt": "experiments/thermosphere_swarm_external_datum_v54/mod_archive_days.json",
+  "receipt_SHA256": "fb81c0d6546b6fb8be345c32a79dd2001bdbab083c6cdd1f59f75919039fdc67",
+  "specific_frame_time_system_reference_epoch_reference_point": null,
+  "independent_control_points": 0,
+  "sample_download_bytes": 0
+}
