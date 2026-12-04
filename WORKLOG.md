@@ -1724,3 +1724,9 @@ V94 已获取并验收 2023-03-23 04–13 UTC 十个作者小时场，34 次 HTT
 V94-GPU-R1 复核：容器 CUDA 设备仍为 0，无已授权 4090D 通道。作者预处理、前缀及十个目标小时 CPU 输入毒化通过，4 项测试通过。正式推理、校正及 B–F 未启动，正式一次性锁未签发。见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94_GPU_R1.md。
 
 在 .venv310 运行 `python -Bu scripts/resume_end_to_end_orbit_v94_gpu.py --preflight` 与 `python -B tests/test_end_to_end_orbit_v94_gpu_resume.py`。预检 3.23 s，峰值 RSS 1,136.01 MiB，未读取观测密度或下载数据。原始 V94 收据和报告保持逐字节不变。
+
+## 2026-12-04 V94-GPU-R2 Direct 十步续推工程验收
+
+V94-GPU-R2 已实现 Direct 十步正式续推入口。两套 CPU 模拟各 10 步，未来物理毒化结果逐元素一致，104 项测试通过。实际 GPU forward、观测读取和轨道传播均为零，正式锁未签发。第三日期仍等待授权 RTX 4090D。参见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94_GPU_R2.md。
+
+使用 .venv310 运行 `python -Bu scripts/run_fourcastden_direct_resume_v94.py --dry-run` 与两组 unittest discovery（`test_fourcastden*.py`、`test_end_to_end_orbit_v94*.py`）。Mock 3.54 s、804.27 MiB。沿用作者绝对状态反馈及目标小时辅助条件，保留前缀和所有历史产物。正式执行说明 docs/V94_DIRECT_RESUME_GPU_HANDOFF.md。
