@@ -1718,3 +1718,9 @@ V93 在 V91/V92 已保存轨迹与暴露结果上完成时效复算，120 行密
 V94 已获取并验收 2023-03-23 04–13 UTC 十个作者小时场，34 次 HTTP 206，共读取 20.73 MiB。Direct 原权重和前缀 SHA 已核验，当前会话 CUDA 设备数为 0，续推、校正和 B–F 均未启动，M2 第三日期未完成。参见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94.md。
 
 项目 .venv310 运行 `python -Bu scripts/run_end_to_end_orbit_v94.py --acquire`、`python -B scripts/analyze_end_to_end_orbit_v94.py`、`python -B tests/test_end_to_end_orbit_v94.py`。下载与核验 74.95 s，峰值 RSS 1,196.52 MiB。5 项测试通过。未读取观测密度，未修改 V91–V93。
+
+## 2026-12-04 V94-GPU-R1 续跑准入
+
+V94-GPU-R1 复核：容器 CUDA 设备仍为 0，无已授权 4090D 通道。作者预处理、前缀及十个目标小时 CPU 输入毒化通过，4 项测试通过。正式推理、校正及 B–F 未启动，正式一次性锁未签发。见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94_GPU_R1.md。
+
+在 .venv310 运行 `python -Bu scripts/resume_end_to_end_orbit_v94_gpu.py --preflight` 与 `python -B tests/test_end_to_end_orbit_v94_gpu_resume.py`。预检 3.23 s，峰值 RSS 1,136.01 MiB，未读取观测密度或下载数据。原始 V94 收据和报告保持逐字节不变。

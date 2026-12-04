@@ -1,0 +1,170 @@
+{
+  "status": "BLOCKED_NO_APPROVED_GPU",
+  "gpu": {
+    "torch_version": "2.4.1+cu121",
+    "cuda_build": "12.1",
+    "cuda_available": false,
+    "devices": [],
+    "device_count": 0,
+    "nvidia_smi_present": false,
+    "nvidia_smi_result": null,
+    "nvidia_smi_exit": null,
+    "kernel_inventory_only": [
+      "NVIDIA A100-SXM4-80GB"
+    ],
+    "nvidia_device_nodes": [],
+    "kubernetes_container": true,
+    "approved_4090d_visible": false
+  },
+  "author_input_audit": {
+    "prefix_epochs_UTC": [
+      "2023-03-23T01:00:00",
+      "2023-03-23T02:00:00",
+      "2023-03-23T03:00:00"
+    ],
+    "prefix_03_SHA256": "ebbd79dd435edec48cfcd57bfe26efa2de438c414fac9dc4b7dc9ed3b9c12c41",
+    "prefix_03_distinct_from_truth": true,
+    "author_frame_count": 13,
+    "normalized_means_stds_exact": true,
+    "input_cases": [
+      {
+        "target_UTC": "2023-03-23T04:00:00",
+        "aux_SHA256": "9890a226659199c4610b9aef7432635a96e5d568579c304050cf62f183069c3d",
+        "scalars_SHA256": "f0a906352125e01b15385643d2b244a99a709fc45d435b8c701ac9757930ccb7",
+        "normalized_scalars": [
+          -0.3415936529636383,
+          -0.2876094579696655,
+          -0.6592592597007751,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "39657c7ac9156bbd3adca4dca26f44e78d6ace033acb9b442b31f845c99f9691",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T05:00:00",
+        "aux_SHA256": "34a7bf7cf57cffcd7cdfdb14b0bd54a3f51eaeb46500f65e97663033891c6bde",
+        "scalars_SHA256": "82242779133b7ad086e4fbbee1b833dc66dfb47803e6abffbd978cff7346ac10",
+        "normalized_scalars": [
+          -0.34480175375938416,
+          -0.2877925634384155,
+          -0.5740740895271301,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "acbf1e39c1bc84fcbb92ab41985b799bce25843769ecfa069cd4cadf0163d9c4",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T06:00:00",
+        "aux_SHA256": "b49aa0857246cf02c0e58186353879551435601d65276c7023a6bb72cffedf8f",
+        "scalars_SHA256": "a00260630c084f55c2e203f9050f590e3660afc17c30198f4add8be416d9a5ed",
+        "normalized_scalars": [
+          -0.3479189872741699,
+          -0.2879757881164551,
+          -0.4777778089046478,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "7b02d89d65a68e3c82603ed8d3505d31ad64323eaf1bb1fe8dab3bf410e7d9be",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T07:00:00",
+        "aux_SHA256": "56cb4aa63cbf9b2fe34e3e14054bc4dbfbba6fe6de59f147fcc6e0de7920a801",
+        "scalars_SHA256": "939ba1e3cf3381a2f190ac1a237b7fc6abc659581273b4779a7ab63bb941e52e",
+        "normalized_scalars": [
+          -0.3509262204170227,
+          -0.2881596088409424,
+          -0.38148149847984314,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "abc1ec464c7e23052112566ac5583f73db3fc8b02cb3005e2a9abb0352d94615",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T08:00:00",
+        "aux_SHA256": "bf2df4a1620b57d0eac71882f55ff15144b42ee53ed85c5c82e43b5327049330",
+        "scalars_SHA256": "36dc9f14c82e217480c9072ecad7d33a3d23ea15f0fc1d89dcad90def220748f",
+        "normalized_scalars": [
+          -0.3538040220737457,
+          -0.2883438169956207,
+          -0.27037036418914795,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "c7c7fa4341603c7c898a17b1594aa61cb659eb7fd80e0f94852fc5f6cf973d60",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T09:00:00",
+        "aux_SHA256": "54ef8e60d23d02f16fa9b5c208ee4281249fc8dcf356568883b38c02527720ba",
+        "scalars_SHA256": "3b74a7ee5c016e1774df092721a9c6f0ae3bcb8f9f35bf51422c03a6ee92dcd6",
+        "normalized_scalars": [
+          -0.3565332591533661,
+          -0.28852900862693787,
+          -0.14444446563720703,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "cae2051d58f8849fb528e82a76c2bd82509f709154a589e2f7a40ee3b7dfa1b3",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T10:00:00",
+        "aux_SHA256": "e52f9752ad92a9457e00580e89a2065a2fb4e59904467d372803614f44de57fd",
+        "scalars_SHA256": "8485f995e2c1882377b96a98d50c209f4f77328381f2c1e89249d7e79404ed65",
+        "normalized_scalars": [
+          -0.3590945303440094,
+          -0.2887150049209595,
+          -0.01851855404675007,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "a4fee444487e426c817b85f7657216125c6b02619d9ad2a35bd512140e60cfcb",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T11:00:00",
+        "aux_SHA256": "4d827437d0653c3c0e49b095a245b0003800f9198b75ba29703984822fd99469",
+        "scalars_SHA256": "85dcc975d2aef35157d4a873e1d4e03fd7b0e910a8c05124eb4c56b9dd7dcff9",
+        "normalized_scalars": [
+          -0.361468642950058,
+          -0.28890228271484375,
+          0.11851850897073746,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "5cb1a10c675653096dbb4d2d59df6cd3a1506cf0aad9e46be7f452290e0d07f4",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T12:00:00",
+        "aux_SHA256": "c72ff12ac90bb3ce912ea85031839ff522177cf8b2f6d4c5876d618a86441ff0",
+        "scalars_SHA256": "de6658a95c709927dc385edb6a96c35a0f81ec533a903a52d3b6a1bd22c30740",
+        "normalized_scalars": [
+          -0.3636363744735718,
+          -0.28909093141555786,
+          0.26666662096977234,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "33476d8a63942732c07df09314d0061dfc0dcd9704cdb980555567cafa1d6c61",
+        "future_physics_input_invariant": true
+      },
+      {
+        "target_UTC": "2023-03-23T13:00:00",
+        "aux_SHA256": "c9585e9b5a4298354b690c8fbb68a949c35048521328e7295d5f3f497292660b",
+        "scalars_SHA256": "1a59e25285d314b918233a0fa2688e34777db92ee68372ee0a7bd0b7c2e1ce22",
+        "normalized_scalars": [
+          -0.3625911474227905,
+          -0.2893189787864685,
+          0.414814829826355,
+          0.15352825820446014
+        ],
+        "assembled_input_SHA256": "aa39c4da8d7d36a639ebf2291905dfaad648d26ae9f668d2ecc7a024e830f7ef",
+        "future_physics_input_invariant": true
+      }
+    ],
+    "actual_GPU_output_poisoning_performed": false
+  },
+  "actual_forwards": 0,
+  "orbit_groups": 0,
+  "observation_density_reads": 0,
+  "calibration_fits": 0,
+  "gpu_resume_lock_consumed": false,
+  "wall_s": 3.2312743067741394,
+  "peak_RSS_MiB": 1136.01171875
+}

@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（2026-12-04，V94-GPU-R1）：V94-GPU-R1 复核：容器 CUDA 设备仍为 0，无已授权 4090D 通道。作者预处理、前缀及十个目标小时 CPU 输入毒化通过，4 项测试通过。正式推理、校正及 B–F 未启动，正式一次性锁未签发。见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94_GPU_R1.md。
+
 > 最新（2026-12-04，V94）：V94 已获取并验收 2023-03-23 04–13 UTC 十个作者小时场，34 次 HTTP 206，共读取 20.73 MiB。Direct 原权重和前缀 SHA 已核验，当前会话 CUDA 设备数为 0，续推、校正和 B–F 均未启动，M2 第三日期未完成。参见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94.md。
 
 > 最新（2026-12-04，V93）：V93 在 V91/V92 已保存轨迹与暴露结果上完成时效复算，120 行密度、60 行轨道，5 个测试通过。冻结三份 2023-03-21/22/23 候选，因匹配作者场和 Direct 时域缺口，完整准入 0/3。03-23 优先补齐 04–13 UTC 后经授权复验。M3 统计口径已登记，正式科学门禁维持。详见 reports/END_TO_END_CALIBRATION_HORIZON_STABILITY_V93.md。
