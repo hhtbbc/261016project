@@ -1712,3 +1712,9 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 V93 在 V91/V92 已保存轨迹与暴露结果上完成时效复算，120 行密度、60 行轨道，5 个测试通过。冻结三份 2023-03-21/22/23 候选，因匹配作者场和 Direct 时域缺口，完整准入 0/3。03-23 优先补齐 04–13 UTC 后经授权复验。M3 统计口径已登记，正式科学门禁维持。详见 reports/END_TO_END_CALIBRATION_HORIZON_STABILITY_V93.md。
 
 使用项目轨道环境运行 `python -B scripts/audit_multidate_v93.py` 和 `python -B tests/test_audit_multidate_v93.py`。未新增传播或推理。校正全窗轨道收益跨日期反转，03-24 TIE-GCM 后段密度恶化与轨道改善并存。候选只读取非密度元数据，未开封标签。
+
+## 2026-12-04 V94 Mar23 补齐作者场与 GPU 准入
+
+V94 已获取并验收 2023-03-23 04–13 UTC 十个作者小时场，34 次 HTTP 206，共读取 20.73 MiB。Direct 原权重和前缀 SHA 已核验，当前会话 CUDA 设备数为 0，续推、校正和 B–F 均未启动，M2 第三日期未完成。参见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94.md。
+
+项目 .venv310 运行 `python -Bu scripts/run_end_to_end_orbit_v94.py --acquire`、`python -B scripts/analyze_end_to_end_orbit_v94.py`、`python -B tests/test_end_to_end_orbit_v94.py`。下载与核验 74.95 s，峰值 RSS 1,196.52 MiB。5 项测试通过。未读取观测密度，未修改 V91–V93。

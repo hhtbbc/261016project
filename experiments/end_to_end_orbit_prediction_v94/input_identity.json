@@ -1,0 +1,839 @@
+{
+  "candidate": {
+    "date": "2023-03-23",
+    "role": "C_INCOMPLETE_EXPOSED_HISTORICAL_DEVELOPMENT",
+    "start_UTC": "2023-03-23T06:59:52.000",
+    "end_UTC": "2023-03-23T12:59:52.000",
+    "history_first_UTC": "2023-03-23T01:00:00.000000000",
+    "history_last_UTC": "2023-03-23T06:59:30.000000000",
+    "evaluation_first_UTC": "2023-03-23T07:00:00.000000000",
+    "evaluation_last_UTC": "2023-03-23T12:59:30.000000000",
+    "SP3": "data/raw/orbits/swarm_a/extracted/SW_OPER_SP3ACOM_2__20230322T235942_20230323T235942_0203.sp3",
+    "SP3_SHA256": "debee0430cb0bca2f5f4b905960bdc22a876d2e0dd4cf42c2adc32aa1bb6ee13",
+    "HDR_SHA256": "2d6233d8a8e42a902035d106d83795a26b8c5195f44d6584ff822a1e2ad7ccdb",
+    "SP3_version_time_frame_sat": "d/V GPS IGS20 L47",
+    "SP3_native_records": 8640,
+    "exact_output_epochs": 361,
+    "DNSAPOD": "data/raw/swarm_drag/extracted/SW_OPER_DNSAPOD_2__20230323T000000_20230323T235930_0301.cdf",
+    "DNSAPOD_SHA256": "e8b8c1609a11ae6df29188070402c25feaa1e0dfc2f354023a09b927261fa6b1",
+    "density_unit": "kg/m3",
+    "history_records": 720,
+    "history_flag0": 720,
+    "evaluation_records": 720,
+    "evaluation_flag0": 720,
+    "effective_density_samples": "NOT_EVALUATED",
+    "TIE_GCM_UTC": "00–03 hourly author DEN/ZG",
+    "Direct_UTC": "01–03; 2 saved forwards",
+    "Direct_SHA256": "049c9ffbb4156f25f69c200282134bcf9d5496be661e0d9da08ba1450f0999d7",
+    "GFZ": "PASS_HINDCAST",
+    "GFZ_SHA256": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+    "TLE_epoch_UTC": "N/A",
+    "TLE_file": null,
+    "TLE_SHA256": null,
+    "TLE_publication": "N/A",
+    "height": "MAP_A_PROVISIONAL; EXTERNAL_DATUM_UNVERIFIED",
+    "admission": "BLOCKED",
+    "blockers": "Author DEN/ZG/TLBC and Direct lack required 01–13 UTC coverage; along-track density domain untested"
+  },
+  "details": {
+    "author_frame_inventory": [
+      {
+        "path": "data/raw/fourcastden_multidate_v1/2023_03_23_000000.npz",
+        "sha256": "751fbdf764679c44fdd8b667f15818d9d838b1e8ec507dba2b6e4c2545e83165",
+        "variables": [
+          "DEN",
+          "Kp",
+          "NE",
+          "TLBC",
+          "TN",
+          "ULBC",
+          "UN",
+          "VLBC",
+          "VN",
+          "WN",
+          "Z",
+          "ZG",
+          "f107a",
+          "f107d"
+        ],
+        "physical_checks": {
+          "TN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 146.8473663330078,
+            "max": 1232.3677978515625,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "UN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -33429.45703125,
+            "max": 33115.38671875,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -34204.53515625,
+            "max": 36467.7109375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "WN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -520.8366088867188,
+            "max": 448.1379089355469,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Z": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 75126704.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ZG": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 75122024.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "DEN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 7.641164288264338e-17,
+            "max": 1.199115029493214e-09,
+            "unit": "g/cm3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "NE": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 1104.3394775390625,
+            "max": 2416717.5,
+            "unit": "cm-3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "TLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 158.1095428466797,
+            "max": 197.45187377929688,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ULBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -5684.73193359375,
+            "max": 4080.234375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -6344.294921875,
+            "max": 6489.8662109375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107d": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 153.8937530517578,
+            "max": 153.8937530517578,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107a": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 158.44375610351562,
+            "max": 158.44375610351562,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Kp": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 0.5,
+            "max": 0.5,
+            "unit": "unitless",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          }
+        }
+      },
+      {
+        "path": "data/raw/fourcastden_multidate_v1/2023_03_23_010000.npz",
+        "sha256": "899296f674013f459c2a860b7e41acbe17fc14aa9d1081c8d0bf1518482b1ce2",
+        "variables": [
+          "DEN",
+          "Kp",
+          "NE",
+          "TLBC",
+          "TN",
+          "ULBC",
+          "UN",
+          "VLBC",
+          "VN",
+          "WN",
+          "Z",
+          "ZG",
+          "f107a",
+          "f107d"
+        ],
+        "physical_checks": {
+          "TN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 146.8069610595703,
+            "max": 1230.56982421875,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "UN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -31329.712890625,
+            "max": 31682.720703125,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -34386.57421875,
+            "max": 35085.6796875,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "WN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -452.1351623535156,
+            "max": 439.7585754394531,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Z": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 74967872.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ZG": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 74923736.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "DEN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 7.60593499684795e-17,
+            "max": 1.1996491577903612e-09,
+            "unit": "g/cm3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "NE": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 1085.4893798828125,
+            "max": 2412638.75,
+            "unit": "cm-3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "TLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 158.1095428466797,
+            "max": 197.45187377929688,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ULBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -5684.73193359375,
+            "max": 4080.234375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -6344.294921875,
+            "max": 6489.8662109375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107d": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 153.5220947265625,
+            "max": 153.5220947265625,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107a": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 158.42347717285156,
+            "max": 158.42347717285156,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Kp": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 0.6333333253860474,
+            "max": 0.6333333253860474,
+            "unit": "unitless",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          }
+        }
+      },
+      {
+        "path": "data/raw/fourcastden_multidate_v1/2023_03_23_020000.npz",
+        "sha256": "dbb1adcb8694c9c844f922298c878bd225830c3438566ae2de707e90edd67faf",
+        "variables": [
+          "DEN",
+          "Kp",
+          "NE",
+          "TLBC",
+          "TN",
+          "ULBC",
+          "UN",
+          "VLBC",
+          "VN",
+          "WN",
+          "Z",
+          "ZG",
+          "f107a",
+          "f107d"
+        ],
+        "physical_checks": {
+          "TN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 146.76101684570312,
+            "max": 1227.402587890625,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "UN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -33075.46484375,
+            "max": 31437.412109375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -36623.5390625,
+            "max": 35224.984375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "WN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -422.7870788574219,
+            "max": 460.790771484375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Z": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 74905608.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ZG": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 74886648.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "DEN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 7.592314310009407e-17,
+            "max": 1.199653931749367e-09,
+            "unit": "g/cm3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "NE": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 987.690673828125,
+            "max": 2487258.25,
+            "unit": "cm-3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "TLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 158.1095428466797,
+            "max": 197.45193481445312,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ULBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -5684.73193359375,
+            "max": 4080.234375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -6344.294921875,
+            "max": 6489.8662109375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107d": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 153.15196228027344,
+            "max": 153.15196228027344,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107a": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 158.4032745361328,
+            "max": 158.4032745361328,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Kp": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 0.8666666746139526,
+            "max": 0.8666666746139526,
+            "unit": "unitless",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          }
+        }
+      },
+      {
+        "path": "data/raw/fourcastden_four_model_multidate_v1/2023_03_23_030000.npz",
+        "sha256": "39509750dacb5e2e25e3f8d2239fd4df5f06e448624b5c28618fd83c9bbfd51a",
+        "variables": [
+          "DEN",
+          "Kp",
+          "NE",
+          "TLBC",
+          "TN",
+          "ULBC",
+          "UN",
+          "VLBC",
+          "VN",
+          "WN",
+          "Z",
+          "ZG",
+          "f107a",
+          "f107d"
+        ],
+        "physical_checks": {
+          "TN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 146.73516845703125,
+            "max": 1230.0889892578125,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "UN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -36551.7109375,
+            "max": 32255.447265625,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VN": {
+            "shape": [
+              28,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -39764.23828125,
+            "max": 37281.84375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "WN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -404.1505126953125,
+            "max": 549.4889526367188,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Z": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 75005792.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ZG": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 9567414.0,
+            "max": 74974136.0,
+            "unit": "cm",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "DEN": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 7.611025797209846e-17,
+            "max": 1.1996614812659345e-09,
+            "unit": "g/cm3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "NE": {
+            "shape": [
+              29,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 989.6417846679688,
+            "max": 2577072.0,
+            "unit": "cm-3",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "TLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": 158.1095428466797,
+            "max": 197.45193481445312,
+            "unit": "K",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "ULBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -5684.73193359375,
+            "max": 4080.234375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "VLBC": {
+            "shape": [
+              1,
+              36,
+              72
+            ],
+            "dtype": "float32",
+            "min": -6344.294921875,
+            "max": 6489.8662109375,
+            "unit": "cm/s",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107d": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 152.7854461669922,
+            "max": 152.7854461669922,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "f107a": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 158.3831024169922,
+            "max": 158.3831024169922,
+            "unit": "sfu",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          },
+          "Kp": {
+            "shape": [
+              1
+            ],
+            "dtype": "float32",
+            "min": 1.2000000476837158,
+            "max": 1.2000000476837158,
+            "unit": "unitless",
+            "unit_source": "author UNIT_VARS/source; NPZ has no unit attributes"
+          }
+        }
+      }
+    ],
+    "GFZ_bins": [
+      {
+        "hour": 6,
+        "Fobs_previous": 158.9,
+        "Fobs_81d": 159.33456790123455,
+        "Ap": [
+          55.0,
+          15.0,
+          6.0,
+          3.0,
+          2.0,
+          15.75,
+          6.625
+        ]
+      },
+      {
+        "hour": 9,
+        "Fobs_previous": 158.9,
+        "Fobs_81d": 159.33456790123455,
+        "Ap": [
+          55.0,
+          39.0,
+          15.0,
+          6.0,
+          3.0,
+          15.125,
+          6.375
+        ]
+      },
+      {
+        "hour": 12,
+        "Fobs_previous": 158.9,
+        "Fobs_81d": 159.33456790123455,
+        "Ap": [
+          55.0,
+          111.0,
+          39.0,
+          15.0,
+          6.0,
+          12.75,
+          8.0
+        ]
+      }
+    ],
+    "TLE_NORAD": null
+  },
+  "verified": {
+    "models/checkpoints/author/Direct_ckpt.tar": "212187479c2df3ead151ec339683198f9e0632e23b892ac4d829ce1048724efb",
+    "experiments/fourcastden_four_model_multidate_v1/Direct.yaml": "6c7d18b7b3604ff88b982095d6a6109bc76e5f8662bcb55f6862efe2095c1978",
+    "data/processed/fourcastden_four_model_multidate_v1/2023-03-23_Direct.npz": "049c9ffbb4156f25f69c200282134bcf9d5496be661e0d9da08ba1450f0999d7",
+    "data/raw/fourcastden_four_model_multidate_v1/2023_03_23_030000.npz": "39509750dacb5e2e25e3f8d2239fd4df5f06e448624b5c28618fd83c9bbfd51a",
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8"
+  },
+  "prefix_shape": [
+    1,
+    3,
+    171,
+    36,
+    72
+  ],
+  "prefix_physical_DEN_positive": true,
+  "candidate_density_values_read": 0
+}
