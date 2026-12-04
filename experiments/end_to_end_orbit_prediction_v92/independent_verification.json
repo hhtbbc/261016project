@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "protected_v91_files_verified": 36,
+  "assets_verified": true,
+  "local_artifact_SHA256": {
+    "results/end_to_end_orbit_prediction_v92/observation_calibration_history.csv": "e24b521b1bb616fe150fc7c0199599c312e3ef4332a950a46ce23b66cff01c53",
+    "results/end_to_end_orbit_prediction_v92/density_timeseries.csv": "ff936b777142e70adb93e8f55cffb4ef4e64f50902b8c586590dc241bce1e468",
+    "results/end_to_end_orbit_prediction_v92/orbit_residual_timeseries.csv": "2399ec3d0ac0b0dc8f7d2e2503966f02e0ce89afd1acba2c86710181f8eb2b44",
+    "data/raw/end_to_end_orbit_prediction_v92/C_trajectory_local.npz": "5a828960ffb3341319d29fecfb88e72b4670b6f36da6e5e66d3085f563f69425",
+    "data/raw/end_to_end_orbit_prediction_v92/D_trajectory_local.npz": "e37397328f0b10cf5b652f41cd477646affa1b018b7bfa448ab9c2d738bb2314",
+    "data/raw/end_to_end_orbit_prediction_v92/B_trajectory_local.npz": "fb1933f95a5fab0c8381e018b6dffe3e8748f00af86864cda9eb9a4fbfcbc546",
+    "data/raw/end_to_end_orbit_prediction_v92/E_trajectory_local.npz": "6c5c38f032c85b8066297325ea0fae152bd026525f737b6a19ed24a31d5d9671",
+    "data/raw/end_to_end_orbit_prediction_v92/F_trajectory_local.npz": "a73acc6f0ca156e42fe394f0e0093b03a1a164378d32defb795d7ed658931269"
+  },
+  "gfz_upstream_hashes_verified": 3,
+  "freeze_multiplier_abs_difference": {
+    "D": 0.0,
+    "F": 1.7763568394002505e-15
+  },
+  "observation_slices_raw_verified": true,
+  "density_summary_rows_verified": 60,
+  "orbit_pointwise_abs_max_difference": {
+    "C": {
+      "position_m": 0.0,
+      "velocity_m_s": 0.0,
+      "R_m": 7.105427357601002e-15,
+      "A_m": 0.0,
+      "C_m": 0.0
+    },
+    "D": {
+      "position_m": 0.0,
+      "velocity_m_s": 0.0,
+      "R_m": 7.105427357601002e-15,
+      "A_m": 0.0,
+      "C_m": 0.0
+    },
+    "B": {
+      "position_m": 0.0,
+      "velocity_m_s": 0.0,
+      "R_m": 7.105427357601002e-15,
+      "A_m": 0.0,
+      "C_m": 0.0
+    },
+    "E": {
+      "position_m": 0.0,
+      "velocity_m_s": 0.0,
+      "R_m": 1.4210854715202004e-14,
+      "A_m": 0.0,
+      "C_m": 0.0
+    },
+    "F": {
+      "position_m": 0.0,
+      "velocity_m_s": 0.0,
+      "R_m": 7.105427357601002e-15,
+      "A_m": 0.0,
+      "C_m": 0.0
+    }
+  },
+  "histogram_flags": {
+    "0": 1440
+  },
+  "initial_state_sha_each_controlled_method": true,
+  "history_future_record_disjoint": true,
+  "protected_date_arrays_read": 0
+}

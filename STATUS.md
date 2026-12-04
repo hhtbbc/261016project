@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（2026-12-04，V92 第二日期端到端复验）：3 月 24 日 06:59:52–12:59:52 UTC 五组六小时均完成。NRLMSIS/原始 TIE-GCM/校正 TIE-GCM/Direct/校正 Direct 轨道 RMS 为 79.31/82.81/71.31/97.12/84.56 m。TIE 校正密度 RMSE 增 14.51%、轨道 RMS 降 13.89%；Direct 校正两者分别降 41.75%、12.93%。M2 第二日期复验完成，正式科学门禁保持。见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V92.md。
+
 > 最新（2026-12-03，V91 核心主线）：Jan 4 同一 SP3 初态五组六小时真实传播完成。NRLMSIS/TIE-GCM/Direct 的轨道 RMS 分别为 23.21/33.42/35.47 m；历史校正两组密度与轨道 RMS 均变差。SGP4 同期 TLE 缺失。V37/ZG/封存保持，SLR 等待证据，VAL4 和粒子输运延后。见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V91.md。
 
 > 最新（2026-12-03，V90 主线工程）：登记 V51 94 卷和 72 个整点目标×时效组合，六基线与 +1/+3/+6h 合成评价通过 14 项测试。目标密度读取 0，ZG 拒绝有效，2021 GFZ 仍缺，V37 阻塞、V83 冻结。SLR PAUSED_PENDING_EXTERNAL_EVIDENCE。见 reports/THERMOSPHERE_MAINLINE_ENGINEERING_VALIDATION_V90.md。

@@ -1,0 +1,76 @@
+{
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_ORBIT_COMPARISON",
+    "PROVISIONAL_SP3_REFERENCED_ORBIT_RESIDUAL",
+    "PROVISIONAL_COORDINATE_A",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "EXPOSED_HISTORICAL_DEVELOPMENT_DATE",
+    "ENGINEERING_REPLICATION"
+  ],
+  "date": "2023-03-24",
+  "aero": {
+    "m_kg": 400,
+    "Cd": 2.2,
+    "A_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "force": "H6 EGM2008 40x40 + ERFA Sun/Moon",
+  "config_SHA256": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+  "tight": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15.0
+  },
+  "DOP853_short": {
+    "rtol": 2.5e-13,
+    "atol": [
+      1e-06,
+      1e-06,
+      1e-06,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "max_step": 15.0
+  },
+  "order": [
+    "C",
+    "D",
+    "B",
+    "E",
+    "F"
+  ],
+  "wall_limit_s": 10800,
+  "RSS_limit_MiB": 4096,
+  "AI_initial_UTC": "2023-03-24T01:00:00",
+  "subsequent_AI_reference_field_updates": 0,
+  "AI_future_TLBC_auxiliary": true,
+  "duration_s": 21600,
+  "cadence_s": 60,
+  "t0_UTC": "2023-03-24T06:59:52.000",
+  "end_UTC": "2023-03-24T12:59:52.000",
+  "calibration_lambda": 0.5,
+  "source_asset_manifest_SHA256": "f6866200bef75a75cca177b034692e303c83cf3dbcac2fd95a5f74a141b77388",
+  "methods": {
+    "A": "SGP4 eligible same-day TLE only",
+    "B": "NRLMSIS 2.1",
+    "C": "author TIE-GCM",
+    "D": "C with past-only scaling",
+    "E": "saved open-loop Direct",
+    "F": "E with past-only scaling"
+  },
+  "metrics": {
+    "density": "V91 own/common masks; 1/3/6 h prefixes and nonoverlapping segments",
+    "orbit": "361 exact P/V epochs; position, velocity and SP3-defined RAC"
+  }
+}

@@ -1700,3 +1700,9 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 ## 2026-12-03 V91 公司核心主线端到端实验
 
 项目轨道环境 CPU 执行 scripts/run_end_to_end_orbit_v91.py 和 scripts/analyze_end_to_end_orbit_v91.py。Jan4 06:59:52–12:59:52 UTC 五组共同 H6/RK45 Tight，精确同 SP3 原生初态。前置真实 720 点独立固定 TIE 与 Direct 校正，两组全窗均恶化；未来 720 点与校正严格隔离。NRLMSIS 23.21 m、原始 TIE-GCM 33.42 m、Direct 35.47 m 轨道 RMS。主流程 3083.4 秒、332.2 MiB；SGP4 同期 TLE 缺。无新 TIE/AI 计算和封存读取。独立复核通过。已追加战略和科学遗留台账，后续优先第二日期和同任务效率对照。
+
+## 2026-12-04 V92 第二日期真实观测校正与六小时轨道复验
+
+项目轨道环境，CPU 单线程，执行 `scripts/run_end_to_end_orbit_v92.py`、`scripts/analyze_end_to_end_orbit_v92.py` 和 `tests/test_end_to_end_orbit_v92.py`。3 月 24 日 06:59:52–12:59:52 UTC 五组共同 H6/RK45 Tight 全窗完成，每组 8,666 次 RHS，361 个参考历元。历史和未来各 720 记录，冻结的 TIE/Direct 乘数 1.1007577843/1.1257872248。主流程 2,983.7 s，峰值 330.4 MiB，无重试。独立重读原始 SP3 和 CDF 许可切片，复核 60 行密度指标及五组轨道/RAC，7 项定向测试通过。首次测试入口缺 pytest，改用环境自带 unittest，未安装依赖。SGP4 无同日合法 TLE。
+
+校正 TIE-GCM 的密度 RMSE 增 14.51%、轨道 RMS 降 13.89%；Direct 校正两者降 41.75% 和 12.93%。原始 NRLMSIS 全窗轨道 RMS 79.31 m，原始 TIE-GCM 82.81 m。两日期校正效果反转，工程 M2 第二日期复验完成。M3 同机同任务效率和 M5 正式验证待验收。V37/V83/ZG 和保护数据门禁维持。详见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V92.md。
