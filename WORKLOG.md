@@ -1706,3 +1706,9 @@ B/C/D 各移除界面 29 的 34,495 个负的物种-步记录。D 最接近原�
 项目轨道环境，CPU 单线程，执行 `scripts/run_end_to_end_orbit_v92.py`、`scripts/analyze_end_to_end_orbit_v92.py` 和 `tests/test_end_to_end_orbit_v92.py`。3 月 24 日 06:59:52–12:59:52 UTC 五组共同 H6/RK45 Tight 全窗完成，每组 8,666 次 RHS，361 个参考历元。历史和未来各 720 记录，冻结的 TIE/Direct 乘数 1.1007577843/1.1257872248。主流程 2,983.7 s，峰值 330.4 MiB，无重试。独立重读原始 SP3 和 CDF 许可切片，复核 60 行密度指标及五组轨道/RAC，7 项定向测试通过。首次测试入口缺 pytest，改用环境自带 unittest，未安装依赖。SGP4 无同日合法 TLE。
 
 校正 TIE-GCM 的密度 RMSE 增 14.51%、轨道 RMS 降 13.89%；Direct 校正两者降 41.75% 和 12.93%。原始 NRLMSIS 全窗轨道 RMS 79.31 m，原始 TIE-GCM 82.81 m。两日期校正效果反转，工程 M2 第二日期复验完成。M3 同机同任务效率和 M5 正式验证待验收。V37/V83/ZG 和保护数据门禁维持。详见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V92.md。
+
+## 2026-12-04 V93 多日期窗口和校正时效审查
+
+V93 在 V91/V92 已保存轨迹与暴露结果上完成时效复算，120 行密度、60 行轨道，5 个测试通过。冻结三份 2023-03-21/22/23 候选，因匹配作者场和 Direct 时域缺口，完整准入 0/3。03-23 优先补齐 04–13 UTC 后经授权复验。M3 统计口径已登记，正式科学门禁维持。详见 reports/END_TO_END_CALIBRATION_HORIZON_STABILITY_V93.md。
+
+使用项目轨道环境运行 `python -B scripts/audit_multidate_v93.py` 和 `python -B tests/test_audit_multidate_v93.py`。未新增传播或推理。校正全窗轨道收益跨日期反转，03-24 TIE-GCM 后段密度恶化与轨道改善并存。候选只读取非密度元数据，未开封标签。

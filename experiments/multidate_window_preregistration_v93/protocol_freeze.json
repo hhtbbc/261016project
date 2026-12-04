@@ -1,0 +1,55 @@
+{
+  "version": "V93_MULTIDATE_WINDOW_PREREGISTRATION_AND_HORIZON_STABILITY_AUDIT",
+  "status": "FROZEN_ENGINEERING_PROTOCOL; NO_NEW_WINDOW_ADMITTED",
+  "reviewed_completed_dates": ["2023-01-04", "2023-03-24"],
+  "candidate_priority_without_scores": ["2023-03-23", "2023-03-21", "2023-03-22"],
+  "candidate_priority_rule": "Existing matching physical/Direct asset completeness first; chronological among ties. Never change windows or substitute dates based on outcomes.",
+  "data_roles": {
+    "A": "EXPOSED_HISTORICAL_DEVELOPMENT completed on Jan 4 and Mar 24",
+    "B": "ENGINEERING_REPLICATION candidate once full inputs and legal coverage are admitted; currently zero new",
+    "C": "INCOMPLETE_EXPOSED_HISTORICAL_DEVELOPMENT for Mar 21, 22 and 23",
+    "D": "Independent formal tests and all protected labels remain sealed under V37 and locked_native_test. Not candidates for this protocol."
+  },
+  "labels": ["CONDITIONAL_HINDCAST","PROVISIONAL_SP3_REFERENCED_ORBIT_RESIDUAL","SYNTHETIC_AERODYNAMIC_PARAMETERS","PROVISIONAL_COORDINATE_A","FORCE_MODEL_INCOMPLETE"],
+  "time_UTC": {
+    "t0": "Last qualified native Swarm-A 0203 P/V strictly before 07:00 UTC, no state fit or interpolation",
+    "history": "01:00 inclusive to t0 exclusive, 30 s; expected last 06:59:30",
+    "evaluation": "After t0 through t0+6h; DNSAPOD expected 07:00 through 12:59:30; trajectory includes t0 every 60 s",
+    "windows_h": [1,3,6],
+    "segments_h": ["(0,1]","(1,3]","(3,6]"]
+  },
+  "calibration": {
+    "formula": "rho_corrected = rho_background * exp(0.5 * median(log(rho_observed) - log(rho_background)))",
+    "weights": "equal",
+    "minimum_samples": 30,
+    "select": "0301 flag 0, finite positive observation and background, documented fill rejection, valid joint coordinates and native stencil",
+    "isolation": "Persist sampled historical IDs and separate TIE and Direct parameters with SHA before opening future density. Future observations and SP3 never feed calibration, initialization, fits or propagation.",
+    "unchanged_scale_entire_arc": true
+  },
+  "models": {
+    "A": "SGP4 only eligible checked NORAD 39452 same-date TLE before t0. Verify time and checksum and report publication availability separately. No future or off-date fallback; compare separately.",
+    "B": "NRLMSIS 2.1, frozen observed F10.7 and definitive ap/Ap (HINDCAST)",
+    "C": "Author hourly native DEN and ZG covering 01–13 UTC",
+    "D": "C with frozen past-only calibration",
+    "E": "Saved 01 UTC Direct initial state and next 12 hourly open-loop states; native geometry reconstructed from predicted TN/DEN/Z and declared TLBC, no future reference ZG",
+    "F": "E with separate frozen past-only calibration"
+  },
+  "force_model": {
+    "path": "configs/provisional_common_force_model.json",
+    "sha256": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "frame": "GPS labels to UTC via frozen EOP/leaps and HDR anchor. IGS20 treated as ITRS for this condition, then full P/V in GCRS.",
+    "RK45_Tight": {"rtol": 1e-12, "atol": [1e-5,1e-5,1e-5,1e-8,1e-8,1e-8], "max_step_s": 15},
+    "mass_kg": 400,
+    "Cd": 2.2,
+    "area_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "evaluation": {
+    "density_metrics": ["RMSE","Relative RMS","Log RMSE","MAE","Bias","P95 absolute relative","max absolute","n","coverage"],
+    "density_domain": "Same Swarm DNSAPOD GRS80 points converted through XYZ; Map A uses WGS84 lat/h for model-native queries. Own and all-method common masks; denominator is valid observations in window. No height extrapolation.",
+    "orbit_metrics": ["3D position RMS and endpoint", "R/A/C signed endpoint and component RMS", "speed-vector difference RMS/endpoint", "endpoint growth over previous horizon"],
+    "orbit_domain": "Each method queries its own path online; exact common SP3 output UTC epochs, reference GCRS R/A/C; prefix RMS includes zero residual at initialization, segment RMS left-open/right-closed.",
+    "gain": "100 * (raw - corrected) / raw on same time cut and paired samples; positive is error decrease. Read density and orbit gains separately."
+  },
+  "admission": "Need exact identity, full availability, physical value/height checks and separate run authorization. SGP4 missing alone does not block B–F. No V37, V83, ZG, real aerodynamics, independent reference or protected-data gate changed."
+}

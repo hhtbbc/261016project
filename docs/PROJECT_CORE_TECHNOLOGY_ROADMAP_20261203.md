@@ -19,3 +19,5 @@
 V91 实际状态：M1 的已暴露日期工程窗口完成，B–F 五条六小时轨迹、真实历史校正和统一评价均实跑，SGP4 同期 TLE 无记录。M4 已具备单日期原型材料。后续推进 M2 日期复核和 M3 同机同任务测时。结果见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V91.md，M5 仍未准入。
 
 V92 实际状态。M2 已完成预定 2023-03-24 的第二日期六小时工程复验，五组共同 H6/RK45 均完成。校正收益跨日期不稳定，密度与轨道评分在部分对照中方向不同。M4 增加两日期同口径交付材料。M3 同机同任务成本和 M5 正式科学验证待验收。报告见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V92.md。
+
+V93 在 V91/V92 已保存轨迹与暴露结果上完成时效复算，120 行密度、60 行轨道，5 个测试通过。冻结三份 2023-03-21/22/23 候选，因匹配作者场和 Direct 时域缺口，完整准入 0/3。03-23 优先补齐 04–13 UTC 后经授权复验。M3 统计口径已登记，正式科学门禁维持。详见 reports/END_TO_END_CALIBRATION_HORIZON_STABILITY_V93.md。
