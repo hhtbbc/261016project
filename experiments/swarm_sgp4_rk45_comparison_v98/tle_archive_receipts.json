@@ -1,0 +1,86 @@
+{
+  "lookups": [
+    {
+      "provider": "eth",
+      "endpoint": "https://satdb.ethz.ch/api/satellitedata/",
+      "norad": 39452,
+      "search_utc": [
+        "2023-03-22T00:00:00",
+        "2023-03-24T07:00:00"
+      ],
+      "HTTP": 200,
+      "response_path": "data/raw/swarm_sgp4_rk45_comparison_v98/eth_2023-03-24.json",
+      "sha256": "e1d5d6d456fa3a0e60ef904318d57711f1aa59e57f9d14ba5ce9c9a553c01fca",
+      "bytes": 1319,
+      "records": 6,
+      "availability": "AVAILABILITY_UNVERIFIED"
+    },
+    {
+      "provider": "eth",
+      "endpoint": "https://satdb.ethz.ch/api/satellitedata/",
+      "norad": 39452,
+      "search_utc": [
+        "2023-01-01T00:00:00",
+        "2023-01-04T07:00:00"
+      ],
+      "HTTP": 200,
+      "response_path": "data/raw/swarm_sgp4_rk45_comparison_v98/eth_2023-01-04.json",
+      "sha256": "0275e5323da6fca5a40c4e3b64f9bcb36ea3b76883040c28ba2328afd817a58a",
+      "bytes": 42,
+      "records": 0,
+      "availability": "AVAILABILITY_UNVERIFIED"
+    },
+    {
+      "provider": "satchecker",
+      "endpoint": "https://satchecker.cps.iau.org/tools/get-tle-data/",
+      "norad": 39452,
+      "search_utc": [
+        "2023-03-22T00:00:00",
+        "2023-03-24T06:59:52"
+      ],
+      "HTTP": 200,
+      "response_path": "data/raw/swarm_sgp4_rk45_comparison_v98/satchecker_mar.json",
+      "sha256": "7b3c07e5ea95e44f9521f73246d01d741e9f9ac1657cb6d400fd12fd7acfcc0e",
+      "bytes": 2001,
+      "records": 6,
+      "availability": "AVAILABILITY_UNVERIFIED"
+    },
+    {
+      "provider": "satchecker",
+      "endpoint": "https://satchecker.cps.iau.org/tools/get-tle-data/",
+      "norad": 39452,
+      "search_utc": [
+        "2023-01-01T00:00:00",
+        "2023-01-04T06:59:52"
+      ],
+      "HTTP": 200,
+      "response_path": "data/raw/swarm_sgp4_rk45_comparison_v98/satchecker_jan.json",
+      "sha256": "1126b08731463e4c1e9e1fd933ef96806bd261dcb052aa53e830551cb61a2de5",
+      "bytes": 2323,
+      "records": 7,
+      "availability": "AVAILABILITY_UNVERIFIED"
+    },
+    {
+      "date": "2023-03-24",
+      "selected_tle_raw_path": "data/raw/swarm_sgp4_rk45_comparison_v98/2023-03-24/selected.tle",
+      "SHA256": "3bd6b2f0c0bf037732009fa33d8a250d29a21a342008bfed9b161c1b95b87d8b",
+      "archive": "ETH Satellite Database",
+      "archive_id": 342264,
+      "archive_metadata": {},
+      "epoch_utc": "2023-03-24T04:15:18.177"
+    },
+    {
+      "date": "2023-01-04",
+      "selected_tle_raw_path": "data/raw/swarm_sgp4_rk45_comparison_v98/2023-01-04/selected.tle",
+      "SHA256": "3b450eb62bb1cca9628a8ebdfe16d2ef26dff770dc8d3156d6e0d2d9a21fc8f7",
+      "archive": "IAU CPS SatChecker / Space-Track",
+      "archive_id": null,
+      "archive_metadata": {
+        "archive_collection_utc": "2024-06-06 18:22:54 UTC",
+        "data_source": "spacetrack"
+      },
+      "epoch_utc": "2023-01-03T13:50:07.695"
+    }
+  ],
+  "march_cross_archive": "Six epochs and identical numeric elements; the sign on zero nddot and dependent checksum differ. Original TLE bytes unmodified."
+}

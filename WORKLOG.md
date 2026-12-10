@@ -1748,3 +1748,9 @@ V96 完成 3 月 24 日 E1/E1R/E3 与 1 月 4 日 E1R/E3 五条六小时 RK45，
 V97 离线复算 V96 两日期轨迹及 722 个共同 SP3 状态。密度交换的近圆轨道线性响应复现实际六小时沿轨差：1 月 −29.50 对 −29.40 m，3 月 −6.65 对 −6.65 m。首小时抵消共同偏差，后段同向叠加；真实气动及遗漏力对绝对误差的贡献仍不可识别。无新增传播。报告 reports/SWARM_ORBIT_ERROR_ATTRIBUTION_V97.md。
 
 运行 `python -Bu scripts/analyze_swarm_density_orbit_replay_v97.py` 和 `python -B tests/test_swarm_density_orbit_replay_v97.py`。离线约 20.9 s、四项解析测试通过。固定 SP3 阻力差、RAC、分段强迫、k_B 扫描及误差预算入库。保护 V95/V96 的数值门槛、执行锁和历史结果。
+
+## 2026-12-10 V98 同一 TLE 初态的 SGP4／RK45 对比
+
+.venv310 CPU 环境，执行 `python -Bu scripts/run_swarm_sgp4_rk45_comparison_v98.py DATE`（2023-03-24、2023-01-04 各一次）、`python -Bu scripts/analyze_swarm_sgp4_rk45_comparison_v98.py`、`python -Bm unittest discover -s tests -p test_swarm_sgp4_rk45_comparison_v98.py`。两项测试通过。两日六条迹线均覆盖 361 个 SP3 精确历元，三组同日初态逐元素一致。RK45 每组 8,666 次 RHS，571.62–606.60 s。两日 SGP4 六小时 RMS 分别为 1,761.88 和 673.87 m，均低于两组 RK45；Swarm 回放相比经验密度 RK45 在 3 月改善 2.34 m、1 月恶化 11.75 m。
+
+TLE 历史发布时间未核实。C 使用起点后的观测，保留回放标签与全部正式门禁。轻量指标和图见 results/swarm_sgp4_rk45_comparison_v98/，本地大轨迹与日志保留于对应 data/raw 目录。报告 reports/SWARM_RK45_VS_SGP4_COMPARISON_V98.md。下一轮优先比较因果密度基线，不自动启动。

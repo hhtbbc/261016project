@@ -1,0 +1,23 @@
+{
+  "dates": ["2023-03-24", "2023-01-04"],
+  "start_utc_hms": "06:59:52",
+  "duration_s": 21600,
+  "step_s": 60,
+  "output_epochs": 361,
+  "evaluation_hours": [1, 3, 6],
+  "evaluation_window": "inclusive prefix starting at t0",
+  "norad": 39452,
+  "tle_rule": "latest archived element epoch strictly before t0; publication unverified",
+  "initial_state": "A at t0, TEME full state transformed to GCRS",
+  "methods": {
+    "A": "SGP4/WGS72, frozen original TLE",
+    "B": "H6/RK45 Tight, NRLMSISE-00 online at propagated state",
+    "C": "H6/RK45 Tight, DNSAPOD along-track linear time replay"
+  },
+  "C_labels": ["OBSERVED_DENSITY_HINDCAST", "RETROSPECTIVE_ORACLE", "ALONG_TRACK_OBSERVATION_REPLAY"],
+  "RK45_frozen_config": "experiments/swarm_density_orbit_replay_v96/experiment_config.json",
+  "force_config": "configs/provisional_common_force_model.json",
+  "labels": ["PROVISIONAL", "HINDCAST", "SYNTHETIC_AERODYNAMIC_PARAMETERS", "FORCE_MODEL_INCOMPLETE", "PROVISIONAL_EPHEMERIS", "AVAILABILITY_UNVERIFIED"],
+  "reference": "SP3ACOM 0203 postprocessed state, exact epochs, evaluation only",
+  "formal_science": "existing gates retained"
+}

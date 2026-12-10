@@ -1,0 +1,80 @@
+{
+  "t0_utc": "2023-01-04T06:59:52.000",
+  "end_utc": "2023-01-04T12:59:52.000",
+  "archive": "IAU CPS SatChecker / Space-Track",
+  "archive_SHA256": "1126b08731463e4c1e9e1fd933ef96806bd261dcb052aa53e830551cb61a2de5",
+  "archive_id": null,
+  "candidate_epochs": [
+    {
+      "id": null,
+      "utc": "2023-01-01T13:18:24.242"
+    },
+    {
+      "id": null,
+      "utc": "2023-01-01T21:08:02.412"
+    },
+    {
+      "id": null,
+      "utc": "2023-01-01T22:41:58.036"
+    },
+    {
+      "id": null,
+      "utc": "2023-01-02T12:47:18.495"
+    },
+    {
+      "id": null,
+      "utc": "2023-01-02T20:36:56.444"
+    },
+    {
+      "id": null,
+      "utc": "2023-01-03T04:26:34.320"
+    },
+    {
+      "id": null,
+      "utc": "2023-01-03T13:50:07.695"
+    }
+  ],
+  "tle_epoch_utc": "2023-01-03T13:50:07.695",
+  "age_hours": 17.162306977777778,
+  "availability": "AVAILABILITY_UNVERIFIED",
+  "tle_SHA256": "3b450eb62bb1cca9628a8ebdfe16d2ef26dff770dc8d3156d6e0d2d9a21fc8f7",
+  "TEME_si": [
+    -5893622.910754409,
+    3113641.7749256766,
+    -1561633.05754635,
+    -1698.5789375613313,
+    489.3934533495527,
+    7423.334139004778
+  ],
+  "GCRS_si": [
+    -5880969.799685388,
+    3143885.568722648,
+    -1548687.079147699,
+    -1679.586689637974,
+    498.31665103230625,
+    7427.061041740933
+  ],
+  "initial_SHA256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+  "seconds": 21600,
+  "output_step_s": 60,
+  "sp3_role": "evaluation only",
+  "norad": 39452,
+  "archive_metadata": {
+    "archive_collection_utc": "2024-06-06 18:22:54 UTC",
+    "data_source": "spacetrack"
+  },
+  "density_nodes_SHA256": "7f0c7774c7a1f5ee9387294b63d8ff4392857828f61e93585e8339924ac2f964",
+  "driver_SHA256": "5b5619c12238dc55e3a62d5b5f6caf7aa88489ca15ea431187725f160caf4543",
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15.0
+  }
+}
