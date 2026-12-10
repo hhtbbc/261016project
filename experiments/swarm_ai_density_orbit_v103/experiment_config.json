@@ -1,0 +1,44 @@
+{
+  "window": [
+    "2023-01-04T06:59:52",
+    "2023-01-04T12:59:52"
+  ],
+  "duration_s": 21600,
+  "output_s": 60,
+  "methods": {
+    "A": "SGP4/WGS72",
+    "B": "NRLMSISE-00 frozen t0 GFZ",
+    "C": "AUTHOR_TIEGCM_3D_PERSISTENCE at 06:00",
+    "D": "Direct saved 01\u201313 UTC",
+    "E": "Direct with fixed pre-t0 calibration"
+  },
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15.0
+  },
+  "aero": {
+    "mass_kg": 400,
+    "Cd": 2.2,
+    "area_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_COORDINATE_MAPPING",
+    "EXTERNAL_DATUM_UNVERIFIED",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "AVAILABILITY_UNVERIFIED",
+    "EXPOSED_HISTORICAL_DEVELOPMENT_WINDOW"
+  ],
+  "replication_of": "V102; Jan4 inputs; same methods, numerics and masks"
+}

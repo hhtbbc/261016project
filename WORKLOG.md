@@ -1776,3 +1776,9 @@ DNSAPOD 产品延迟约 21 天，起点实际可用性未核实。正式门禁�
 .venv310 CPU，执行 `scripts/run_swarm_ai_density_orbit_v102.py prepare/B/C/D/E`、`scripts/prepare_swarm_ai_fields_v102.py C/D`、`scripts/analyze_swarm_ai_density_orbit_v102.py`（均 python -Bu）和三项定向测试，通过。A 复用 V98，四个 RK45 各一次传播 21,600 s、8,666 次 RHS，覆盖全部 361 个历元。06:00 作者快照与 Direct 预测自身 ZG 通过2,161点；D 短例最大差 2.616 µm；以720条历史 DNSAPOD 复算校正乘数 1.12578722478176。720未来密度配对全部有效。
 
 A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m。校正使密度 RMSE 下降 41.75%，轨道 RMS 增 10.56 m。CPU 传播 659.90–674.97 s，GPU forward/TIE 积分均零。报告 reports/SWARM_AI_DENSITY_ORBIT_V102.md。正式门禁保持，停止本轮。
+
+## 2026-12-10 V103 FourCastDEN 第二日期同初态复验
+
+.venv310 CPU；运行 `scripts/run_swarm_ai_density_orbit_v103.py prepare/B/C/D/E`、`scripts/prepare_swarm_ai_fields_v103.py C/D`、`scripts/analyze_swarm_ai_density_orbit_v103.py`（均 python -Bu）和三项定向测试。A 复用 V98，B–E 各一次六小时 RK45，全部 8,666 RHS、361历元。720历史点复算校正量 0.9934046244395989，未来720密度共同样本有效。A–E六小时 RMS 673.87 / 1499.91 / 1514.97 / 1516.93 / 1517.23 m。CPU传播663.78–674.34 s，无GPU/TIE新运行。
+
+四种已有初态情景的有符号分解完成。3月校正位移在 SP3 初态抵消旧沿轨误差，在 TLE 初态同向叠加；1月两种初态均叠加。报告 reports/SWARM_AI_DENSITY_ORBIT_V103.md 及公司摘要。正式门禁和历史记录保持，停止本轮。

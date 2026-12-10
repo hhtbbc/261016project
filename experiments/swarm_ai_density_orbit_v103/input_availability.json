@@ -1,0 +1,176 @@
+{
+  "status": [
+    "CONDITIONAL_HINDCAST",
+    "RETROSPECTIVE_AUXILIARY_INPUTS",
+    "AVAILABILITY_UNVERIFIED"
+  ],
+  "future_physical_truth_used": false,
+  "future_auxiliary_and_scalars_used": true,
+  "physical_prediction_hours": [
+    "2023-01-04T01:00:00",
+    "2023-01-04T02:00:00",
+    "2023-01-04T03:00:00",
+    "2023-01-04T04:00:00",
+    "2023-01-04T05:00:00",
+    "2023-01-04T06:00:00",
+    "2023-01-04T07:00:00",
+    "2023-01-04T08:00:00",
+    "2023-01-04T09:00:00",
+    "2023-01-04T10:00:00",
+    "2023-01-04T11:00:00",
+    "2023-01-04T12:00:00",
+    "2023-01-04T13:00:00"
+  ],
+  "seed": "2023-01-04T01:00:00",
+  "hourly_author_TLBC_and_scalar_inputs": [
+    {
+      "utc": "2023-01-04T01:00:00",
+      "source": "data/raw/test_minimal_2023/2023_01_04_010000.npz",
+      "sha256": "0b3297c5bb11be3f102c324af76acb69fd1df9a5625dd6c9e1e54fc429a7d4f5",
+      "scalars": {
+        "f107d": 144.83087158203125,
+        "f107a": 156.9544219970703,
+        "Kp": 3.7833333015441895
+      }
+    },
+    {
+      "utc": "2023-01-04T02:00:00",
+      "source": "data/raw/test_minimal_2023/2023_01_04_020000.npz",
+      "sha256": "b260281433e8eddeed02ebcee3d9bc487883b76d77962f0cb9dde389a75c8538",
+      "scalars": {
+        "f107d": 144.9314727783203,
+        "f107a": 156.99615478515625,
+        "Kp": 4.116666793823242
+      }
+    },
+    {
+      "utc": "2023-01-04T03:00:00",
+      "source": "data/raw/fourcastden_history_comparison_v1/2023_01_04_030000.npz",
+      "sha256": "b306e552d499a23333994f43af245c8a824e3a3d4fab149342cd399f05507968",
+      "scalars": {
+        "f107d": 145.03311157226562,
+        "f107a": 157.03768920898438,
+        "Kp": 4.349999904632568
+      }
+    },
+    {
+      "utc": "2023-01-04T04:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_01_04_040000.npz",
+      "sha256": "83ccc0174e575f07223a3a0796751e99e86b5fe01ece58c1ecbb0e46c252f298",
+      "scalars": {
+        "f107d": 145.13580322265625,
+        "f107a": 157.07901000976562,
+        "Kp": 4.583333492279053
+      }
+    },
+    {
+      "utc": "2023-01-04T05:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_01_04_050000.npz",
+      "sha256": "665f274085060b1e54d8493c262e3ba15e0acf7426ceae924c255719617c8867",
+      "scalars": {
+        "f107d": 145.23959350585938,
+        "f107a": 157.12010192871094,
+        "Kp": 4.633333206176758
+      }
+    },
+    {
+      "utc": "2023-01-04T06:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_01_04_060000.npz",
+      "sha256": "e35d81e33ac6391abcea57f7f6883ceabe3520011facbdab74e2916517ff2609",
+      "scalars": {
+        "f107d": 145.3445281982422,
+        "f107a": 157.1609344482422,
+        "Kp": 4.5
+      }
+    },
+    {
+      "utc": "2023-01-04T07:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_01_04_070000.npz",
+      "sha256": "bd9c17c8ac7c16fea5ff7d7c06216f76501b028a45676272e9718d2f14f11091",
+      "scalars": {
+        "f107d": 145.4506378173828,
+        "f107a": 157.20152282714844,
+        "Kp": 4.366666793823242
+      }
+    },
+    {
+      "utc": "2023-01-04T08:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_jan4_v1/2023_01_04_080000.npz",
+      "sha256": "136892a75b80bbffec9aefd42dff0396be4ffd522367f95ad45a2b0a9689a1e1",
+      "scalars": {
+        "f107d": 145.55795288085938,
+        "f107a": 157.2418212890625,
+        "Kp": 4.133333206176758
+      }
+    },
+    {
+      "utc": "2023-01-04T09:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_jan4_v1/2023_01_04_090000.npz",
+      "sha256": "d1a7b8fc54de1740049052a8e55ee6ea8df2e4faf1a896ee9b73be109e2d3153",
+      "scalars": {
+        "f107d": 145.66650390625,
+        "f107a": 157.28182983398438,
+        "Kp": 3.799999952316284
+      }
+    },
+    {
+      "utc": "2023-01-04T10:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_jan4_v1/2023_01_04_100000.npz",
+      "sha256": "ebccb9bea780f03edb60fab0061aeb61512470ede75e568a7ba84e946d9ca359",
+      "scalars": {
+        "f107d": 145.77633666992188,
+        "f107a": 157.32154846191406,
+        "Kp": 3.4666666984558105
+      }
+    },
+    {
+      "utc": "2023-01-04T11:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_jan4_v1/2023_01_04_110000.npz",
+      "sha256": "b19c2e946d0690ff94dd22bc4da586c569ee30d0f9e5b2a4349a3eb02946f874",
+      "scalars": {
+        "f107d": 145.8874969482422,
+        "f107a": 157.36094665527344,
+        "Kp": 3.299999952316284
+      }
+    },
+    {
+      "utc": "2023-01-04T12:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_jan4_v1/2023_01_04_120000.npz",
+      "sha256": "df6224e38afc3f6e3c726b6687bfca9887340ed40d03eaa934668bf636481d59",
+      "scalars": {
+        "f107d": 146.0,
+        "f107a": 157.39999389648438,
+        "Kp": 3.299999952316284
+      }
+    },
+    {
+      "utc": "2023-01-04T13:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_jan4_v1/2023_01_04_130000.npz",
+      "sha256": "3e9f1478116919c2fde3a9ed6d77dcdfee6d9a9f5ee6e980661c4946110b45a7",
+      "scalars": {
+        "f107d": 146.02377319335938,
+        "f107a": 157.43594360351562,
+        "Kp": 3.299999952316284
+      }
+    }
+  ],
+  "other_historical_network_inputs": [
+    "target-hour author ULBC/VLBC",
+    "deterministic solar geometry",
+    "year-indexed geomagnetic grid"
+  ],
+  "DNSAPOD": "historic DNSAPOD 0301; origin publication unverified",
+  "NRLMSISE00": "retrospective GFZ fixed at t0; centered F107A, daily Ap and unclosed current Ap bucket",
+  "A": "TLE_AVAILABILITY_UNVERIFIED",
+  "new_forward_count": 0,
+  "historical_GPU": {
+    "model_load_s": 1.2869081925600767,
+    "preprocessing_s": 0.21714254468679428,
+    "forwards": 12,
+    "forward_sum_s": 0.3580819797515869,
+    "inference_peak_allocated_bytes": 331036160,
+    "load_peak_allocated_bytes": 1035196416,
+    "inference_peak_reserved_bytes": 1207959552
+  },
+  "cost_status": "END_TO_END_SPEEDUP_NOT_YET_MEASURED"
+}

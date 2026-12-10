@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V103）：1 月同 TLE 五组六小时完成。Direct 密度相对物理冻结场改善 34.22%，轨道 RMS 增 1.96 m；历史校正使轨道 RMS 再增 0.30 m。SGP4 两日六小时最低。离线初态分解完成，正式门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V103.md。
+
 > 最新（V102）：2023-03-24 同一 TLE 初态五组六小时对照完成。Direct 的 RK45 六小时 RMS 最低（2205.89 m），SGP4 总体最低（1761.88 m）。Swarm 校正使 Direct 密度 RMSE 下降 41.75%，轨道 RMS 上升 10.56 m。正式门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V102.md。
 
 > 最新（V101）：2023-03-21 三组六小时复验完成。S7 对冻结 NRLMSISE-00 的六小时 RMS 改善方向复现（1.31%，21.98 m），相对 SGP4 的优势反转。两套驱动均为 RETROSPECTIVE_ONLY / HINDCAST，正式门禁保持。见 reports/SWARM_3D_DENSITY_ORBIT_V101.md。

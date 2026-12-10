@@ -25,3 +25,5 @@ V93 在 V91/V92 已保存轨迹与暴露结果上完成时效复算，120 行密
 V94 已获取并验收 2023-03-23 04–13 UTC 十个作者小时场，34 次 HTTP 206，共读取 20.73 MiB。Direct 原权重和前缀 SHA 已核验，当前会话 CUDA 设备数为 0，续推、校正和 B–F 均未启动，M2 第三日期未完成。参见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94.md。
 
 V102 实际状态。M1 已在共同 TLE 初态下完成包含 SGP4、经验、物理、AI 与历史 Swarm 校正的六小时窗口。M4 增加五路可复现结果、成本和公司汇报图。M2 尚需固定新窗口复验 AI 校正收益；本窗密度改善与轨道改善方向相反。M3 已测缓存在线使用与实际传播，端到端生成的同机同任务对照待执行。M5 正式门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V102.md。
+
+V103 实际状态。M2 已完成固定第二日期共同 TLE 初态的五组六小时 AI 工程复验。Direct 的密度收益复现，轨道改善存在日期反转，SGP4 两个日期六小时 RMS 均最低。M4 增加四种初态场景误差交叉项分解和公司摘要。近期优先诊断 TLE 初态与数值动力学一致性及主要受力量级。M3 完整同机同任务成本仍未测，M5 门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V103.md。

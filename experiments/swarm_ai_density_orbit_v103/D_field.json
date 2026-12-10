@@ -1,0 +1,30 @@
+{
+  "prepared_sha256": "fd9e3bf3bc543cb26ec3e67e5c24d1fe5767af41fd096e65a107fc7c198e794e",
+  "prediction_sha256": "00ca470a2f7c2da2ccec28d413ed112e752da87bf97512cc0108aaa9228fa97a",
+  "source": "data/processed/fourcastden_twelve_hour_jan4_v1/2023-01-04_Direct.npz",
+  "runtime_sha": "dbac2922dab3c2055112019a79da9617ae913d4e5362446aaf9656dffb1847b2",
+  "grid_sha256": {
+    "data/processed/static/lat.npy": "c05d3cf388918bca6083c0a97831cc071b5abaf67e3e292bbb032271c7368c0f",
+    "data/processed/static/lon.npy": "38560017f9976b8251a7799e31d6ddb881f9552c143fe2f6c4821a6e3b68d688",
+    "data/processed/static/ilev.npy": "8de0896d5cc4dcf58131898dad5314e41833d893c01d8cb8b2343e334871e467"
+  },
+  "preparation_wall_s": 3.993395909667015,
+  "from_saved_wall_s": 0.3331201337277889,
+  "profiled_subcall_seconds": {
+    "decode_physical": 0.05282413800000001,
+    "reconstruct_native_zg": 0.034351675000000005,
+    "__getitem__": 0.13096644100000002
+  },
+  "reconstruction": {
+    "invalid_columns": 0,
+    "inferred_mass_min": 4.9979727093665645,
+    "inferred_mass_max": 28.75485713264515
+  },
+  "gate": {
+    "total10": 2161,
+    "valid10": 2161,
+    "total60": 361,
+    "valid60": 361,
+    "reasons": {}
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "orbit": {
+    "A": {
+      "initial_sha256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+      "trajectory_sha256": "0c12a7226f67cb94dd7432787470db4d5830f0f5f7799745fae3a70fc04ecffe",
+      "exact_SP3_epochs": 361,
+      "scalar_RMS_check": true,
+      "RHS": 0,
+      "all_density_calls": 0
+    },
+    "B": {
+      "initial_sha256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+      "trajectory_sha256": "efe449e380c1f31ca9f7c7e07bdb3488ad6e8b7c243c920335c7c1cf7601fd9c",
+      "exact_SP3_epochs": 361,
+      "scalar_RMS_check": true,
+      "RHS": 8666,
+      "model_specific_log_count": 0,
+      "all_density_calls": 9027,
+      "min_RHS_density": 8.976282716254003e-13,
+      "max_RHS_density": 2.898352781735558e-12
+    },
+    "C": {
+      "initial_sha256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+      "trajectory_sha256": "8360d139af74c9faa80cebe2c28e1d1e9cc6004379cc606c7a0644a59d2a4886",
+      "exact_SP3_epochs": 361,
+      "scalar_RMS_check": true,
+      "RHS": 8666,
+      "model_specific_log_count": 9027,
+      "all_density_calls": 9027,
+      "min_RHS_density": 4.86166747300267e-13,
+      "max_RHS_density": 1.9933199783555428e-12
+    },
+    "D": {
+      "initial_sha256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+      "trajectory_sha256": "cf1f1f33b776051e63aa79ea2ba4bcd2c0a31877d4665aaf00cef8d26a82bfc7",
+      "exact_SP3_epochs": 361,
+      "scalar_RMS_check": true,
+      "RHS": 8666,
+      "model_specific_log_count": 9027,
+      "all_density_calls": 9027,
+      "min_RHS_density": 5.379950948730551e-13,
+      "max_RHS_density": 1.9845433137845596e-12
+    },
+    "E": {
+      "initial_sha256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+      "trajectory_sha256": "10f4c53c43c8f7bebe14b9fe6d78dff9af0bbd1cd915697fcf00e3108e8870d7",
+      "exact_SP3_epochs": 361,
+      "scalar_RMS_check": true,
+      "RHS": 8666,
+      "model_specific_log_count": 9027,
+      "all_density_calls": 9027,
+      "min_RHS_density": 5.344466852597904e-13,
+      "max_RHS_density": 1.9714543900663397e-12
+    }
+  },
+  "density": {
+    "DNSAPOD_eval_byte_ranges": [
+      {
+        "first_record": 840,
+        "exclusive_end_record": 1024,
+        "byte_offset": 19825,
+        "bytes": 1472
+      },
+      {
+        "first_record": 1024,
+        "exclusive_end_record": 1560,
+        "byte_offset": 29513,
+        "bytes": 4288
+      }
+    ],
+    "quality": 720,
+    "common": 720,
+    "bounds": [
+      840,
+      1560
+    ],
+    "forecast_identity_verified": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "2023-01-04": {
+    "H6_sha256": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "RK45": {
+      "rtol": 1e-12,
+      "atol": [
+        1e-05,
+        1e-05,
+        1e-05,
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      "max_step": 15.0
+    },
+    "aero": {
+      "m_kg": 400,
+      "Cd": 2.2,
+      "A_m2": 1,
+      "wind": "zero ITRS"
+    },
+    "cached_Direct_sha256": "00ca470a2f7c2da2ccec28d413ed112e752da87bf97512cc0108aaa9228fa97a",
+    "calibration_multiplier": 0.9934046244395989,
+    "interpolation": "Same existing FourCastDENDensity and provisional coordinate A",
+    "evaluation": "Exact 361 SP3 P/V; cumulative prefixes independently recomputed",
+    "differences": [
+      "SP3 vs TLE instantaneous initial state",
+      "driver wrapper and audit code, same AI density class",
+      "TLE worker serializes prepared density field before initialization (SI roundtrip)"
+    ],
+    "scope": "Offline comparison of existing archived trajectories, no tuning or causal attribution beyond matched inputs",
+    "E_trajectory_local.npz": {
+      "sha256": "d3b2f6b16a2af80122792a6b6b89773935c98dafc4b25f085a5f0660ef24d5dc",
+      "historical_Sha_anchored": false
+    },
+    "F_trajectory_local.npz": {
+      "sha256": "5055ee0b0248ac123a576d329f3f17abe3d5570b64bff8dec4783e0a4fc3617a",
+      "historical_Sha_anchored": false
+    }
+  },
+  "2023-03-24": {
+    "H6_sha256": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "RK45": {
+      "rtol": 1e-12,
+      "atol": [
+        1e-05,
+        1e-05,
+        1e-05,
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      "max_step": 15.0
+    },
+    "aero": {
+      "m_kg": 400,
+      "Cd": 2.2,
+      "A_m2": 1,
+      "wind": "zero ITRS"
+    },
+    "cached_Direct_sha256": "6c3965aec8f4b2806c51da33d69909d823204f477e7e0d47c824bb6f55a31efc",
+    "calibration_multiplier": 1.12578722478176,
+    "interpolation": "Same existing FourCastDENDensity and provisional coordinate A",
+    "evaluation": "Exact 361 SP3 P/V; cumulative prefixes independently recomputed",
+    "differences": [
+      "SP3 vs TLE instantaneous initial state",
+      "driver wrapper and audit code, same AI density class",
+      "TLE worker serializes prepared density field before initialization (SI roundtrip)"
+    ],
+    "scope": "Offline comparison of existing archived trajectories, no tuning or causal attribution beyond matched inputs",
+    "E_trajectory_local.npz": {
+      "sha256": "6c5c38f032c85b8066297325ea0fae152bd026525f737b6a19ed24a31d5d9671",
+      "historical_Sha_anchored": true
+    },
+    "F_trajectory_local.npz": {
+      "sha256": "a73acc6f0ca156e42fe394f0e0093b03a1a164378d32defb795d7ed658931269",
+      "historical_Sha_anchored": true
+    }
+  }
+}
