@@ -1,0 +1,175 @@
+{
+  "NRLMSISE00": {
+    "status": [
+      "RETROSPECTIVE_ONLY",
+      "HINDCAST",
+      "AVAILABILITY_UNVERIFIED"
+    ],
+    "available_at_origin_verified": false,
+    "model": "NRLMSISE-00 / pymsis version 0; same implementation as V100",
+    "vector": {
+      "f107_previous_day": 156.1,
+      "f107a_centered81": 160.79135802469133,
+      "ap": [
+        6.0,
+        6.0,
+        4.0,
+        9.0,
+        9.0,
+        10.75,
+        8.5
+      ]
+    },
+    "GFZ_path": "configs/nrlmsis2023_gfz_frozen.json",
+    "GFZ_SHA256": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+    "previous_F107_date": "2023-03-20",
+    "previous_F107_release": "AVAILABILITY_UNVERIFIED",
+    "centered_F107A_dates_inclusive": [
+      "2023-02-09",
+      "2023-04-30"
+    ],
+    "centered_F107A_has_future": true,
+    "daily_Ap_utc_interval": [
+      "2023-03-21T00:00:00+00:00",
+      "2023-03-22T00:00:00+00:00"
+    ],
+    "current_Ap_bucket_utc": [
+      "2023-03-21T06:00:00+00:00",
+      "2023-03-21T09:00:00+00:00"
+    ],
+    "completed_lag_ap_offsets_hours": [
+      3,
+      6,
+      9,
+      [
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33
+      ],
+      [
+        36,
+        39,
+        42,
+        45,
+        48,
+        51,
+        54,
+        57
+      ]
+    ],
+    "per_bucket_release_verified": false,
+    "frozen_all_21600_s": true,
+    "release_evidence": "experiments/thermosphere_historical_geomagnetic_features_v70/availability_receipt.json"
+  },
+  "S7": {
+    "status": [
+      "RETROSPECTIVE_ONLY",
+      "HINDCAST",
+      "AVAILABILITY_UNVERIFIED"
+    ],
+    "available_at_origin_verified": false,
+    "GPI": "data/processed/tiegcm2023/gpi_20230312_20230325.nc",
+    "GPI_SHA256": "60fa18244fcdbd8b1bb5300bda86cde68abcca9a9152539bcdc5fc30377aa9f6",
+    "snapshot_utc": "2023-03-21T06:50:00",
+    "NetCDF_record": 16,
+    "record_17_utc": "2023-03-21T07:00:00",
+    "future_DEN_ZG_records_used": 0,
+    "stored_at_snapshot": {
+      "f107d": 152.588282907745,
+      "f107a": 160.92919217755446,
+      "Kp": 1.5187777777777778,
+      "hpower": 22.48619901251898,
+      "ctpoten": 39.62701541728395
+    },
+    "reproduced_at_snapshot": {
+      "f107d": 152.58828290774497,
+      "f107a": 160.92919217755446,
+      "Kp": 1.5187777777777778,
+      "hpower": 22.48619901251898,
+      "ctpoten": 39.62701541728395
+    },
+    "vertical_grid": {
+      "dimensions": [
+        "time",
+        "ilev",
+        "lat",
+        "lon"
+      ],
+      "shape": [
+        24,
+        29,
+        36,
+        72
+      ],
+      "DEN_units": "g/cm3",
+      "ZG_units": "cm",
+      "ilev_formula": "p(k) = p0 * exp(-ilev(k))"
+    },
+    "NetCDF_missing_markers": {
+      "DEN": 1e+36,
+      "ZG": 1e+36
+    },
+    "solar_noon_interpolation_nodes": [
+      {
+        "noon_utc": "2023-03-19T12:00:00Z",
+        "f107d": 142.7,
+        "f107a": 161.69259259259258,
+        "centered_dates_inclusive": [
+          "2023-02-07",
+          "2023-04-28"
+        ]
+      },
+      {
+        "noon_utc": "2023-03-20T12:00:00Z",
+        "f107d": 156.1,
+        "f107a": 161.33580246913579,
+        "centered_dates_inclusive": [
+          "2023-02-08",
+          "2023-04-29"
+        ]
+      },
+      {
+        "noon_utc": "2023-03-21T12:00:00Z",
+        "f107d": 151.6,
+        "f107a": 160.79135802469133,
+        "centered_dates_inclusive": [
+          "2023-02-09",
+          "2023-04-30"
+        ]
+      },
+      {
+        "noon_utc": "2023-03-22T12:00:00Z",
+        "f107d": 158.9,
+        "f107a": 159.9641975308642,
+        "centered_dates_inclusive": [
+          "2023-02-10",
+          "2023-05-01"
+        ]
+      }
+    ],
+    "solar_interpolation": "TIE-GCM gpi.F timeterp cubic before noon; uses March21 and March22 noon nodes",
+    "Kp_nodes": [
+      {
+        "start_utc": "2023-03-21T03:00:00Z",
+        "end_utc": "2023-03-21T06:00:00Z",
+        "center_utc": "2023-03-21T04:30:00Z",
+        "Kp": 1.0
+      },
+      {
+        "start_utc": "2023-03-21T06:00:00Z",
+        "end_utc": "2023-03-21T09:00:00Z",
+        "center_utc": "2023-03-21T07:30:00Z",
+        "Kp": 1.667
+      }
+    ],
+    "Kp_interpolation": "Linear at bucket centers; 06\u201309 bucket remains open at both 06:50 and 06:59:52",
+    "POWER_CTPOTEN": "Derived from interpolated Kp by util.F",
+    "source_audit": "logs/tiegcm2023_driver_audit.json",
+    "per_bucket_release_verified": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "window": {"start_utc": "2023-03-21T06:59:52", "end_utc": "2023-03-21T12:59:52", "seconds": 21600, "output_step_s": 60},
+  "window_preselection": "V93 March21 historical development candidate; selected for V101 without V101 error inspection",
+  "common_initial": "frozen pre-start TLE / full TEME P,V to GCRS",
+  "methods": {"A": "SGP4/WGS72", "B": "NRLMSISE-00 pymsis version 0 with frozen t0 GFZ", "C": "TIE-GCM S7 frozen 06:50:00 / coordinate A"},
+  "solver": {"force": "H6", "integrator": "RK45 Tight", "rtol": 1e-12, "atol": [1e-5,1e-5,1e-5,1e-8,1e-8,1e-8], "max_step_s": 15},
+  "demonstration_drag": {"mass_kg": 400, "Cd": 2.2, "area_m2": 1, "wind": "zero ITRS"},
+  "sp3_role": "coverage probes and evaluation only",
+  "storage_policy": "preserve single execution receipts; local raw trajectories and audit logs",
+  "labels": ["ENGINEERING_EXPLORATION","CONDITIONAL_HINDCAST","PROVISIONAL_COORDINATE_MAPPING","EXTERNAL_DATUM_UNVERIFIED","SYNTHETIC_AERODYNAMIC_PARAMETERS","FORCE_MODEL_INCOMPLETE","S7_SPINUP_NOT_PROVEN_CONVERGED","AVAILABILITY_UNVERIFIED"]
+}

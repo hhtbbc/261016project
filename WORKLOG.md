@@ -1766,3 +1766,7 @@ DNSAPOD 产品延迟约 21 天，起点实际可用性未核实。正式门禁�
 .venv310 CPU，执行 `python -Bu scripts/run_swarm_3d_density_orbit_v100.py baseline`、`python -Bu scripts/run_swarm_3d_density_snapshot_v100.py METHOD`（C/D/E/F 各一次）、`python -Bu scripts/analyze_swarm_3d_density_orbit_v100.py` 及定向 unittest，四项通过。2023-03-22 18:00:02 UTC 两基线、四三维情景完成 21,600 秒。四组三维 2,161/2,161 参考探针有效，实际含诊断查询 36,108/36,108 有效。局部 120 秒 RK45/DOP853 位置最大差 2.913 µm。六小时 RMS 为 A 709.39、B 629.26、C 611.84、D 611.10、E 610.43、F 614.24 m。RK45 654.5–666.4 s，SGP4 0.177 s。
 
 预测只使用获准单帧或两历史帧，未使用未来密度或启动 TIE-GCM，正式 ZG 与真实气动门禁保持。完整结果见 reports/SWARM_3D_DENSITY_ORBIT_V100.md。停止本轮。
+
+## 2026-12-10 V101 S7 第二窗口和驱动审计
+
+.venv310 CPU，运行 `scripts/run_swarm_3d_density_orbit_v101.py prepare/B/C`、`scripts/audit_swarm_3d_drivers_v101.py`、`scripts/analyze_swarm_3d_density_orbit_v101.py`（均 python -Bu）。四项定向测试通过。2023-03-21 06:59:52 UTC 同 TLE 初态三组六小时均完成，S7 仅用 06:50 record 16，9,027/9,027 查询有效，120 秒 RK45/DOP853 最大位置差 2.780 µm。六小时 RMS 为 A 618.11 m、B 1681.75 m、C 1659.78 m；相对 B 降 21.98 m（1.31%），相对 A 恶化。耗时 A 0.206 s、B 659.41 s、C 673.53 s。B/C 均有跨起点的归档驱动依赖，正式门禁保持。报告 reports/SWARM_3D_DENSITY_ORBIT_V101.md。实验停止，不启动下一轮。

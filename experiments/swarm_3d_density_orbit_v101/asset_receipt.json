@@ -1,0 +1,25 @@
+{
+  "files": {
+    "data/raw/orbits/swarm_a/extracted/SW_OPER_SP3ACOM_2__20230320T235942_20230321T235942_0203.sp3": "006b0a3dbb7b6e78170f8a5710ca98c3ba61befe6744cc67b5db44628ecff3d2",
+    "data/raw/meeting_sources/swarm_A_tle_202303.txt": "949e648fd56806b6e6abd20d892e74822fccefc9cacc75023195237ef3fecbc1",
+    "experiments/tiegcm2023_s7_continuous_v1/secondary_003.nc": "940614d132ab31960aeb83cb47f152743c48237d3d90068df1abf380ed595acd",
+    "configs/nrlmsis2023_gfz_frozen.json": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8"
+  },
+  "cross_archive_sha256": "949e648fd56806b6e6abd20d892e74822fccefc9cacc75023195237ef3fecbc1",
+  "SP3_HDR_sha256": "f1b4a0a8e0fe73a5459df381043634b1c130256da59e6d9359781c0a33d29d19",
+  "snapshots": [
+    {
+      "record": 16,
+      "utc": "2023-03-21T06:50:00",
+      "sha256_normalized_slices": {
+        "ZG": "59aa29375b1d95f7600e4d39c3e35bbf892d4f1721e6ca87c9f97e6f17957ae1",
+        "DEN": "b27520e8d3f3b0cde4d4edd662ff2b14ab35165db60146cea4039e28b02a6532"
+      }
+    }
+  ],
+  "snapshot_age_start_s": 592.0,
+  "snapshot_age_end_s": 22192.0,
+  "tle_age_s": 4012.511392000131,
+  "tle_release": "TLE_AVAILABILITY_UNVERIFIED"
+}

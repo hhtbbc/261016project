@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V101）：2023-03-21 三组六小时复验完成。S7 对冻结 NRLMSISE-00 的六小时 RMS 改善方向复现（1.31%，21.98 m），相对 SGP4 的优势反转。两套驱动均为 RETROSPECTIVE_ONLY / HINDCAST，正式门禁保持。见 reports/SWARM_3D_DENSITY_ORBIT_V101.md。
+
 > 最新（V100）：2023-03-22 同一 TLE 初态六组六小时完成。S7 三维 Persistence 六小时 RMS 611.84 m，低于冻结 NRLMSISE-00 的 629.26 m 和 SGP4 的 709.39 m；SGP4 前一、三小时领先。四组三维查询 36,108/36,108 有效，正式门禁保持。见 reports/SWARM_3D_DENSITY_ORBIT_V100.md。
 
 > 最新（V99）：两日期完成时间因果密度冻结和独立评分。空间匹配 Persistence 六小时覆盖约 24.5%，两点外推共同样本为零，RK45 阻塞。纯时间诊断 Persistence 两日六小时相对 RMS 最低，业务可用性未核实。见 reports/SWARM_CAUSAL_DENSITY_FORECAST_V99.md。

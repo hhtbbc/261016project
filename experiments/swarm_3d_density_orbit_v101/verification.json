@@ -1,0 +1,38 @@
+{
+  "A": {
+    "rhs": 0,
+    "snapshot_queries": 0,
+    "t0_SHA256": "8380da4c3dc68a3c74523fbe080d07572baf2c333b917554eacf5291b056adf6",
+    "trajectory_SHA256": "0d57f5862ebdb7088052019a279b17d2ba88b21a0b7048f8f56eeb33d2e9d021",
+    "metric_scalar_check": true,
+    "exact_SP3_epochs": 361
+  },
+  "B": {
+    "rhs": 8666,
+    "snapshot_queries": 0,
+    "min_rho": null,
+    "max_rho": null,
+    "min_top_margin_m": null,
+    "isolated_frozen_msis_benchmark": {
+      "n": 217,
+      "mean_s": 0.001026038183457291,
+      "p95_s": 0.0013685114681720734
+    },
+    "t0_SHA256": "8380da4c3dc68a3c74523fbe080d07572baf2c333b917554eacf5291b056adf6",
+    "trajectory_SHA256": "7f8319edd6c6c188fa8a886eb1feef599afdb2e068fbe20872e2178885c81f23",
+    "metric_scalar_check": true,
+    "exact_SP3_epochs": 361
+  },
+  "C": {
+    "rhs": 8666,
+    "snapshot_queries": 9027,
+    "min_rho": 5.665048830502154e-13,
+    "max_rho": 2.13351572206623e-12,
+    "min_top_margin_m": 128489.5392724335,
+    "snapshot_identity_checks": 9027,
+    "t0_SHA256": "8380da4c3dc68a3c74523fbe080d07572baf2c333b917554eacf5291b056adf6",
+    "trajectory_SHA256": "4d8dec319a0ccc773fee05e6f11534eb76ff50e3dd914afb706c343e48958d49",
+    "metric_scalar_check": true,
+    "exact_SP3_epochs": 361
+  }
+}
