@@ -1,0 +1,57 @@
+{
+  "t0": "2023-03-24T06:59:52",
+  "end": "2023-03-24T12:59:52",
+  "initial": [
+    141003.78494472176,
+    332593.7033286169,
+    -6836806.109324892,
+    -4280.812309629429,
+    6297.265683128149,
+    218.23339205700904
+  ],
+  "initial_sha256": "4acdc395c31b8c0a5301b9c0216dc2dd5f542e074a163b5749d525d48bb3bda5",
+  "v98_initial_receipt_sha256": "8afb7fbeed1e8968559d26666bb18826507c75a68f04d4cbdd6be94a3af6ad98",
+  "tle_archive_id": 342264,
+  "tle_epoch": "2023-03-24T04:15:18.177",
+  "tle_sha256": "3bd6b2f0c0bf037732009fa33d8a250d29a21a342008bfed9b161c1b95b87d8b",
+  "teme_initial": [
+    154568.4476084129,
+    333628.2497121549,
+    -6836462.477141424,
+    -4313.938504756323,
+    6274.937821836721,
+    208.8648861223447
+  ],
+  "driver": {
+    "f107_previous_day": 151.0,
+    "f107a_centered81": 158.67654320987657,
+    "ap": [
+      73.0,
+      94.0,
+      207.0,
+      154.0,
+      132.0,
+      38.625,
+      15.75
+    ],
+    "provenance": "GFZ / HINDCAST / 66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4"
+  },
+  "driver_sha256": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+  "SP3_sha256": "d9dbb515ea99c2ec5db9ea8989e8b4c263790b049e923c47804edccc9ed54a83",
+  "SP3_HDR_sha256": "a93a8aa5ae0b4de71af88bba9c71a1bc681209786ea23ad13719f7d078d593e0",
+  "output_epochs": 361,
+  "A_mode": "REUSED_V98",
+  "A_path": "data/raw/swarm_sgp4_rk45_comparison_v98/2023-03-24/full_A.npz",
+  "A_receipt": {
+    "method": "A",
+    "phase": "full",
+    "wall_s": 0.1752369925379753,
+    "sgp4_only_wall_s": 0.0003897249698638916,
+    "nfev": 0,
+    "successful_rhs_density_queries": 0,
+    "peak_RSS_MiB": 147.6484375,
+    "trajectory_SHA256": "54642a1e9fd78235de6b789f0209dd841f84354c5158489824dbfbd24d4c3113"
+  },
+  "v98_orbit_metrics_sha256": "792d94766ddb8b3911601fb8a6072d6197ef10076f28c5fffea53d1ea4f1ff8e",
+  "B_mode": "NEW_FROZEN_ORIGIN_VECTOR_V98_ONLINE_DRIVER_UPDATED"
+}

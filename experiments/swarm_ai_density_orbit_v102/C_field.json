@@ -1,0 +1,24 @@
+{
+  "prepared_sha256": "44184f7603731f7563bcfe4dffffc0d01c98335b80238e68fd06e13337243fb9",
+  "source": "experiments/fourcastden_twelve_hour_mar24_v1/data_view/2023_03_24_060000.npz",
+  "source_sha256": "e37369be8b32df6aaeeb57102f80e507e6cc330b6e03c991379cff8c2822a125",
+  "snapshot_utc": "2023-03-24T06:00:00",
+  "snapshot_age_s": 3592,
+  "units": [
+    "g/cm3",
+    "cm"
+  ],
+  "grid_sha256": {
+    "data/processed/static/lat.npy": "c05d3cf388918bca6083c0a97831cc071b5abaf67e3e292bbb032271c7368c0f",
+    "data/processed/static/lon.npy": "38560017f9976b8251a7799e31d6ddb881f9552c143fe2f6c4821a6e3b68d688",
+    "data/processed/static/ilev.npy": "8de0896d5cc4dcf58131898dad5314e41833d893c01d8cb8b2343e334871e467"
+  },
+  "preparation_wall_s": 0.027496758848428726,
+  "gate": {
+    "total10": 2161,
+    "valid10": 2161,
+    "total60": 361,
+    "valid60": 361,
+    "reasons": {}
+  }
+}

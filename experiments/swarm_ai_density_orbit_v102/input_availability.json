@@ -1,0 +1,203 @@
+{
+  "status": [
+    "CONDITIONAL_HINDCAST",
+    "RETROSPECTIVE_AUXILIARY_INPUTS",
+    "AVAILABILITY_UNVERIFIED"
+  ],
+  "future_physical_truth_used": false,
+  "future_auxiliary_and_scalars_used": true,
+  "physical_prediction_hours": [
+    "2023-03-24T01:00:00",
+    "2023-03-24T02:00:00",
+    "2023-03-24T03:00:00",
+    "2023-03-24T04:00:00",
+    "2023-03-24T05:00:00",
+    "2023-03-24T06:00:00",
+    "2023-03-24T07:00:00",
+    "2023-03-24T08:00:00",
+    "2023-03-24T09:00:00",
+    "2023-03-24T10:00:00",
+    "2023-03-24T11:00:00",
+    "2023-03-24T12:00:00",
+    "2023-03-24T13:00:00"
+  ],
+  "seed": "2023-03-24T01:00:00",
+  "historical_forward_target_hours": [
+    "2023-03-24T02:00:00",
+    "2023-03-24T03:00:00",
+    "2023-03-24T04:00:00",
+    "2023-03-24T05:00:00",
+    "2023-03-24T06:00:00",
+    "2023-03-24T07:00:00",
+    "2023-03-24T08:00:00",
+    "2023-03-24T09:00:00",
+    "2023-03-24T10:00:00",
+    "2023-03-24T11:00:00",
+    "2023-03-24T12:00:00",
+    "2023-03-24T13:00:00"
+  ],
+  "hourly_author_TLBC_and_scalar_inputs": [
+    {
+      "utc": "2023-03-24T01:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_010000.npz",
+      "sha256": "6961e2a947fd9522ed0733f5b03249ff89d9594f2cdde2edb08f71e31128d81b",
+      "scalar_inputs": {
+        "f107d": 152.9545135498047,
+        "f107a": 157.86827087402344,
+        "Kp": 7.25
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T02:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_020000.npz",
+      "sha256": "1b9d49451e32e26ae893d16cffa08bcbf22d5192fce3710e053f7be57573a3df",
+      "scalar_inputs": {
+        "f107d": 153.27308654785156,
+        "f107a": 157.84291076660156,
+        "Kp": 7.416666507720947
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T03:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_030000.npz",
+      "sha256": "dca0c5cc67a7bfc3b411841c20cfc18dd8b09dbf82cdf4438798edcc910ce5b0",
+      "scalar_inputs": {
+        "f107d": 153.59814453125,
+        "f107a": 157.8176727294922,
+        "Kp": 7.650000095367432
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T04:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_040000.npz",
+      "sha256": "26ee47effc9aa9c22925c8b4cfdb7a98796b48d69a3de3cb7fce7dfd7498a9af",
+      "scalar_inputs": {
+        "f107d": 153.9283905029297,
+        "f107a": 157.79258728027344,
+        "Kp": 7.883333206176758
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T05:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_050000.npz",
+      "sha256": "097393468e207e615525f4815c5d383d4c90367a480bcb11fab7af68008a6915",
+      "scalar_inputs": {
+        "f107d": 154.2625274658203,
+        "f107a": 157.76768493652344,
+        "Kp": 7.7166666984558105
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T06:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_060000.npz",
+      "sha256": "e37369be8b32df6aaeeb57102f80e507e6cc330b6e03c991379cff8c2822a125",
+      "scalar_inputs": {
+        "f107d": 154.59921264648438,
+        "f107a": 157.7429656982422,
+        "Kp": 7.150000095367432
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T07:00:00",
+      "source": "data/raw/fourcastden_six_hour_v1/2023_03_24_070000.npz",
+      "sha256": "9c374a6384b357fe355f75cb1134f01b9f5997583e4a75208e8fc329b0f0d70a",
+      "scalar_inputs": {
+        "f107d": 154.9371795654297,
+        "f107a": 157.71847534179688,
+        "Kp": 6.583333492279053
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T08:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_mar24_v1/2023_03_24_080000.npz",
+      "sha256": "8fe8e81548de02f6584284cc3c2c96d229c66c80d8014c5bfdc43aea2b0e88bf",
+      "scalar_inputs": {
+        "f107d": 155.2750701904297,
+        "f107a": 157.6942138671875,
+        "Kp": 5.916666507720947
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T09:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_mar24_v1/2023_03_24_090000.npz",
+      "sha256": "316f2f147c0dcfa17211e05908f376f423aa087fbd2180e644026beddcccaac6",
+      "scalar_inputs": {
+        "f107d": 155.6116180419922,
+        "f107a": 157.6702117919922,
+        "Kp": 5.150000095367432
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T10:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_mar24_v1/2023_03_24_100000.npz",
+      "sha256": "b7ba74903acefd8b8cbce73f084139b51be22a227d89a03b6cbf7e4f05d9e4e7",
+      "scalar_inputs": {
+        "f107d": 155.94549560546875,
+        "f107a": 157.64649963378906,
+        "Kp": 4.383333206176758
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T11:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_mar24_v1/2023_03_24_110000.npz",
+      "sha256": "bc6c7c4357cbaaef0d6ef7b70e22883f6d3ec7ef2c191fe74938cd3faef1b305",
+      "scalar_inputs": {
+        "f107d": 156.275390625,
+        "f107a": 157.6230926513672,
+        "Kp": 3.7166666984558105
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T12:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_mar24_v1/2023_03_24_120000.npz",
+      "sha256": "1d5dc6082e6b95e33b6b2ba852b8d58c3f467de8d2186620b8e6ce10dc0f1ca6",
+      "scalar_inputs": {
+        "f107d": 156.60000610351562,
+        "f107a": 157.60000610351562,
+        "Kp": 3.1500000953674316
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    },
+    {
+      "utc": "2023-03-24T13:00:00",
+      "source": "data/raw/fourcastden_twelve_hour_mar24_v1/2023_03_24_130000.npz",
+      "sha256": "8025fad89ea28e98b0b167924dbc58568085175ceec851d8ba508a8b145814a4",
+      "scalar_inputs": {
+        "f107d": 156.79115295410156,
+        "f107a": 157.579345703125,
+        "Kp": 2.5833332538604736
+      },
+      "TLBC_usage": "historical author lower boundary; not asserted available at origin"
+    }
+  ],
+  "other_historical_network_inputs": [
+    "target-hour author ULBC/VLBC",
+    "target-hour deterministic solar elevation and solar distance factor",
+    "year-indexed geomagnetic latitude and longitude from archived static grid"
+  ],
+  "DNSAPOD": "historical 0301, nominal publication latency ~21 days, release time unverified",
+  "NRLMSISE00": "retrospective frozen t0 GFZ, centered81 and unclosed daily/current Ap inputs",
+  "A": "TLE_AVAILABILITY_UNVERIFIED",
+  "new_forward_count": 0,
+  "historical_GPU": {
+    "model_load_s": 1.296181770041585,
+    "preprocessing_s": 0.2206026241183281,
+    "forwards": 12,
+    "forward_sum_s": 0.35257439613342284,
+    "inference_peak_allocated_bytes": 331036160,
+    "load_peak_allocated_bytes": 1035196416,
+    "inference_peak_reserved_bytes": 1207959552
+  },
+  "cost_status": "END_TO_END_SPEEDUP_NOT_YET_MEASURED"
+}
