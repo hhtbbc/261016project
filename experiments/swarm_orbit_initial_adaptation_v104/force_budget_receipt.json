@@ -1,0 +1,31 @@
+{
+  "2023-03-24": {
+    "trajectory": "data/raw/swarm_ai_density_orbit_v102/full_B.npz",
+    "trajectory_sha256": "0e86194e26ddeeed30ce97a3bb07e8e714abd9f66b9ce29215077ba8f770bfdf",
+    "shadow_counts": {
+      "sunlit": 264,
+      "umbra": 95,
+      "penumbra": 2
+    },
+    "SRP": "Scenario 2m\u00b2, Cr=2, m=400; fully lit at penumbra end of range; not spacecraft upper bound",
+    "tides": "Isotropic k2=0.3 degree-two scenario; no ocean/pole tides or phase corrections",
+    "static": "40 minus 20 same EGM2008 at frozen states; above 40 unavailable",
+    "low_degree": "Artificial delta Cbar20=1e-10; not actual coefficient change",
+    "response": "V97 constant-n Hill convolution, zero initial offset; sensitivity only, not integrated error",
+    "aero": "0.5/1/1.5 scenarios are not confidence bounds; mass-only keeps Cd and area fixed"
+  },
+  "2023-01-04": {
+    "trajectory": "data/raw/swarm_ai_density_orbit_v103/full_B.npz",
+    "trajectory_sha256": "efe449e380c1f31ca9f7c7e07bdb3488ad6e8b7c243c920335c7c1cf7601fd9c",
+    "shadow_counts": {
+      "umbra": 120,
+      "sunlit": 241
+    },
+    "SRP": "Scenario 2m\u00b2, Cr=2, m=400; fully lit at penumbra end of range; not spacecraft upper bound",
+    "tides": "Isotropic k2=0.3 degree-two scenario; no ocean/pole tides or phase corrections",
+    "static": "40 minus 20 same EGM2008 at frozen states; above 40 unavailable",
+    "low_degree": "Artificial delta Cbar20=1e-10; not actual coefficient change",
+    "response": "V97 constant-n Hill convolution, zero initial offset; sensitivity only, not integrated error",
+    "aero": "0.5/1/1.5 scenarios are not confidence bounds; mass-only keeps Cd and area fixed"
+  }
+}

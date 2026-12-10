@@ -1,0 +1,33 @@
+{
+  "t0": "2023-01-04T06:59:52",
+  "fit_bounds_s": [
+    -5400,
+    -1800
+  ],
+  "heldout_bounds_s": [
+    -1740,
+    0
+  ],
+  "initial_component_bounds_SI": [
+    3000.0,
+    3000.0,
+    3000.0,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "normalized_step_scale_SI": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_updates": 2,
+  "max_condition": 100000.0,
+  "fit_wall_limit_s": 900,
+  "historical_source": "SGP4_PSEUDO_OBSERVATIONS",
+  "no_retry": true,
+  "optimizer": "bounded linearized position LS using central STM on exact H6 baseline"
+}

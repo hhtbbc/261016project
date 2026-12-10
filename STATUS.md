@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V104）：两日期四条六小时适配传播完成。Direct 适配在 3 月改善 5.98%，1 月恶化 121.61%；SGP4 两日仍为最低。保留原始初态，优先核验更高阶引力及同期气动证据。见 reports/SWARM_ORBIT_INITIAL_ADAPTATION_V104.md。
+
 > 最新（V103）：1 月同 TLE 五组六小时完成。Direct 密度相对物理冻结场改善 34.22%，轨道 RMS 增 1.96 m；历史校正使轨道 RMS 再增 0.30 m。SGP4 两日六小时最低。离线初态分解完成，正式门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V103.md。
 
 > 最新（V102）：2023-03-24 同一 TLE 初态五组六小时对照完成。Direct 的 RK45 六小时 RMS 最低（2205.89 m），SGP4 总体最低（1761.88 m）。Swarm 校正使 Direct 密度 RMSE 下降 41.75%，轨道 RMS 上升 10.56 m。正式门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V102.md。

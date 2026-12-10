@@ -1,0 +1,33 @@
+[
+  {
+    "date": "2023-03-24",
+    "mass_status": "NOT_AVAILABLE",
+    "actual_thrust": "UNKNOWN",
+    "reason": "No qualified local March24 SC_ADYN; March21\u201323 not substituted"
+  },
+  {
+    "date": "2023-01-04",
+    "mass_status": "PARTIAL_OBSERVED_0601",
+    "path": "data/raw/swarm_physical_force_readiness_v1/extracted/SW_OPER_SC_ADYN_1B_20230104T000000_20230104T235959_0601_MDR_SC_DYN.cdf",
+    "sha256": "b07c7b523fcd5118d7edf6d329a5ccf17dfe9209376415d77ad78eb4127593b4",
+    "latest_past_matching": true,
+    "age_min_s": 0.243195312,
+    "age_max_s": 0.243210938,
+    "matched_points": 361,
+    "mass_range_kg": [
+      400.717,
+      400.808
+    ],
+    "force_fraction_from_mass_only": [
+      -0.0020159278257918523,
+      -0.001789292692847999
+    ],
+    "nonzero_on_time_rows": 49,
+    "nonzero_nominal_force_rows": 0,
+    "thrust_evidence_rows": 21600,
+    "thrust_statistics_scope": "1Hz product rows within six-hour UTC window",
+    "actual_thrust": "UNKNOWN; nominal f_thr and dt_thr alone do not identify calibrated net force",
+    "actual_Cd_and_area": "UNKNOWN",
+    "range_is_uncertainty": false
+  }
+]

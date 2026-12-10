@@ -1,0 +1,97 @@
+{
+  "initial": [
+    -5881051.057498219,
+    3143939.6741453386,
+    -1549018.8406810767,
+    -1679.8903591503806,
+    498.4223276671531,
+    7426.834474566523
+  ],
+  "initial_sha256": "870fb11de57fc26b4146d64e97ea132b069b17a73f21d57e7f0fa39d4cb988b0",
+  "raw_initial_sha256": "576930717fbe03a4e3f281d326d335bb17fb32fbe3c9122eaa1586c91b81c5e2",
+  "tle_sha256": "3b450eb62bb1cca9628a8ebdfe16d2ef26dff770dc8d3156d6e0d2d9a21fc8f7",
+  "t0": "2023-01-04T06:59:52",
+  "delta_state_SI": [
+    -81.25781283155084,
+    54.10542269051075,
+    -331.7615333776921,
+    -0.3036695124067137,
+    0.10567663484687273,
+    -0.2265671744107749
+  ],
+  "status": "BOUNDED_UPDATE_LIMIT",
+  "integrals": [
+    {
+      "label": "exact_H6_position_fit",
+      "seconds": [
+        -5400,
+        -1800
+      ],
+      "elapsed_s": 102.38231183588505,
+      "nfev": 1466
+    },
+    {
+      "label": "exact_H6_position_fit",
+      "seconds": [
+        -5400,
+        -1800
+      ],
+      "elapsed_s": 103.24857395887375,
+      "nfev": 1466
+    },
+    {
+      "label": "exact_H6_position_fit",
+      "seconds": [
+        -5400,
+        -1800
+      ],
+      "elapsed_s": 104.6775648072362,
+      "nfev": 1466
+    },
+    {
+      "label": "same_start_direct_holdout",
+      "seconds": [
+        -1800,
+        0
+      ],
+      "elapsed_s": 52.48772482201457,
+      "nfev": 746
+    },
+    {
+      "label": "adapted_holdout",
+      "seconds": [
+        -1800,
+        0
+      ],
+      "elapsed_s": 52.67440376803279,
+      "nfev": 746
+    },
+    {
+      "label": "holdout_start_TLE_state_control",
+      "seconds": [
+        -1800,
+        0
+      ],
+      "elapsed_s": 54.00902920216322,
+      "nfev": 746
+    }
+  ],
+  "fit_history_max_utc": "2023-01-04T06:29:52.000",
+  "held_out_max_utc": "2023-01-04T06:59:52.000",
+  "fit_RMS_m": [
+    277.0693136363848,
+    29.960328853995115
+  ],
+  "holdout_RMS_m": [
+    508.8290067444093,
+    185.22025342791173,
+    75.1735255539202
+  ],
+  "holdout_velocity_RMS_m_s": [
+    0.41663669572385276,
+    0.23353469390865947,
+    0.09263357105378488
+  ],
+  "preparation_wall_s": 469.8290342129767,
+  "contains_future_labels": false
+}

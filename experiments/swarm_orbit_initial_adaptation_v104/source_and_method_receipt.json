@@ -1,0 +1,98 @@
+{
+  "role": "Identity summary of sources and actual frozen controls",
+  "SHA256": {
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "scripts/run_swarm_orbit_initial_adaptation_v104.py": "cbffb4ef40ee72036897c069196259618f487a14196c18f78e585ba240357733",
+    "src/orbit/historical_initial_adaptation.py": "aa943287a5828a9bdb75b935060b36045e046438b63af23fe818530bd4700f8a"
+  },
+  "dates": {
+    "2023-03-24": {
+      "window_UTC": [
+        "2023-03-24T06:59:52",
+        "2023-03-24T12:59:52"
+      ],
+      "source_version": 102,
+      "historical_freeze_SHA256": "843404711102352b54f1a8573d1bd4ec95dfbd39893bb0814eb74ce6aed685cc",
+      "TLE_SHA256": "3bd6b2f0c0bf037732009fa33d8a250d29a21a342008bfed9b161c1b95b87d8b",
+      "SP3_SHA256": "d9dbb515ea99c2ec5db9ea8989e8b4c263790b049e923c47804edccc9ed54a83",
+      "SP3_role": "evaluation only",
+      "GFZ_SHA256": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+      "frozen_origin_driver": {
+        "f107_previous_day": 151.0,
+        "f107a_centered81": 158.67654320987657,
+        "ap": [
+          73.0,
+          94.0,
+          207.0,
+          154.0,
+          132.0,
+          38.625,
+          15.75
+        ],
+        "provenance": "GFZ / HINDCAST / 66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4"
+      },
+      "Direct_prediction_SHA256": "6c3965aec8f4b2806c51da33d69909d823204f477e7e0d47c824bb6f55a31efc",
+      "Direct_prepared_SHA256": "b34140bbfa4786443824e1edecbd805bc0d3c5eec6dc6a997a2da1b20703d3ad"
+    },
+    "2023-01-04": {
+      "window_UTC": [
+        "2023-01-04T06:59:52",
+        "2023-01-04T12:59:52"
+      ],
+      "source_version": 103,
+      "historical_freeze_SHA256": "e43f811055b9852d35d39d61805c0fdeecdb822a83f60714b82d9848fb33cd95",
+      "TLE_SHA256": "3b450eb62bb1cca9628a8ebdfe16d2ef26dff770dc8d3156d6e0d2d9a21fc8f7",
+      "SP3_SHA256": "52e9b1d540c09511dc814bf8ad2957d71cef4a55f3c079f446533e683b48205e",
+      "SP3_role": "evaluation only",
+      "GFZ_SHA256": "5b5619c12238dc55e3a62d5b5f6caf7aa88489ca15ea431187725f160caf4543",
+      "frozen_origin_driver": {
+        "f107_previous_day": 148.5,
+        "f107a_centered81": 162.34567901234567,
+        "ap": [
+          19.0,
+          32.0,
+          39.0,
+          27.0,
+          12.0,
+          5.875,
+          8.5
+        ],
+        "provenance": "GFZ / HINDCAST / 5b5619c12238dc55e3a62d5b5f6caf7aa88489ca15ea431187725f160caf4543"
+      },
+      "Direct_prediction_SHA256": "00ca470a2f7c2da2ccec28d413ed112e752da87bf97512cc0108aaa9228fa97a",
+      "Direct_prepared_SHA256": "fd9e3bf3bc543cb26ec3e67e5c24d1fe5767af41fd096e65a107fc7c198e794e"
+    }
+  },
+  "integrator": "RK45 Tight",
+  "duration_seconds": 21600,
+  "output_step_seconds": 60,
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15.0
+  },
+  "aero": {
+    "mass_kg": 400,
+    "Cd": 2.2,
+    "area_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "labels": [
+    "SGP4_PSEUDO_OBSERVATIONS",
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_COORDINATE_MAPPING",
+    "EXTERNAL_DATUM_UNVERIFIED",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "AVAILABILITY_UNVERIFIED",
+    "END_TO_END_SPEEDUP_NOT_YET_MEASURED"
+  ]
+}

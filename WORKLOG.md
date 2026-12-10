@@ -1782,3 +1782,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 .venv310 CPU；运行 `scripts/run_swarm_ai_density_orbit_v103.py prepare/B/C/D/E`、`scripts/prepare_swarm_ai_fields_v103.py C/D`、`scripts/analyze_swarm_ai_density_orbit_v103.py`（均 python -Bu）和三项定向测试。A 复用 V98，B–E 各一次六小时 RK45，全部 8,666 RHS、361历元。720历史点复算校正量 0.9934046244395989，未来720密度共同样本有效。A–E六小时 RMS 673.87 / 1499.91 / 1514.97 / 1516.93 / 1517.23 m。CPU传播663.78–674.34 s，无GPU/TIE新运行。
 
 四种已有初态情景的有符号分解完成。3月校正位移在 SP3 初态抵消旧沿轨误差，在 TLE 初态同向叠加；1月两种初态均叠加。报告 reports/SWARM_AI_DENSITY_ORBIT_V103.md 及公司摘要。正式门禁和历史记录保持，停止本轮。
+
+## 2026-12-10 V104 TLE 历史短弧适配
+
+- 目标与执行。使用固定 −90 至 −30 分钟历史 SGP4 伪观测拟合六维初态，−30 分钟至 t0 留出，两日期各新增 B1/D1 各一次 RK45 六小时传播。保留首条命令导入错误日志，修正前尚未计算。独立评分仅在轨迹完成后执行。
+- 环境与命令。项目 .venv310 CPU。使用 `python -Bu scripts/run_swarm_orbit_initial_adaptation_v104.py DATE prepare|B1|D1`，及独立 `audit_swarm_orbit_forces_v104.py`、`analyze_swarm_orbit_initial_adaptation_v104.py`。完整参数见 experiments/swarm_orbit_initial_adaptation_v104/README.md。V104 定向 unittest 3 项通过。
+- 实测。3 月 D0→D1 六小时 RMS 2205.89→2073.99 m，1 月 1516.93→3361.70 m。有效 RHS 34664/34664；单次适配与传播共 1067.73–1078.29 s。离线气动、质量和遗漏力预算见 results/swarm_orbit_initial_adaptation_v104/force_budget.csv。正式门禁保持。
+- 结论与下一步。短弧拟合改善历史相容性，未来收益反转。保留 SGP4 与 TLE 瞬时初态，下一次经授权的实验优先选择高阶静态重力单因素对照。报告 reports/SWARM_ORBIT_INITIAL_ADAPTATION_V104.md。
