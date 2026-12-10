@@ -1,0 +1,41 @@
+{
+  "passed": false,
+  "single_max_difference_m": {
+    "E0": 8.23489988719089e-06,
+    "E1": 8.399754999517244e-06,
+    "E1R": 8.2256024621574e-06,
+    "E3": 8.234194508075995e-06
+  },
+  "pairs": {
+    "E0-E1": {
+      "response_m": 0.06009726500337624,
+      "difference_m": 4.1402814199503654e-07,
+      "pass_gate": true
+    },
+    "E0-E1R": {
+      "response_m": 0.060098413047173185,
+      "difference_m": 2.3100742613547412e-08,
+      "pass_gate": true
+    },
+    "E0-E3": {
+      "response_m": 0.05841377757448479,
+      "difference_m": 2.5076627764545864e-09,
+      "pass_gate": true
+    },
+    "E1-E1R": {
+      "response_m": 1.1657495283033037e-06,
+      "difference_m": 4.370376930687568e-07,
+      "pass_gate": false
+    },
+    "E1-E3": {
+      "response_m": 0.0016947840814148924,
+      "difference_m": 4.136815471700696e-07,
+      "pass_gate": true
+    },
+    "E1R-E3": {
+      "response_m": 0.00169590171829826,
+      "difference_m": 2.3431602167727657e-08,
+      "pass_gate": true
+    }
+  }
+}

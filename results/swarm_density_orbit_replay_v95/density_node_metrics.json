@@ -1,0 +1,14 @@
+{
+  "scope": "720 DNSAPOD nodes in requested six-hour window",
+  "E1R_vs_DNSAPOD": {
+    "n": 720,
+    "MAE": 1.647237930419291e-13,
+    "RMSE": 1.9718382673853365e-13,
+    "relative_RMS": 0.0925374211013732,
+    "relative_P95": 0.19022211750868573,
+    "bias": 2.4696147594415405e-14,
+    "log_RMS": 0.09062878210178811,
+    "max_abs": 4.724648564657838e-13
+  },
+  "E3_at_DNSAPOD_nodes": "zero residual by construction; not an independent accuracy test"
+}

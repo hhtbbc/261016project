@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（2026-12-10，V95）：V95 已建立 DNSAPOD 沿轨回放与 NRLMSISE-00 同轨回放，722 条观测节点有效，四组各完成 RK45/DOP853 600 秒预检。E1–E1R 微米级配对敏感性为 37.49%，超过冻结 1% 门槛，六小时未启动。短窗 E3 较 E1R 轨道 RMS 增 0.01846%，不可外推。见 reports/SWARM_OBSERVED_DENSITY_RK45_REPLAY_V95.md。
+
 > 最新（2026-12-04，V94-GPU-R2）：V94-GPU-R2 已实现 Direct 十步正式续推入口。两套 CPU 模拟各 10 步，未来物理毒化结果逐元素一致，104 项测试通过。实际 GPU forward、观测读取和轨道传播均为零，正式锁未签发。第三日期仍等待授权 RTX 4090D。参见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94_GPU_R2.md。
 
 > 最新（2026-12-04，V94-GPU-R1）：V94-GPU-R1 复核：容器 CUDA 设备仍为 0，无已授权 4090D 通道。作者预处理、前缀及十个目标小时 CPU 输入毒化通过，4 项测试通过。正式推理、校正及 B–F 未启动，正式一次性锁未签发。见 reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V94_GPU_R1.md。
