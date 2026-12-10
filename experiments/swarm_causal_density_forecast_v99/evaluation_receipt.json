@@ -1,0 +1,82 @@
+{
+  "2023-03-24": {
+    "eval_density_byte_reads": [
+      {
+        "first_record": 840,
+        "exclusive_end_record": 1024,
+        "byte_offset": 19825,
+        "bytes": 1472
+      },
+      {
+        "first_record": 1024,
+        "exclusive_end_record": 1560,
+        "byte_offset": 29513,
+        "bytes": 4288
+      }
+    ],
+    "valid_labels": 720,
+    "unique_common_full_window": 0,
+    "match_reasons": {
+      "recent": {
+        "SPATIAL_SUPPORT": 543,
+        "OK": 177,
+        "OUTSIDE_HISTORY": 2
+      },
+      "previous": {
+        "OUTSIDE_HISTORY": 63,
+        "SPATIAL_SUPPORT": 659
+      }
+    },
+    "RK45": "BLOCKED_INCOMPLETE_SPATIAL_OR_POSITIVE_SUPPORT",
+    "full_probe_coverage": {
+      "Persistence": false,
+      "TwoFrameLinear": false,
+      "LogLinear": false
+    },
+    "nonpositive_or_nonfinite_after_supported_match": {
+      "Persistence": 0,
+      "TwoFrameLinear": 0,
+      "LogLinear": 0
+    }
+  },
+  "2023-01-04": {
+    "eval_density_byte_reads": [
+      {
+        "first_record": 840,
+        "exclusive_end_record": 1024,
+        "byte_offset": 19825,
+        "bytes": 1472
+      },
+      {
+        "first_record": 1024,
+        "exclusive_end_record": 1560,
+        "byte_offset": 29513,
+        "bytes": 4288
+      }
+    ],
+    "valid_labels": 720,
+    "unique_common_full_window": 0,
+    "match_reasons": {
+      "recent": {
+        "OK": 177,
+        "SPATIAL_SUPPORT": 543,
+        "OUTSIDE_HISTORY": 2
+      },
+      "previous": {
+        "OUTSIDE_HISTORY": 64,
+        "SPATIAL_SUPPORT": 658
+      }
+    },
+    "RK45": "BLOCKED_INCOMPLETE_SPATIAL_OR_POSITIVE_SUPPORT",
+    "full_probe_coverage": {
+      "Persistence": false,
+      "TwoFrameLinear": false,
+      "LogLinear": false
+    },
+    "nonpositive_or_nonfinite_after_supported_match": {
+      "Persistence": 0,
+      "TwoFrameLinear": 0,
+      "LogLinear": 0
+    }
+  }
+}

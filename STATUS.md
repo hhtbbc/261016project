@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V99）：两日期完成时间因果密度冻结和独立评分。空间匹配 Persistence 六小时覆盖约 24.5%，两点外推共同样本为零，RK45 阻塞。纯时间诊断 Persistence 两日六小时相对 RMS 最低，业务可用性未核实。见 reports/SWARM_CAUSAL_DENSITY_FORECAST_V99.md。
+
 > 最新（2026-12-10，V98）：同一历史 TLE 初态下完成两日期各三组六小时传播，SGP4 两日六小时 RMS 最低。Swarm 回放相对 NRLMSISE-00 的 RK45 RMS 在 3 月改善 2.34 m、1 月恶化 11.75 m。回放为事后诊断，正式门禁保持。见 reports/SWARM_RK45_VS_SGP4_COMPARISON_V98.md。
 
 > 最新（2026-12-10，V97）：V97 离线复算 V96 两日期轨迹及 722 个共同 SP3 状态。密度交换的近圆轨道线性响应复现实际六小时沿轨差：1 月 −29.50 对 −29.40 m，3 月 −6.65 对 −6.65 m。首小时抵消共同偏差，后段同向叠加；真实气动及遗漏力对绝对误差的贡献仍不可识别。无新增传播。报告 reports/SWARM_ORBIT_ERROR_ATTRIBUTION_V97.md。

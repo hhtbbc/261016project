@@ -1754,3 +1754,9 @@ V97 离线复算 V96 两日期轨迹及 722 个共同 SP3 状态。密度交换�
 .venv310 CPU 环境，执行 `python -Bu scripts/run_swarm_sgp4_rk45_comparison_v98.py DATE`（2023-03-24、2023-01-04 各一次）、`python -Bu scripts/analyze_swarm_sgp4_rk45_comparison_v98.py`、`python -Bm unittest discover -s tests -p test_swarm_sgp4_rk45_comparison_v98.py`。两项测试通过。两日六条迹线均覆盖 361 个 SP3 精确历元，三组同日初态逐元素一致。RK45 每组 8,666 次 RHS，571.62–606.60 s。两日 SGP4 六小时 RMS 分别为 1,761.88 和 673.87 m，均低于两组 RK45；Swarm 回放相比经验密度 RK45 在 3 月改善 2.34 m、1 月恶化 11.75 m。
 
 TLE 历史发布时间未核实。C 使用起点后的观测，保留回放标签与全部正式门禁。轻量指标和图见 results/swarm_sgp4_rk45_comparison_v98/，本地大轨迹与日志保留于对应 data/raw 目录。报告 reports/SWARM_RK45_VS_SGP4_COMPARISON_V98.md。下一轮优先比较因果密度基线，不自动启动。
+
+## 2026-12-10 V99 Swarm-A 时间因果密度预测
+
+使用 .venv310 CPU，依次执行 `python -Bu scripts/run_swarm_causal_density_forecast_v99.py`、`python -Bu scripts/analyze_swarm_causal_density_forecast_v99.py`、`python -Bu scripts/diagnose_swarm_temporal_density_v99.py freeze` 和 `python -Bu scripts/diagnose_swarm_temporal_density_v99.py evaluate`。两日期仅以 360 个 t0 前密度点生成预测，封存 SHA 后独立评分；四项定向测试通过。两日首小时 Persistence 空间覆盖分别为 113/120、114/120；六小时 177/720、176/720。第二圈空间不支持两点外推。未新运行 RK45，V98 A/B/Oracle 只读作参考。探索性纯时间诊断两日六小时 Persistence 相对 RMS 分别 17.97%、44.21%，低于两个同口径趋势基线。
+
+DNSAPOD 产品延迟约 21 天，起点实际可用性未核实。正式门禁不变。报告 reports/SWARM_CAUSAL_DENSITY_FORECAST_V99.md。后续建议冻结当时可用驱动并验收三维场覆盖，再开展传播；本轮停止。

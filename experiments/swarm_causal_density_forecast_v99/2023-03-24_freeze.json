@@ -1,0 +1,44 @@
+{
+  "date": "2023-03-24",
+  "cutoff": "2023-03-24T06:59:52.000",
+  "CDF": "data/raw/fourcastden_swarm_observation_v1/extracted/SW_OPER_DNSAPOD_2__20230324T000000_20230324T235930_0301.cdf",
+  "expected_CDF_SHA256": "0cd8b0487fec7108b9f17947141db8416e2ddcd46ea5f975d712aceff74f3244",
+  "full_CDF_hash_phase": "evaluation only",
+  "history_index_bounds": [
+    480,
+    840
+  ],
+  "history_first_utc": "2023-03-24T04:00:00",
+  "history_last_utc": "2023-03-24T06:59:30",
+  "history_valid": 360,
+  "historical_density_byte_reads": [
+    {
+      "first_record": 480,
+      "exclusive_end_record": 840,
+      "byte_offset": 16945,
+      "bytes": 2880
+    }
+  ],
+  "history_density_SHA256": "6c1f14da95e434b777a15c10336034051ca5f26c2a33a205af1da55eaf30dd29",
+  "history_metadata_SHA256": "540bd9e493d272de8f1dcdb4f2ea98ec7113bdf6212e5e329abd55539ff2a173",
+  "prediction_SHA256": "627b2640ece19dd7292a28e82d6de6bdee6ef91e45893449970572195e72383e",
+  "predictor_SHA256": "c41f7c8a83ba1089f0d6be72948404b0b4712bec434bea625fb5b54a8b1d6913",
+  "initial_SHA256": "4acdc395c31b8c0a5301b9c0216dc2dd5f542e074a163b5749d525d48bb3bda5",
+  "TLE_SHA256": "3bd6b2f0c0bf037732009fa33d8a250d29a21a342008bfed9b161c1b95b87d8b",
+  "period_s": 5625.629609038784,
+  "limits": [
+    5.0,
+    30.0,
+    15000.0,
+    1.0
+  ],
+  "initial_position_verified": true,
+  "samples": 722,
+  "full_probe_coverage": {
+    "Persistence": false,
+    "TwoFrameLinear": false,
+    "LogLinear": false
+  },
+  "query_elapsed_s": 0.1053108498454094,
+  "generation_elapsed_s": 0.17965983971953392
+}
