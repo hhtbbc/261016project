@@ -1,0 +1,81 @@
+{
+  "labels": [
+    "ALONG_TRACK_OBSERVATION_REPLAY",
+    "HINDCAST",
+    "PROVISIONAL",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "PROVISIONAL_EPHEMERIS"
+  ],
+  "duration_s": 21600,
+  "output_step_s": 60,
+  "methods": [
+    "E3",
+    "E1R",
+    "E1"
+  ],
+  "replication_methods": [
+    "E3",
+    "E1R"
+  ],
+  "primary_date": "2023-03-24",
+  "replication_date": "2023-01-04",
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15.0
+  },
+  "DOP853": {
+    "rtol": 2.5e-13,
+    "atol": [
+      1e-06,
+      1e-06,
+      1e-06,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "max_step": 15.0
+  },
+  "aero": {
+    "mass_kg": 400,
+    "Cd": 2.2,
+    "area_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "V95": {
+    "primary": {
+      "E1R-E3": {
+        "response_m": 0.00169590171829826,
+        "difference_m": 2.3431602167727657e-08,
+        "pass_gate": true
+      },
+      "E1-E3": {
+        "response_m": 0.0016947840814148924,
+        "difference_m": 4.136815471700696e-07,
+        "pass_gate": true
+      }
+    },
+    "secondary": {
+      "response_m": 1.1657495283033037e-06,
+      "difference_m": 4.370376930687568e-07,
+      "pass_gate": false,
+      "status": "SECONDARY_NUMERICALLY_UNRESOLVED",
+      "relative_percent": 37.48984515608989
+    },
+    "original_V95_overall_pass": false,
+    "short_arcs_reused": true,
+    "numerical_pair_fraction": 0.01,
+    "single_max_m": 0.02,
+    "second_date_scope": "same-method conditional replication; March numerical evidence is not date-specific to January"
+  },
+  "V95_gate_SHA256": "0436868d8f45be4285f83471166bf731029cb67a52e78a9e4e9129cadf806481",
+  "E0": "V95 600 s only; no six-hour E0 exists; not rerun"
+}

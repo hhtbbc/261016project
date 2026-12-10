@@ -1,0 +1,24 @@
+{
+  "epoch": "2023-03-24T06:59:52.000",
+  "sp3": "data/raw/swarm_coordinate_orbit_readiness_v1/extracted/SW_OPER_SP3ACOM_2__20230323T235942_20230324T235942_0203.sp3",
+  "sp3_sha256": "d9dbb515ea99c2ec5db9ea8989e8b4c263790b049e923c47804edccc9ed54a83",
+  "hdr_sha256": "a93a8aa5ae0b4de71af88bba9c71a1bc681209786ea23ad13719f7d078d593e0",
+  "CDF": "data/raw/fourcastden_swarm_observation_v1/extracted/SW_OPER_DNSAPOD_2__20230324T000000_20230324T235930_0301.cdf",
+  "CDF_sha256": "0cd8b0487fec7108b9f17947141db8416e2ddcd46ea5f975d712aceff74f3244",
+  "driver": "configs/nrlmsis2023_gfz_frozen.json",
+  "driver_sha256": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+  "nodes": "data/raw/swarm_density_orbit_replay_v95/density_nodes.npz",
+  "nodes_SHA256": "6465b7306f4abc3b5a2164d5a770719e658d3beafce2ac74c735c2fdf5e7989d",
+  "records": 722,
+  "valid_records": 722,
+  "output_epochs": 361,
+  "common_initial_vector": [
+    141790.95410286207,
+    331165.3666655563,
+    -6836878.400726332,
+    -4280.883940632164,
+    6297.279522036901,
+    216.51458248030394
+  ],
+  "initial_SHA256": "3234bdfc977b7f497346cca2de6b7d2d6756d42c0cc957cba053186801e94a3e"
+}

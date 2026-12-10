@@ -1,0 +1,24 @@
+{
+  "epoch": "2023-01-04T06:59:52.000",
+  "sp3": "data/raw/swarm_coordinate_orbit_readiness_v1/extracted/SW_OPER_SP3ACOM_2__20230103T235942_20230104T235942_0203.sp3",
+  "sp3_sha256": "52e9b1d540c09511dc814bf8ad2957d71cef4a55f3c079f446533e683b48205e",
+  "hdr_sha256": "853d7a73e1a3c3026ff327597e972f49877f670277cbe79398caf6275e6ca5ed",
+  "CDF": "data/raw/fourcastden_swarm_observation_v1/extracted/SW_OPER_DNSAPOD_2__20230104T000000_20230104T235930_0301.cdf",
+  "CDF_sha256": "c816c8c57dc954c025a85257510d52c8c279104cdbda554ddad6779f38cd4049",
+  "driver": "experiments/end_to_end_orbit_prediction_v91/msis_driver_frozen.json",
+  "driver_sha256": "5b5619c12238dc55e3a62d5b5f6caf7aa88489ca15ea431187725f160caf4543",
+  "nodes": "data/raw/swarm_density_orbit_replay_v96/2023-01-04/density_nodes.npz",
+  "nodes_SHA256": "7f0c7774c7a1f5ee9387294b63d8ff4392857828f61e93585e8339924ac2f964",
+  "records": 722,
+  "valid_records": 722,
+  "output_epochs": 361,
+  "common_initial_vector": [
+    -5881424.994842662,
+    3143991.8843474123,
+    -1547686.2956264704,
+    -1678.4770551314577,
+    497.797101598233,
+    7427.091219907161
+  ],
+  "initial_SHA256": "f33b763cc6c65aca9d19e485bed40fb20245d9023013171c1731a5a3d65105a2"
+}

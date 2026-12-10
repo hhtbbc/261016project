@@ -1736,3 +1736,9 @@ V94-GPU-R2 已实现 Direct 十步正式续推入口。两套 CPU 模拟各 10 �
 V95 已建立 DNSAPOD 沿轨回放与 NRLMSISE-00 同轨回放，722 条观测节点有效，四组各完成 RK45/DOP853 600 秒预检。E1–E1R 微米级配对敏感性为 37.49%，超过冻结 1% 门槛，六小时未启动。短窗 E3 较 E1R 轨道 RMS 增 0.01846%，不可外推。见 reports/SWARM_OBSERVED_DENSITY_RK45_REPLAY_V95.md。
 
 执行 `python -Bu scripts/run_swarm_density_orbit_replay_v95.py`、`python -Bu scripts/analyze_swarm_density_orbit_replay_v95.py` 和 `python -B tests/test_swarm_density_orbit_replay_v95.py`。6 项测试及八条短轨独立复核通过，短弧和输出诊断合计 232.24 s、峰值 RSS 159.83 MiB。保留失败锁，不重试，未启动 GPU 或 TIE-GCM。
+
+## 2026-12-10 V96 Swarm 密度回放六小时验证
+
+V96 完成 3 月 24 日 E1/E1R/E3 与 1 月 4 日 E1R/E3 五条六小时 RK45，另完成 3 月 24 日两条 DOP853。E3 相比 E1R 的六小时 RMS 分别增 3.68% 和 89.93%，两日首小时有改善。V95 次要未分辨记录保留，正式门禁保持。见 reports/SWARM_OBSERVED_DENSITY_RK45_REPLAY_V96.md。
+
+使用 .venv310，执行 `python -Bu scripts/run_swarm_density_orbit_replay_v96.py --long-dop853`、`python -Bu scripts/analyze_swarm_density_orbit_replay_v96.py` 和 `python -B tests/test_swarm_density_orbit_replay_v96.py`。主运行 6,001.24 s、峰值 RSS 157.47 MiB，独立复核七条轨迹和 21 行累计指标，五项测试通过。3 月配对 RK45/DOP853 敏感性 5.04 µm，保留锁和本地原始日志。
