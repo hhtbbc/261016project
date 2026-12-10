@@ -1,0 +1,11 @@
+parameter,value,unit,source,evidence,can_use_as_real_parameter
+V96 mass,400,kg,experiments/swarm_density_orbit_replay_v96/experiment_config.json,SYNTHETIC,NO
+V96 Cd,2.2,1,experiments/swarm_density_orbit_replay_v96/experiment_config.json,SYNTHETIC,NO
+V96 area,1,m2,experiments/swarm_density_orbit_replay_v96/experiment_config.json,SYNTHETIC,NO
+V96 zero ITRS neutral wind,0,m/s,experiments/swarm_density_orbit_replay_v96/experiment_config.json,ASSUMPTION,NO
+Swarm-A launch mass,473,kg,docs/ORBIT_DATA_SOURCES.md,ESA_LAUNCH_ONLY,NO
+Swarm-A January m_SC,400.712–400.815,kg,reports/SWARM_PHYSICAL_FORCE_READINESS_V1.md,SC_ADYN_0601_PARTIAL,NO_FORMAL
+Swarm-A March in-window mass,NOT_VERIFIED,kg,reports/END_TO_END_OBSERVATION_CORRECTED_ORBIT_PREDICTION_V92.md,NO_ADMITTED_VALUE,NO
+Swarm-A effective frontal area,NOT_VERIFIED,m2,reports/SWARM_PHYSICAL_FORCE_READINESS_V1.md,SC_ADYN_SECTION_VECTORS_NOT_CERTIFIED_EFFECTIVE_AREA,NO
+Swarm-A attitude,NOT_VERIFIED,quaternion,reports/SWARM_PHYSICAL_FORCE_READINESS_V1.md,STRAATT_0601_FRAME_AND_FLAGS_PENDING,NO_FORMAL
+Swarm-A Cd,NOT_VERIFIED,1,reports/SWARM_PHYSICAL_FORCE_READINESS_V1.md,GSI_AND_AREA_CONVENTION_REQUIRED,NO

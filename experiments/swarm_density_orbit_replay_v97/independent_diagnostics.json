@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "dates": [
+    "2023-01-04",
+    "2023-03-24"
+  ],
+  "native_reference_nodes": 722,
+  "equations": "piecewise linear impulse checks; exact vector MSE identity; fixed-state Hill approximation",
+  "cases": [
+    {
+      "date": "2023-01-04",
+      "mean_angular_rate_rad_s": 0.0011153603745632599,
+      "relative_speed_min_m_s": 7592.454408191255,
+      "relative_speed_max_m_s": 7627.982897975626,
+      "direct_vs_E1R_density_relative_RMS": 0.002217767671243889,
+      "direct_vs_E1R_density_relative_max": 0.0364257655078106,
+      "common_state_mean_drag_E1R_m_s2": 2.501199585135154e-07,
+      "common_state_mean_drag_E3_m_s2": 2.1106402066804455e-07,
+      "direct_SP3_MSIS_control_hill_A_end_m": -29.519650140853912,
+      "mean_delta_drag_norm_m_s2": 3.946142140365954e-08,
+      "max_delta_drag_norm_m_s2": 1.322439403167747e-07,
+      "hill_A_RMSE_remaining_m": 0.028775177874997726,
+      "actual_A_pair_RMS_m": 14.122546746574198,
+      "leading_GR_mean_acc_norm_m_s2": 1.655575698528904e-08,
+      "hypothetical_wind_max_relative_drag_delta": {
+        "-100": 0.02651541732335838,
+        "100": 0.026168468347190332
+      },
+      "SP3_trajectory_is_fixed": true,
+      "new_nonlinear_propagations": 0,
+      "assets_SHA256": {
+        "data/raw/swarm_coordinate_orbit_readiness_v1/extracted/SW_OPER_SP3ACOM_2__20230103T235942_20230104T235942_0203.sp3": "52e9b1d540c09511dc814bf8ad2957d71cef4a55f3c079f446533e683b48205e",
+        "data/raw/swarm_coordinate_orbit_readiness_v1/extracted/SW_OPER_SP3ACOM_2__20230103T235942_20230104T235942_0203.HDR": "853d7a73e1a3c3026ff327597e972f49877f670277cbe79398caf6275e6ca5ed",
+        "data/raw/swarm_density_orbit_replay_v96/2023-01-04/density_nodes.npz": "7f0c7774c7a1f5ee9387294b63d8ff4392857828f61e93585e8339924ac2f964",
+        "experiments/end_to_end_orbit_prediction_v91/msis_driver_frozen.json": "5b5619c12238dc55e3a62d5b5f6caf7aa88489ca15ea431187725f160caf4543",
+        "data/raw/swarm_density_orbit_replay_v96/2023-01-04/full_E1R.npz": "548c8f8a77de95af31f29c56f6e3bb4c67af460759cc351175f711320d6679a8",
+        "data/raw/swarm_density_orbit_replay_v96/2023-01-04/full_E3.npz": "29b4cb98a4b7940ce6719b7aa9f970ef54f407ddad0c33f2d2708702f69fe070"
+      }
+    },
+    {
+      "date": "2023-03-24",
+      "mean_angular_rate_rad_s": 0.001116569645799457,
+      "relative_speed_min_m_s": 7594.578801104793,
+      "relative_speed_max_m_s": 7630.410794344906,
+      "direct_vs_E1R_density_relative_RMS": 0.006347573358854583,
+      "direct_vs_E1R_density_relative_max": 0.09192935892483722,
+      "common_state_mean_drag_E1R_m_s2": 3.793163967014064e-07,
+      "common_state_mean_drag_E3_m_s2": 3.7551862068494344e-07,
+      "direct_SP3_MSIS_control_hill_A_end_m": -6.765413597213599,
+      "mean_delta_drag_norm_m_s2": 2.626568968878573e-08,
+      "max_delta_drag_norm_m_s2": 7.43851062471962e-08,
+      "hill_A_RMSE_remaining_m": 0.0033132425287613256,
+      "actual_A_pair_RMS_m": 2.677043063474631,
+      "leading_GR_mean_acc_norm_m_s2": 1.659141713636258e-08,
+      "hypothetical_wind_max_relative_drag_delta": {
+        "-100": 0.026507951788924844,
+        "100": 0.026161196886155147
+      },
+      "SP3_trajectory_is_fixed": true,
+      "new_nonlinear_propagations": 0,
+      "assets_SHA256": {
+        "data/raw/swarm_coordinate_orbit_readiness_v1/extracted/SW_OPER_SP3ACOM_2__20230323T235942_20230324T235942_0203.sp3": "d9dbb515ea99c2ec5db9ea8989e8b4c263790b049e923c47804edccc9ed54a83",
+        "data/raw/swarm_coordinate_orbit_readiness_v1/extracted/SW_OPER_SP3ACOM_2__20230323T235942_20230324T235942_0203.HDR": "a93a8aa5ae0b4de71af88bba9c71a1bc681209786ea23ad13719f7d078d593e0",
+        "data/raw/swarm_density_orbit_replay_v95/density_nodes.npz": "6465b7306f4abc3b5a2164d5a770719e658d3beafce2ac74c735c2fdf5e7989d",
+        "configs/nrlmsis2023_gfz_frozen.json": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+        "data/raw/swarm_density_orbit_replay_v96/2023-03-24/full_E1R.npz": "78c7bb9d33ccbc2c6c4ffde86ca4ccc10efeb0438b6c3ea040b6a68736b85292",
+        "data/raw/swarm_density_orbit_replay_v96/2023-03-24/full_E3.npz": "0b2f93ceea68f68e0d118a28b47e4749313193c71a1a968fbf7f0af59b931cd1"
+      }
+    }
+  ],
+  "wall_s": 20.90263855457306,
+  "new_nonlinear_propagations": 0
+}

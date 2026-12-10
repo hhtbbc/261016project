@@ -1742,3 +1742,9 @@ V95 已建立 DNSAPOD 沿轨回放与 NRLMSISE-00 同轨回放，722 条观测�
 V96 完成 3 月 24 日 E1/E1R/E3 与 1 月 4 日 E1R/E3 五条六小时 RK45，另完成 3 月 24 日两条 DOP853。E3 相比 E1R 的六小时 RMS 分别增 3.68% 和 89.93%，两日首小时有改善。V95 次要未分辨记录保留，正式门禁保持。见 reports/SWARM_OBSERVED_DENSITY_RK45_REPLAY_V96.md。
 
 使用 .venv310，执行 `python -Bu scripts/run_swarm_density_orbit_replay_v96.py --long-dop853`、`python -Bu scripts/analyze_swarm_density_orbit_replay_v96.py` 和 `python -B tests/test_swarm_density_orbit_replay_v96.py`。主运行 6,001.24 s、峰值 RSS 157.47 MiB，独立复核七条轨迹和 21 行累计指标，五项测试通过。3 月配对 RK45/DOP853 敏感性 5.04 µm，保留锁和本地原始日志。
+
+## 2026-12-10 V97 Swarm 轨道误差归因
+
+V97 离线复算 V96 两日期轨迹及 722 个共同 SP3 状态。密度交换的近圆轨道线性响应复现实际六小时沿轨差：1 月 −29.50 对 −29.40 m，3 月 −6.65 对 −6.65 m。首小时抵消共同偏差，后段同向叠加；真实气动及遗漏力对绝对误差的贡献仍不可识别。无新增传播。报告 reports/SWARM_ORBIT_ERROR_ATTRIBUTION_V97.md。
+
+运行 `python -Bu scripts/analyze_swarm_density_orbit_replay_v97.py` 和 `python -B tests/test_swarm_density_orbit_replay_v97.py`。离线约 20.9 s、四项解析测试通过。固定 SP3 阻力差、RAC、分段强迫、k_B 扫描及误差预算入库。保护 V95/V96 的数值门槛、执行锁和历史结果。

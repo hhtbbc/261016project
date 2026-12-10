@@ -1,0 +1,11 @@
+factor,V96_treatment,evidence,quantity,interpretation,priority
+Density source,sole deliberate E1R/E3 input factor,V97 fixed SP3 density exchange,paired acceleration norm mean 3.95e-8 January and 2.63e-8 March m/s2,causal contrast within frozen experiment only,reference
+Gas-surface interaction Cd A mass attitude,synthetic parameters,reports/SWARM_PHYSICAL_FORCE_READINESS_V1.md,CdA/m nominal .0055 m2/kg,unknown true combined coefficient and coupling with DNSAPOD inversion,P0
+Neutral wind,zero ITRS,V97 fixed-SP3 along-relative-flow stress,±100 m/s hypothetical changes drag norm up to 2.65%,not an observed wind or orbit error bound,P1
+EGM2008 gravity,40x40 static,reports/GRAVITY_THIRD_BODY_ORBIT_COMPARISON.md,20-to-40 maximum 33.089 m on different case,not a bound for omitted degree above 40 or target-arc uncertainty,P0
+Sun Moon,ERFA Newtonian differential,reports/THIRD_BODY_GRAVITY_VALIDATION.md,static-scale historical order 1e-7 to 1e-6 m/s2,already modeled with provisional ephemeris,P1
+Thrust,omitted,reports/SWARM_PHYSICAL_FORCE_READINESS_V1.md,NOT_VERIFIED,nominal zero field does not identify actual acceleration,P0
+Solid Earth and ocean tides,omitted,docs/ORBIT_MISSING_FORCE_BUDGET.md,simplified solid tide historical median 2.92e-7 m/s2,illustrative magnitude only; ocean tides and target-arc position error unquantified,P1
+Solar radiation pressure,omitted,docs/ORBIT_MISSING_FORCE_BUDGET.md,illustrative historical upper-case maximum 4.58e-8 m/s2,requires attitude optical parameters and shadow; no physical uncertainty bound,P2
+Earth monopole GR,omitted,V97 fixed SP3 evaluation,mean 1.66e-8 m/s2 both dates,acceleration scale only; full relativistic effects and position impact not estimated,P2
+SP3 DNSAPOD reference lineage,common uncertain comparator,reports/SWARM_OBSERVED_DENSITY_RK45_REPLAY_V96.md,NOT_IDENTIFIED,common processing can contaminate absolute orbit and density scoring,P0
