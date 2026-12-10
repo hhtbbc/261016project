@@ -1,0 +1,80 @@
+{
+  "t0_utc": "2023-03-22T18:00:02.000",
+  "end_utc": "2023-03-23T00:00:02.000",
+  "tle_epoch": "2023-03-22T08:28:06.328",
+  "tle_archive_id": 306694,
+  "tle_sha256": "c2beeac6f81a44f54a4b6947c478760829f1c7195d2724e7a9b717fca4b2547d",
+  "archive_sha256": "e1d5d6d456fa3a0e60ef904318d57711f1aa59e57f9d14ba5ce9c9a553c01fca",
+  "cross_archive_sha256": "7b3c07e5ea95e44f9521f73246d01d741e9f9ac1657cb6d400fd12fd7acfcc0e",
+  "TEME_si": [
+    -3380006.927177693,
+    4518131.936898714,
+    3854430.694843062,
+    2241.562232373631,
+    -3708.990795353397,
+    6291.440404218289
+  ],
+  "initial": [
+    -3347868.4673960004,
+    4535751.987999506,
+    3861778.0408402225,
+    2236.3417082568635,
+    -3720.3698307108134,
+    6286.577803257853
+  ],
+  "initial_sha256": "8f8d12564a31a191178f4036ec71e60b43a6610dee8054c5916f08579a0cfdbe",
+  "references": [
+    {
+      "path": "data/raw/orbits/swarm_a/extracted/SW_OPER_SP3ACOM_2__20230321T235942_20230322T235942_0203.sp3",
+      "sha256": "a886cf14d243f1b6f47923f36a320f51ee28e1bdf18abd8915cd740249b9a280",
+      "version": "d",
+      "frame": "IGS20",
+      "native_time_system": "GPS",
+      "satellite_id": "L47",
+      "epochs": 8640,
+      "hdr_time_difference_s": 0.0,
+      "hdr_quality_indicator": "000",
+      "hdr_creation_date": "UTC=2026-08-25T09:10:23",
+      "formal_accuracy_exponents": [
+        "0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"
+      ],
+      "maneuver_flag_available": false
+    },
+    {
+      "path": "data/raw/orbits/swarm_a/extracted/SW_OPER_SP3ACOM_2__20230322T235942_20230323T235942_0203.sp3",
+      "sha256": "debee0430cb0bca2f5f4b905960bdc22a876d2e0dd4cf42c2adc32aa1bb6ee13",
+      "version": "d",
+      "frame": "IGS20",
+      "native_time_system": "GPS",
+      "satellite_id": "L47",
+      "epochs": 8640,
+      "hdr_time_difference_s": 0.0,
+      "hdr_quality_indicator": "000",
+      "hdr_creation_date": "UTC=2026-08-25T09:10:23",
+      "formal_accuracy_exponents": [
+        "0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"
+      ],
+      "maneuver_flag_available": false
+    }
+  ],
+  "probe_count": 2161,
+  "driver": {
+    "f107_previous_day": 151.6,
+    "f107a_centered81": 159.9641975308642,
+    "ap": [
+      15.0,
+      18.0,
+      15.0,
+      9.0,
+      18.0,
+      11.375,
+      11.125
+    ],
+    "provenance": "GFZ / HINDCAST / 66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4"
+  },
+  "driver_sha256": "66b9242f9e2f356f134c4152b839e2b46b0e72f9860a44872b9e138ef8ba56c4",
+  "availability": "AVAILABILITY_UNVERIFIED",
+  "A_wall_s": 0.17718259617686272,
+  "A_core_s": 0.00032065436244010925,
+  "A_track_sha256": "14eb418699d5db45545fe6ee84eb42633b33bc821b69529ded732fc93a6c5ecf"
+}

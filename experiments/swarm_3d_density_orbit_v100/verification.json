@@ -1,0 +1,58 @@
+{
+  "A": {
+    "rhs": 0,
+    "snapshot_queries": 0,
+    "trajectory_sha256": "14eb418699d5db45545fe6ee84eb42633b33bc821b69529ded732fc93a6c5ecf",
+    "RMS_scalar_check": true
+  },
+  "B": {
+    "rhs": 8666,
+    "snapshot_queries": 0,
+    "min_rho": null,
+    "max_rho": null,
+    "min_top_margin_m": null,
+    "isolated_frozen_msis_benchmark": {
+      "n": 217,
+      "mean_s": 0.0010790919996626366,
+      "p95_s": 0.001394638419151306
+    },
+    "trajectory_sha256": "571e0ae24c98b0e0b63170d10ff948f23174254777f8570e41a61e36fada2a04",
+    "RMS_scalar_check": true
+  },
+  "C": {
+    "rhs": 8666,
+    "snapshot_queries": 9027,
+    "min_rho": 6.123200164969646e-13,
+    "max_rho": 2.155162859539179e-12,
+    "min_top_margin_m": 137641.5364670782,
+    "trajectory_sha256": "8c3d2594adb6907380d05b87e9744eeedd9a7a74c52d499e72c6431c435f79f7",
+    "RMS_scalar_check": true
+  },
+  "D": {
+    "rhs": 8666,
+    "snapshot_queries": 9027,
+    "min_rho": 4.611935146023168e-13,
+    "max_rho": 2.146260045070062e-12,
+    "min_top_margin_m": 137343.23217541206,
+    "trajectory_sha256": "522cae41000bbee98a01e0a2e20178c7ba70aa3cd7699b37b8395679beaa04d9",
+    "RMS_scalar_check": true
+  },
+  "E": {
+    "rhs": 8666,
+    "snapshot_queries": 9027,
+    "min_rho": 5.857762007154108e-13,
+    "max_rho": 2.0711673980556292e-12,
+    "min_top_margin_m": 132910.58591721876,
+    "trajectory_sha256": "4822b7d6f8e13fd5a9f1f77f607e7aedad7d17edc5433454553ecbb10c46aba2",
+    "RMS_scalar_check": true
+  },
+  "F": {
+    "rhs": 8666,
+    "snapshot_queries": 9027,
+    "min_rho": 6.721011197756682e-13,
+    "max_rho": 2.0567668645079003e-12,
+    "min_top_margin_m": 132253.8150429621,
+    "trajectory_sha256": "723a9f7ba2ef93fefd3b8ce065dc0e817cebf9408b2242bc6f2dc1524bf5e2da",
+    "RMS_scalar_check": true
+  }
+}

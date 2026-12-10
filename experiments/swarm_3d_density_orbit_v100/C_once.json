@@ -1,0 +1,19 @@
+{
+  "no_retry": true,
+  "assets": [
+    {
+      "path": "experiments/tiegcm2023_s7_continuous_v1/secondary_012.nc",
+      "record": 11,
+      "time": "2023-03-22T18:00:00",
+      "historical_whole_file_sha256": "8a22e553d49580f66591e311c9c6eb7522f19f5e19ddfc07365bc2950bf30dbf",
+      "slice_sha256": {
+        "ZG": "087f4510b7bcc079e4578141a637dfdf063d3a90c545f0434368b0dd0427dbf5",
+        "DEN": "2b2bbbce8b20a76cca743037ef74746afc547637f89339e0f6987accd3470f0f"
+      }
+    }
+  ],
+  "mapping": "A_WGS84_AS_NATIVE_ZG",
+  "trend_limit_factor": null,
+  "t0": "2023-03-22T18:00:02",
+  "status": "ENGINEERING_EXPLORATION / CONDITIONAL_HINDCAST / EXTERNAL_DATUM_UNVERIFIED"
+}

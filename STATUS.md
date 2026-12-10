@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V100）：2023-03-22 同一 TLE 初态六组六小时完成。S7 三维 Persistence 六小时 RMS 611.84 m，低于冻结 NRLMSISE-00 的 629.26 m 和 SGP4 的 709.39 m；SGP4 前一、三小时领先。四组三维查询 36,108/36,108 有效，正式门禁保持。见 reports/SWARM_3D_DENSITY_ORBIT_V100.md。
+
 > 最新（V99）：两日期完成时间因果密度冻结和独立评分。空间匹配 Persistence 六小时覆盖约 24.5%，两点外推共同样本为零，RK45 阻塞。纯时间诊断 Persistence 两日六小时相对 RMS 最低，业务可用性未核实。见 reports/SWARM_CAUSAL_DENSITY_FORECAST_V99.md。
 
 > 最新（2026-12-10，V98）：同一历史 TLE 初态下完成两日期各三组六小时传播，SGP4 两日六小时 RMS 最低。Swarm 回放相对 NRLMSISE-00 的 RK45 RMS 在 3 月改善 2.34 m、1 月恶化 11.75 m。回放为事后诊断，正式门禁保持。见 reports/SWARM_RK45_VS_SGP4_COMPARISON_V98.md。

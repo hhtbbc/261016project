@@ -1760,3 +1760,9 @@ TLE 历史发布时间未核实。C 使用起点后的观测，保留回放标�
 使用 .venv310 CPU，依次执行 `python -Bu scripts/run_swarm_causal_density_forecast_v99.py`、`python -Bu scripts/analyze_swarm_causal_density_forecast_v99.py`、`python -Bu scripts/diagnose_swarm_temporal_density_v99.py freeze` 和 `python -Bu scripts/diagnose_swarm_temporal_density_v99.py evaluate`。两日期仅以 360 个 t0 前密度点生成预测，封存 SHA 后独立评分；四项定向测试通过。两日首小时 Persistence 空间覆盖分别为 113/120、114/120；六小时 177/720、176/720。第二圈空间不支持两点外推。未新运行 RK45，V98 A/B/Oracle 只读作参考。探索性纯时间诊断两日六小时 Persistence 相对 RMS 分别 17.97%、44.21%，低于两个同口径趋势基线。
 
 DNSAPOD 产品延迟约 21 天，起点实际可用性未核实。正式门禁不变。报告 reports/SWARM_CAUSAL_DENSITY_FORECAST_V99.md。后续建议冻结当时可用驱动并验收三维场覆盖，再开展传播；本轮停止。
+
+## 2026-12-10 V100 三维冻结密度 RK45
+
+.venv310 CPU，执行 `python -Bu scripts/run_swarm_3d_density_orbit_v100.py baseline`、`python -Bu scripts/run_swarm_3d_density_snapshot_v100.py METHOD`（C/D/E/F 各一次）、`python -Bu scripts/analyze_swarm_3d_density_orbit_v100.py` 及定向 unittest，四项通过。2023-03-22 18:00:02 UTC 两基线、四三维情景完成 21,600 秒。四组三维 2,161/2,161 参考探针有效，实际含诊断查询 36,108/36,108 有效。局部 120 秒 RK45/DOP853 位置最大差 2.913 µm。六小时 RMS 为 A 709.39、B 629.26、C 611.84、D 611.10、E 610.43、F 614.24 m。RK45 654.5–666.4 s，SGP4 0.177 s。
+
+预测只使用获准单帧或两历史帧，未使用未来密度或启动 TIE-GCM，正式 ZG 与真实气动门禁保持。完整结果见 reports/SWARM_3D_DENSITY_ORBIT_V100.md。停止本轮。
