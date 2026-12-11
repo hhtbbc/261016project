@@ -41,3 +41,5 @@ V108 实际状态。M4 增加最新 FAST GPSxNAV/MOD 原件接收、独立 ZIP/H
 V109 输入准入进展。官方 NOAA Kp→ap 查表和 IERS EOP 诊断覆盖已证实，尚未形成因果驱动或共同 t0。两次 TIME_ERROR，FAST/TLE 同步接收未执行。FAST 框架与参考点、最终 SP3 等门禁保持，M2/M5 未升级。详见 reports/SWARM_OPERATIONAL_ORBIT_V109.md。
 
 V110 修复业务驱动接收上界与完整预报桶的判定，完成可移植授时预检和 NOAA 45 日载荷交叉核验。真实授时和 FAST 产品、空间天气及 EOP 准入仍待外部证据，M2/M5 无升级。详见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。
+
+V111 修复 Chrony 产品实用格式及接收事务。软件和已有归档检查通过，真实可信接收待授权授时主机，FAST、天气、EOP 和最终 SP3 门禁保留，M2/M5 未升级。见 reports/SWARM_OPERATIONAL_ORBIT_V111.md。

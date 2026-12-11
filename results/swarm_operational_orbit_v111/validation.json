@@ -1,0 +1,64 @@
+{
+  "test_count": 31,
+  "passed": true,
+  "wall_s": 4.326594278216362,
+  "peak_rss_kib": 241516,
+  "rhs": 0,
+  "existing_v108_fast_verified": {
+    "GPSxNAV": {
+      "native_pv_epochs": 28561,
+      "native_start_utc": "2026-12-10T19:28:21.000",
+      "native_end_utc": "2026-12-11T03:24:21.000",
+      "frame_label": "ITRF",
+      "reference_point": null,
+      "units": [
+        "km",
+        "dm/s"
+      ],
+      "members": [
+        {
+          "name": "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.sp3",
+          "bytes": 4399740,
+          "crc32": "1a09adaa",
+          "sha256": "31a92bf5ee45af568e5aaa19fa7ecdd645ce71df7e66ace83b45a2681ea91891"
+        },
+        {
+          "name": "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.HDR",
+          "bytes": 15292,
+          "crc32": "51f9114d",
+          "sha256": "3f7e152e18dab0192c21d8bb0015d0dc10419edb3dbc778c7dd32eedc3a72ee4"
+        }
+      ],
+      "archive_sha256": "8de267c78d2211046cdf247eac9ec4364096c122bf970f4d88b0141287e76d05"
+    },
+    "FAST_MOD": {
+      "native_pv_epochs": 28561,
+      "native_start_utc": "2026-12-10T19:28:21.000",
+      "native_end_utc": "2026-12-11T03:24:21.000",
+      "frame_label": "IGS08",
+      "reference_point": null,
+      "units": [
+        "km",
+        "dm/s"
+      ],
+      "members": [
+        {
+          "name": "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.sp3",
+          "bytes": 6942186,
+          "crc32": "580974d6",
+          "sha256": "d5ee51311a46beb76626af96a695120603bebe3bd39c2f3bcbd6e5888c49dd85"
+        },
+        {
+          "name": "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.HDR",
+          "bytes": 15480,
+          "crc32": "c70062f5",
+          "sha256": "0dd6084e9cb651466fe08361085155bc17d9967aebf9235532f406cfff9091ca"
+        }
+      ],
+      "archive_sha256": "0bb679db0ce171e1af6ebeda0bd941833c46291bfabc0e6ac0882c534bd50dfb"
+    }
+  },
+  "archived_data_only": true,
+  "real_chrony_pass": false,
+  "network_transactions": 0
+}

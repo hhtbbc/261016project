@@ -1,0 +1,49 @@
+{
+  "status": "BLOCKED",
+  "t0": null,
+  "OPERATIONAL_CAUSAL": false,
+  "CONDITIONAL_HINDCAST_executed": false,
+  "PROVISIONAL_ORBIT_COMPARISON_executed": false,
+  "propagations": 0,
+  "rhs": 0,
+  "gates": {
+    "01_FAST_receipt": [
+      "WAITING_FOR_AUTHORIZED_HOST",
+      "Clock parser and receipt code tested; no live approved host or reception."
+    ],
+    "02_TLE_receipt": [
+      "WAITING_FOR_AUTHORIZED_HOST",
+      "No live approved host and accepted real-time TLE intake."
+    ],
+    "03_frame_and_reference_point": [
+      "BLOCKED",
+      "GPSxNAV realization, both reference points and product-specific IGS08 bridge unverified."
+    ],
+    "04_common_6D_state": [
+      "BLOCKED",
+      "No product-level frame/reference point bridge or trusted EOP release/receive proof."
+    ],
+    "05_weather": [
+      "BLOCKED",
+      "Tightened cutoff and complete bucket validation, no accepted operational records or complete official timeline."
+    ],
+    "06_dynamics": [
+      "PASS_PROTOCOL_ONLY",
+      "V108 settings unchanged."
+    ],
+    "07_SP3_reference": [
+      "AWAITING_FINAL_SP3",
+      "December 11 not in current catalogue."
+    ],
+    "08_freeze": [
+      "BLOCKED",
+      "No common origin or authorized input freeze."
+    ]
+  },
+  "inherited_gate_sha256": "e0625798b9f617c8540e34de1231523a74fdddd8708d3aa5a44a5084b476e204",
+  "minimum_origin_margin_s": 60,
+  "staged_evaluation_authorized": false,
+  "clock_gate": "WAITING_FOR_AUTHORIZED_HOST",
+  "trusted_receptions": 0,
+  "official_propagations": 0
+}

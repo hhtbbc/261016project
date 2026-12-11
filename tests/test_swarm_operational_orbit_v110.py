@@ -81,7 +81,7 @@ class CausalityTests(unittest.TestCase):
 class ClockPreflightTests(unittest.TestCase):
     def test_bound_and_refusal(self):
         sources = "^,*,192.0.2.1,1,6,377,4,0,0,0\n"
-        tracking = f"C0000201,2,{T0.timestamp()-15},-0.001,0,0.001,1,0,0.2,0.02,0.003,64,Normal\n"
+        tracking = f"C0000201,192.0.2.1,2,{T0.timestamp()-15},-0.001,0,0.001,1,0,0.2,0.02,0.003,64,Normal\n"
         after = {"kernel_adjtimex_state": 0, "utc": T0.isoformat()}
         bounded = assess(tracking, sources, sources, after, after, ["192.0.2.1"], 120, 0.1)
         self.assertAlmostEqual(bounded["clock_uncertainty_s"], .014)

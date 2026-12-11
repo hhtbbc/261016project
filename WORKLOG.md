@@ -1833,3 +1833,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 实际：当前主机未通过预检，FAST/TLE 未下载。NOAA 两种 45 天载荷逐日一致，EOP 状态标记复核，ESA SP3 目录仅查尾页。未冻结 t0，无轨道传播，RHS 0。
 - 验证：.venv310、单线程 CPU，python -B -m unittest discover -s tests 筛选 test_swarm_operational*；结果和资源见 experiments/swarm_operational_orbit_v110/verification.json。
 - 后续：需要已授权、具有可信 UTC 参考源的主机；详细阻塞见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。
+
+## 2026-12-11：V111 授时成功路径与接收事务
+
+- 修复真实 14 列 tracking 及 10 列 sources，增加事务授时与完整性收据和主机运行手册。
+- 主机身份与 V110 相同，无授时接入授权，未重复无效预检或请求新输入，t0 未冻结。
+- .venv310 单线程，python -B -m unittest discover -s tests 筛选 test_swarm_operational*，31 项通过。V108 两份已有 FAST P/V 离线复核通过，含验证约 4.33 秒。传播与 RHS 均为 0。
+- 下一步由授权主机提供可信源和预算，参见 docs/TRUSTED_INTAKE_V111_RUNBOOK.md。

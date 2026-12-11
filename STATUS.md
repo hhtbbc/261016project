@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V111）：修复 Chrony 真实 CSV 格式，交付逐件可信接收事务与手册，31 项通过。现为 WAITING_FOR_AUTHORIZED_HOST，无可信接收、t0 或传播。见 reports/SWARM_OPERATIONAL_ORBIT_V111.md。
+
 > 最新（V110）：加入只读授时预检及接收上界、完整预报桶门禁；NOAA 45 天文本与 JSON 逐日一致。时钟、FAST 六维、因果天气、EOP 正式准入及最终 SP3 仍阻塞。无 t0 和正式传播。见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。
 
 > 最新（V109）：24 个 NOAA Kp 预报桶已完成官方 ap 换算；IERS EOP 数值覆盖诊断区间。UTC、FAST 产品坐标与参考点、完整因果天气及最终 SP3 未闭合。未冻结 t0，B0–B3 传播 0 次。见 reports/SWARM_OPERATIONAL_ORBIT_V109.md。
