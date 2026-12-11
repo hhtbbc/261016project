@@ -43,3 +43,5 @@ V109 输入准入进展。官方 NOAA Kp→ap 查表和 IERS EOP 诊断覆盖已
 V110 修复业务驱动接收上界与完整预报桶的判定，完成可移植授时预检和 NOAA 45 日载荷交叉核验。真实授时和 FAST 产品、空间天气及 EOP 准入仍待外部证据，M2/M5 无升级。详见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。
 
 V111 修复 Chrony 产品实用格式及接收事务。软件和已有归档检查通过，真实可信接收待授权授时主机，FAST、天气、EOP 和最终 SP3 门禁保留，M2/M5 未升级。见 reports/SWARM_OPERATIONAL_ORBIT_V111.md。
+
+V112 主线调整。路线 A 优先使用真实历史资料开展同窗、同初态轨道传播对照，随后再开展密度与 AI 增量实验。V112 采用 2026-06-21 条件窗口，FAST 组的六维证据缺口各自保留。路线 B 的正式前瞻验证为 PAUSED_PENDING_EXTERNAL_EVIDENCE，原门禁与历史成果保留。见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。

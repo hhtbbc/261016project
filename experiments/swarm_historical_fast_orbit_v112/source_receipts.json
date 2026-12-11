@@ -1,0 +1,283 @@
+{
+  "Fobs.json": {
+    "url": "https://kp.gfz.de/app/json/?start=2026-05-10T00%3A00%3A00Z&end=2026-08-02T23%3A59%3A59Z&index=Fobs",
+    "request_start_UTC": "2026-12-11T07:50:30.290493+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:31.792875+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/app/json/?start=2026-05-10T00%3A00%3A00Z&end=2026-08-02T23%3A59%3A59Z&index=Fobs",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:20 GMT"
+      ],
+      [
+        "Content-Length",
+        "2541"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "551cf83378b01e412b918499c50704860ca62f2387db333cc812e2c114111719",
+    "bytes": 2541,
+    "file": "Fobs.json",
+    "elapsed_s": 1.502384953200817
+  },
+  "ap.json": {
+    "url": "https://kp.gfz.de/app/json/?start=2026-06-16T00%3A00%3A00Z&end=2026-06-23T23%3A59%3A59Z&index=ap&status=def",
+    "request_start_UTC": "2026-12-11T07:50:30.288785+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:31.790863+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/app/json/?start=2026-06-16T00%3A00%3A00Z&end=2026-06-23T23%3A59%3A59Z&index=ap&status=def",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:20 GMT"
+      ],
+      [
+        "Content-Length",
+        "2204"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "c7dcead4c4af1b1c360d38831ee016a6603e03b9760d64f6a6df417daf403833",
+    "bytes": 2204,
+    "file": "ap.json",
+    "elapsed_s": 1.5020751133561134
+  },
+  "Ap.json": {
+    "url": "https://kp.gfz.de/app/json/?start=2026-06-19T00%3A00%3A00Z&end=2026-06-23T23%3A59%3A59Z&index=Ap&status=def",
+    "request_start_UTC": "2026-12-11T07:50:30.291520+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:31.788844+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/app/json/?start=2026-06-19T00%3A00%3A00Z&end=2026-06-23T23%3A59%3A59Z&index=Ap&status=def",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:20 GMT"
+      ],
+      [
+        "Content-Length",
+        "254"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "751dc4150a298b7b9fc1f1ee5afcbdae9b58463f84fa71f5c090f8a89046365c",
+    "bytes": 254,
+    "file": "Ap.json",
+    "elapsed_s": 1.4973378367722034
+  },
+  "tle_eth.json": {
+    "url": "https://satdb.ethz.ch/api/satellitedata/?norad-id=39452&start-datetime=20260616T0433&end-datetime=20260619T0433&without-frequency-data=True",
+    "request_start_UTC": "2026-12-11T07:50:30.292348+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:31.320405+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://satdb.ethz.ch/api/satellitedata/?norad-id=39452&start-datetime=20260616T0433&end-datetime=20260619T0433&without-frequency-data=True",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:20 GMT"
+      ],
+      [
+        "Content-Length",
+        "42"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "0275e5323da6fca5a40c4e3b64f9bcb36ea3b76883040c28ba2328afd817a58a",
+    "bytes": 42,
+    "file": "tle_eth.json",
+    "elapsed_s": 1.0280722938477993
+  },
+  "tle_satchecker.json": {
+    "url": "https://satchecker.cps.iau.org/tools/get-tle-data/?id=39452&id_type=catalog&start_date_jd=2461207.6896064817&end_date_jd=2461210.6896064817",
+    "request_start_UTC": "2026-12-11T07:50:30.293501+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:31.627460+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://satchecker.cps.iau.org/tools/get-tle-data/?id=39452&id_type=catalog&start_date_jd=2461207.6896064817&end_date_jd=2461210.6896064817",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:21 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "70"
+      ]
+    ],
+    "sha256": "9115d07c25065f5037f3728c4e369c483f12e885cb37b3123c1ae4e0dfe3ba60",
+    "bytes": 70,
+    "file": "tle_satchecker.json",
+    "elapsed_s": 1.3339778408408165
+  },
+  "SW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FGPSxNAV%2FSat_A%2FSW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP",
+    "request_start_UTC": "2026-12-11T07:50:30.295150+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:33.944456+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FGPSxNAV%2FSat_A%2FSW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:21 GMT"
+      ],
+      [
+        "Content-Disposition",
+        "attachment; filename=\"SW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP\""
+      ],
+      [
+        "Content-Length",
+        "4221514"
+      ],
+      [
+        "Content-Type",
+        "application/zip"
+      ]
+    ],
+    "sha256": "b314e286c70785c2bf5a856d8394bbfb870582dadd70f296d09ad5578ab60a78",
+    "bytes": 4221514,
+    "file": "SW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP",
+    "elapsed_s": 3.6493477299809456
+  },
+  "SW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FMODx_SC%2FSat_A%2FSW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP",
+    "request_start_UTC": "2026-12-11T07:50:31.320654+00:00",
+    "received_complete_UTC": "2026-12-11T07:51:35.411780+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FMODx_SC%2FSat_A%2FSW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:21 GMT"
+      ],
+      [
+        "Content-Disposition",
+        "attachment; filename=\"SW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP\""
+      ],
+      [
+        "Content-Length",
+        "6652135"
+      ],
+      [
+        "Content-Type",
+        "application/zip"
+      ]
+    ],
+    "sha256": "7c5a6eaf0c00964539b98941bbda753b9df1419475468262a52033279ee365b3",
+    "bytes": 6652135,
+    "file": "SW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP",
+    "elapsed_s": 64.09115971624851
+  },
+  "SW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A%2FSW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP",
+    "request_start_UTC": "2026-12-11T07:50:31.627751+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:33.153002+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A%2FSW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:21 GMT"
+      ],
+      [
+        "Content-Disposition",
+        "attachment; filename=\"SW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP\""
+      ],
+      [
+        "Content-Length",
+        "440129"
+      ],
+      [
+        "Content-Type",
+        "application/zip"
+      ]
+    ],
+    "sha256": "caa484d7ca5396900d3e8e707730b0136e6cdfb826b8122fa255578911c5d9f6",
+    "bytes": 440129,
+    "file": "SW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP",
+    "elapsed_s": 1.5252965539693832
+  },
+  "SW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSC_xDYN%2FSat_A%2FSW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+    "request_start_UTC": "2026-12-11T07:50:31.789107+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:34.982961+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSC_xDYN%2FSat_A%2FSW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:22 GMT"
+      ],
+      [
+        "Content-Disposition",
+        "attachment; filename=\"SW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP\""
+      ],
+      [
+        "Content-Length",
+        "3642605"
+      ],
+      [
+        "Content-Type",
+        "application/zip"
+      ]
+    ],
+    "sha256": "bab0cd2cd1cc8553e20dd73378ab78f6a7ac83082c48dd40b19f7caedcd99bd6",
+    "bytes": 3642605,
+    "file": "SW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+    "elapsed_s": 3.1938876435160637
+  },
+  "SW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSTRxATT%2FSat_A%2FSW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+    "request_start_UTC": "2026-12-11T07:50:31.791079+00:00",
+    "received_complete_UTC": "2026-12-11T07:51:00.001419+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSTRxATT%2FSat_A%2FSW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:22 GMT"
+      ],
+      [
+        "Content-Disposition",
+        "attachment; filename=\"SW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP\""
+      ],
+      [
+        "Content-Length",
+        "2759323"
+      ],
+      [
+        "Content-Type",
+        "application/zip"
+      ]
+    ],
+    "sha256": "037b059a24066b25d228706f33e6260578805cb8ddb1df29ab8af0885db5e562",
+    "bytes": 2759323,
+    "file": "SW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+    "elapsed_s": 28.21037533134222
+  },
+  "raw_header_receipt_SHA256": "a0de90baec25ba26e19be5954045ca231cb1734d8d01417c553fb20491ceee69"
+}

@@ -1,0 +1,55 @@
+{
+  "tle_remaining_eth.json": {
+    "url": "https://satdb.ethz.ch/api/satellitedata/?norad-id=39452&start-datetime=20260619T0433&end-datetime=20260623T0435&before=3&without-frequency-data=True",
+    "request_start_UTC": "2026-12-11T07:50:53.907446+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:54.631249+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://satdb.ethz.ch/api/satellitedata/?norad-id=39452&start-datetime=20260619T0433&end-datetime=20260623T0435&before=3&without-frequency-data=True",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:44 GMT"
+      ],
+      [
+        "Content-Length",
+        "42"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "0275e5323da6fca5a40c4e3b64f9bcb36ea3b76883040c28ba2328afd817a58a",
+    "bytes": 42,
+    "file": "tle_remaining_eth.json",
+    "elapsed_s": 0.7238079123198986
+  },
+  "tle_remaining_satchecker.json": {
+    "url": "https://satchecker.cps.iau.org/tools/get-tle-data/?id=39452&id_type=catalog&start_date_jd=2461210.6896064817&end_date_jd=2461214.6909953705",
+    "request_start_UTC": "2026-12-11T07:50:53.908933+00:00",
+    "received_complete_UTC": "2026-12-11T07:50:54.787216+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://satchecker.cps.iau.org/tools/get-tle-data/?id=39452&id_type=catalog&start_date_jd=2461210.6896064817&end_date_jd=2461214.6909953705",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 07:49:44 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1355"
+      ]
+    ],
+    "sha256": "d7fddbb842d3deed3391533ac18c83a43d4c67027269825137343e6ca9268b5f",
+    "bytes": 1355,
+    "file": "tle_remaining_satchecker.json",
+    "elapsed_s": 0.8782954476773739
+  },
+  "raw_header_receipt_SHA256": "192617902d7ca50a85f9be44261bb3a2a25afe5946569279a9e613a7ae9fb359"
+}

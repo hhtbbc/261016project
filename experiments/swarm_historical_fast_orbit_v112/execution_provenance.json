@@ -1,0 +1,77 @@
+{
+  "config_sha256": "80854f69acef85d966d3b1612b2d7eeb57cfb87ce2ee33bd3b9caab0a091aeee",
+  "software_and_force_sha256": {
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "logs/20261020_frozen_time_data.json": "998f78cab6c83bb93d278f96e0cf865a7d032356b7596648742b6950ea193008",
+    "data/raw/swarm_high_degree_gravity_v105/gravity_high_degree.so": "0f054b1e624d8a965bcf429f25c3ad00c50f96603b4b219644ad768b681714d8",
+    "scripts/run_swarm_historical_fast_orbit_v112.py": "32a44e58315933ddecccf9373525ed39ffe3d74159cc621da64b9a61f93910de",
+    "scripts/run_swarm_density_orbit_replay_v95.py": "b093ee7458ccb4ecb9824e4487039895e8df876369f44eb02b1a4fdc1bebe0f1",
+    "scripts/run_swarm_initial_state_comparison_v106.py": "db73b8257cadfae002b77c59333d01f7c8def386ce92a126a7ebe0433c25690d"
+  },
+  "inputs_shared": {
+    "numpy": "1.25.0",
+    "scipy": "1.15.3",
+    "astropy": "6.1.7",
+    "pyerfa": "2.0.1.5",
+    "pymsis": "0.13.0",
+    "sgp4": "2.25"
+  },
+  "python": "3.10.19",
+  "auxiliary": {
+    "SC_ADYN": {
+      "sha256": "03a727a3422a2d006df097362a14343507ae4713accd1cc7df9afa75e82355b9",
+      "bytes": 3630397,
+      "members": [
+        {
+          "name": "SW_OPER_SC_ADYN_1B_20260621T000000_20260621T235959_0602_MDR_SC_DYN.cdf",
+          "crc32": "533b10a7"
+        },
+        {
+          "name": "SW_OPER_SC_ADYN_1B_20260621T000000_20260621T235959_0602.HDR",
+          "crc32": "4c8dcab2"
+        },
+        {
+          "name": "SW_OPER_REPA_DQC___20260625T002703_SC_ADYN_1B20260621T000000.EEF",
+          "crc32": "b5d9b714"
+        }
+      ],
+      "role": "available, not used by the fixed gas-drag model"
+    },
+    "STRAATT": {
+      "sha256": "f8d0877ae7d7520f08dd6a6355e9f8e7c2ad38f0c4863d17efd51d704109a0d4",
+      "bytes": 2751841,
+      "members": [
+        {
+          "name": "SW_OPER_STRAATT_1B_20260621T000000_20260621T235959_0602_MDR_SAT_AT.cdf",
+          "crc32": "08a68713"
+        },
+        {
+          "name": "SW_OPER_STRAATT_1B_20260621T000000_20260621T235959_0602.HDR",
+          "crc32": "b5d0a063"
+        },
+        {
+          "name": "SW_OPER_REPA_DQC___20260625T002346_STRAATT_1B20260621T000000.EEF",
+          "crc32": "0a058de9"
+        }
+      ],
+      "role": "available, not used by the fixed gas-drag model"
+    }
+  },
+  "eop_from_latest_native_state_through_prediction": {
+    "ut1_utc_s_min": 0.011536628731481481,
+    "ut1_utc_s_max": 0.011618800708333333,
+    "xp_arcsec_min": 0.1970307802083333,
+    "xp_arcsec_max": 0.1971941599537037,
+    "yp_arcsec_min": 0.39792501712962963,
+    "yp_arcsec_max": 0.39820892291666665,
+    "all_status_iers_b": true
+  },
+  "eop_window": [
+    "2026-06-21T04:07:21.000",
+    "2026-06-21T10:33:02.000"
+  ],
+  "selected_driver_source_url": "https://kp.gfz.de/en/data",
+  "selected_tle_api": "https://satchecker.cps.iau.org/tools/get-tle-data/",
+  "reference_frame_source": "https://lists.igs.org/pipermail/igsmail/2025/008630.html",
+  "formal_forward_route": "PAUSED_PENDING_EXTERNAL_EVIDENCE"
+}

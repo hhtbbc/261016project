@@ -1840,3 +1840,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 主机身份与 V110 相同，无授时接入授权，未重复无效预检或请求新输入，t0 未冻结。
 - .venv310 单线程，python -B -m unittest discover -s tests 筛选 test_swarm_operational*，31 项通过。V108 两份已有 FAST P/V 离线复核通过，含验证约 4.33 秒。传播与 RHS 均为 0。
 - 下一步由授权主机提供可信源和预算，参见 docs/TRUSTED_INTAKE_V111_RUNBOOK.md。
+
+## 2026-12-11：V112 Swarm-A 历史工程窗口
+
+- 按五候选最早合格规则冻结 2026-06-21 04:33:02 UTC，使用归档 TLE、definitive GFZ、冻结 IERS-B、同日 SP3COM。
+- 保留两个 FAST 产品的原件及 P/V 审计；框架和参考点门禁未闭合，B1/B2 未运行。B4 未运行。正式业务路线等待外部证据。
+- .venv310、单线程 CPU。按独立 prepare、B0、B3、analyze 入口执行，见 experiments/swarm_historical_fast_orbit_v112/README.md。
+- 两次六小时正式传播完成。RK45 六小时 RMS 684.50 m，SGP4 773.55 m；终点分别 1116.45 m 和 404.66 m。独立指标复算与三项定向测试通过，详见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。

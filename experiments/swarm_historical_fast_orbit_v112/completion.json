@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETE_B0_B3_ONLY",
+  "B0": "PASS",
+  "B1": "BLOCKED_FRAME_REFERENCE_POINT",
+  "B2": "BLOCKED_FRAME_REFERENCE_POINT",
+  "B3": "PASS",
+  "B4": "NOT_RUN",
+  "targeted_tests_passed": 3,
+  "new_full_propagations": 2,
+  "full_run_log_sha256": "d20ae03a462cb1a6b3b1f312d01be5d5c61936901f0303342b77aa70cde1ab07",
+  "rhs_density_audit": {
+    "count": 8666,
+    "minimum_kg_m3": 6.55010713637022e-13,
+    "maximum_kg_m3": 2.062672298588919e-12
+  },
+  "local_workflow_sum_s": 488.59411653503776,
+  "local_workflow_scope": "Sum of local freeze, both method processes, scoring and plots; excludes acquisition, startup outside method timers and diagnostics",
+  "figures": {
+    "horizon_rms.png": "fd46d41444934591dfe320285c8c45d9c5390489c27af827d82d5e88f90fcd2c",
+    "position_error.png": "0d51b99eed2ff609d7f5cb07b7b0a09ca4c618595bca557bee4849256530fbc7",
+    "rac_error.png": "28f345484d2ee50ba518645f03d704df1dbb9c2bc564f2e3599f8a1548074484",
+    "initial_error_growth.png": "0e8844636287bd0e59c7951698eade5439ccee49f2a5dc16d5442733928463ce",
+    "accuracy_cost.png": "4b2b386de85ec30c8665cca491ae37d42c4c83b18a4d92e6a7cc25e8de65c268"
+  }
+}

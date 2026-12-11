@@ -1,0 +1,305 @@
+{
+  "rule": "Chronological first day with catalog FAST pair, final SP3COM 0203 and auxiliaries; t0 from V107 latest mtime/native end proxy rounded to next minute plus 2 sec, no states read; reject dates on independent EOP, GFZ or TLE gates before scoring",
+  "windows": {
+    "20260619": {
+      "t0": "2026-06-19T04:33:02+00:00",
+      "assets": {
+        "GPSxNAV": {
+          "mtime": 1781843546,
+          "size": 4221514,
+          "name": "SW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP",
+          "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20260618T203121_20260619T040621_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "FAST_MOD": {
+          "mtime": 1781843549,
+          "size": 6652135,
+          "name": "SW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP",
+          "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20260618T203121_20260619T040620_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SP3COM": {
+          "mtime": 1784029655,
+          "size": 440129,
+          "name": "SW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP",
+          "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260618T235942_20260619T235942_0203.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SC_ADYN": {
+          "mtime": 1782174592,
+          "size": 3642605,
+          "name": "SW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/SC_xDYN/Sat_A/SW_OPER_SC_ADYN_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "STRAATT": {
+          "mtime": 1782174394,
+          "size": 2759323,
+          "name": "SW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/STRxATT/Sat_A/SW_OPER_STRAATT_1B_20260619T000000_20260619T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        }
+      }
+    },
+    "20260620": {
+      "t0": "2026-06-20T06:55:02+00:00",
+      "assets": {
+        "GPSxNAV": {
+          "mtime": 1781938447,
+          "size": 4937608,
+          "name": "SW_FAST_GPSANAV_1B_20260619T194421_20260620T043640_0602.ZIP",
+          "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20260619T194421_20260620T043640_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "FAST_MOD": {
+          "mtime": 1781938454,
+          "size": 7781403,
+          "name": "SW_FAST_MODA_SC_1B_20260619T194421_20260620T043640_0602.ZIP",
+          "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20260619T194421_20260620T043640_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SP3COM": {
+          "mtime": 1784029656,
+          "size": 440034,
+          "name": "SW_OPER_SP3ACOM_2__20260619T235942_20260620T235942_0203.ZIP",
+          "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260619T235942_20260620T235942_0203.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SC_ADYN": {
+          "mtime": 1782260792,
+          "size": 3650455,
+          "name": "SW_OPER_SC_ADYN_1B_20260620T000000_20260620T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/SC_xDYN/Sat_A/SW_OPER_SC_ADYN_1B_20260620T000000_20260620T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "STRAATT": {
+          "mtime": 1782260592,
+          "size": 2752742,
+          "name": "SW_OPER_STRAATT_1B_20260620T000000_20260620T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/STRxATT/Sat_A/SW_OPER_STRAATT_1B_20260620T000000_20260620T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        }
+      }
+    },
+    "20260621": {
+      "t0": "2026-06-21T04:33:02+00:00",
+      "assets": {
+        "GPSxNAV": {
+          "mtime": 1782016332,
+          "size": 4230754,
+          "name": "SW_FAST_GPSANAV_1B_20260620T203121_20260621T040721_0602.ZIP",
+          "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20260620T203121_20260621T040721_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "FAST_MOD": {
+          "mtime": 1782016345,
+          "size": 6666958,
+          "name": "SW_FAST_MODA_SC_1B_20260620T203121_20260621T040721_0602.ZIP",
+          "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20260620T203121_20260621T040721_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SP3COM": {
+          "mtime": 1784029658,
+          "size": 439918,
+          "name": "SW_OPER_SP3ACOM_2__20260620T235942_20260621T235942_0203.ZIP",
+          "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260620T235942_20260621T235942_0203.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SC_ADYN": {
+          "mtime": 1782347373,
+          "size": 3630397,
+          "name": "SW_OPER_SC_ADYN_1B_20260621T000000_20260621T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/SC_xDYN/Sat_A/SW_OPER_SC_ADYN_1B_20260621T000000_20260621T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "STRAATT": {
+          "mtime": 1782347172,
+          "size": 2751841,
+          "name": "SW_OPER_STRAATT_1B_20260621T000000_20260621T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/STRxATT/Sat_A/SW_OPER_STRAATT_1B_20260621T000000_20260621T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        }
+      }
+    },
+    "20260622": {
+      "t0": "2026-06-22T06:56:02+00:00",
+      "assets": {
+        "GPSxNAV": {
+          "mtime": 1782111324,
+          "size": 5912689,
+          "name": "SW_FAST_GPSANAV_1B_20260621T194421_20260622T062221_0602.ZIP",
+          "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20260621T194421_20260622T062221_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "FAST_MOD": {
+          "mtime": 1782111339,
+          "size": 9320923,
+          "name": "SW_FAST_MODA_SC_1B_20260621T194421_20260622T062221_0602.ZIP",
+          "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20260621T194421_20260622T062221_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SP3COM": {
+          "mtime": 1784029660,
+          "size": 440224,
+          "name": "SW_OPER_SP3ACOM_2__20260621T235942_20260622T235942_0203.ZIP",
+          "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260621T235942_20260622T235942_0203.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SC_ADYN": {
+          "mtime": 1782433574,
+          "size": 3633692,
+          "name": "SW_OPER_SC_ADYN_1B_20260622T000000_20260622T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/SC_xDYN/Sat_A/SW_OPER_SC_ADYN_1B_20260622T000000_20260622T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "STRAATT": {
+          "mtime": 1782433372,
+          "size": 2750333,
+          "name": "SW_OPER_STRAATT_1B_20260622T000000_20260622T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/STRxATT/Sat_A/SW_OPER_STRAATT_1B_20260622T000000_20260622T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        }
+      }
+    },
+    "20260623": {
+      "t0": "2026-06-23T04:35:02+00:00",
+      "assets": {
+        "GPSxNAV": {
+          "mtime": 1782189241,
+          "size": 5090204,
+          "name": "SW_FAST_GPSANAV_1B_20260622T185821_20260623T040721_0602.ZIP",
+          "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20260622T185821_20260623T040721_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "FAST_MOD": {
+          "mtime": 1782189240,
+          "size": 8023108,
+          "name": "SW_FAST_MODA_SC_1B_20260622T185821_20260623T040721_0602.ZIP",
+          "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20260622T185821_20260623T040721_0602.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SP3COM": {
+          "mtime": 1784029662,
+          "size": 439895,
+          "name": "SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+          "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "SC_ADYN": {
+          "mtime": 1782519872,
+          "size": 3631505,
+          "name": "SW_OPER_SC_ADYN_1B_20260623T000000_20260623T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/SC_xDYN/Sat_A/SW_OPER_SC_ADYN_1B_20260623T000000_20260623T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        },
+        "STRAATT": {
+          "mtime": 1782519673,
+          "size": 2750669,
+          "name": "SW_OPER_STRAATT_1B_20260623T000000_20260623T235959_0602.CDF.ZIP",
+          "path": "swarm/Level1b/Latest_baselines/STRxATT/Sat_A/SW_OPER_STRAATT_1B_20260623T000000_20260623T235959_0602.CDF.ZIP",
+          "is_dir": false,
+          "is_readable": true,
+          "is_writable": false,
+          "is_executable": false,
+          "more": 0
+        }
+      }
+    }
+  }
+}

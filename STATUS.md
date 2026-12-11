@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V112）：历史工程路线与正式前瞻路线独立。冻结 2026-06-21 历史窗口，B0/B3 同 TLE 实跑六小时，累计 RMS 684.50/773.55 m，终点 1116.45/404.66 m。两个 FAST 产品六维准入仍阻塞。正式前瞻路线等待外部证据。结果见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。
+
 > 最新（V111）：修复 Chrony 真实 CSV 格式，交付逐件可信接收事务与手册，31 项通过。现为 WAITING_FOR_AUTHORIZED_HOST，无可信接收、t0 或传播。见 reports/SWARM_OPERATIONAL_ORBIT_V111.md。
 
 > 最新（V110）：加入只读授时预检及接收上界、完整预报桶门禁；NOAA 45 天文本与 JSON 逐日一致。时钟、FAST 六维、因果天气、EOP 正式准入及最终 SP3 仍阻塞。无 t0 和正式传播。见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。
