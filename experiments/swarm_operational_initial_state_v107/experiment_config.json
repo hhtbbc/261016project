@@ -1,0 +1,13 @@
+{
+  "catalog": {"after_FAST_transition":true,"screen_limit":3,"select_limit":2,"archive_cap_bytes":33554432},
+  "strict_release_rule": "A file-specific verifiable publication timestamp at or before t0. Creation and server mtime only define a diagnostic proxy; max age 12 h.",
+  "physical_gate": "Known and compatible spacecraft reference point, frame realization, complete native P/V and validated driver/runtime coverage.",
+  "integrator":"RK45 Tight",
+  "rk45":{"rtol":1e-12,"atol":[1e-5,1e-5,1e-5,1e-8,1e-8,1e-8],"max_step":15},
+  "gravity":"V106 validated compiled EGM2008 40x40",
+  "density":"frozen origin NRLMSISE-00 pymsis version=0, definitive-data conditional hindcast",
+  "Cd":2.2,"A_m2":1,"wind":"zero ITRS",
+  "duration_s":21600,"output_interval_s":60,
+  "fallback_mass_diagnostic":{"date":"2023-03-24","baseline_kg":400,"synthetic_kg":400.4,"initial":"original V102 TLE", "actual_mass_schedule":false,"status":"SYNTHETIC_MASS_SENSITIVITY"},
+  "end_to_end_speedup":"END_TO_END_SPEEDUP_NOT_YET_MEASURED"
+}

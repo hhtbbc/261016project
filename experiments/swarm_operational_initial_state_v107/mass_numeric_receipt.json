@@ -1,0 +1,28 @@
+{
+  "trajectory_sha256": "3c788e720fcadc45faa85ee6f21f6358ea552f6cce505a65e821b3606e499575",
+  "rhs": 8666,
+  "gravity": {
+    "count": 8666,
+    "mean_s": 9.457019286455031e-05,
+    "P95_s": 0.00010596681386232376
+  },
+  "density": {
+    "count": 8666,
+    "mean_s": 0.0009791665256346671,
+    "P95_s": 0.0010243160650134087
+  },
+  "frame": {
+    "count": 8666,
+    "mean_s": 0.02397558056488685,
+    "P95_s": 0.024288314394652843
+  },
+  "density_initialization_s": 9.646639227867126e-05,
+  "integration_s": 438.1523480601609,
+  "worker_wall_s": 447.4257621355355,
+  "peak_RSS_MiB": 163.0546875,
+  "matched_epochs": 361,
+  "common_initial_verified": true,
+  "comparative_scope": "Only synthetic mass changed; historical kernel numerically equivalent",
+  "published_mass_uses": "none",
+  "state_age_propagation_s": null
+}

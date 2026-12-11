@@ -1,0 +1,40 @@
+{
+  "status": "CONDITIONAL_HINDCAST",
+  "sources": {
+    "Fobs": {
+      "sha256": "da1beb1c033ad88bb4ffcef83c7e7cbdb801cc5b3c49ebab88a102b8fab62b1a",
+      "url": "https://kp.gfz.de/app/json/?start=2026-05-04T00%3A00%3A00Z&end=2026-07-24T23%3A59%3A59Z&index=Fobs",
+      "rows": 81,
+      "missing": [
+        "2026-05-09T00:00:00Z"
+      ],
+      "status": "observed"
+    },
+    "ap": {
+      "sha256": "23ab968c69d59d0c7479e272b2ae6bcafb5cae54109e1d980a839e4758160505",
+      "url": "https://kp.gfz.de/app/json/?start=2026-06-10T00%3A00%3A00Z&end=2026-06-14T23%3A59%3A59Z&index=ap&status=def",
+      "rows": 40,
+      "missing": [],
+      "status": "def"
+    },
+    "Ap": {
+      "sha256": "ce26209a582019daa36e0c5cb6554a96469d96464c75b4e303802700ad8ca93e",
+      "url": "https://kp.gfz.de/app/json/?start=2026-06-13T00%3A00%3A00Z&end=2026-06-14T23%3A59%3A59Z&index=Ap&status=def",
+      "rows": 2,
+      "missing": [],
+      "status": "def"
+    }
+  },
+  "frozen_sha256": "58039181c8f8f59f91e17f20dfa23301f3726f99388dbe809a1b881e4cc8e7fc",
+  "drivers": {
+    "20260613": {
+      "status": "DRIVER_GATE_FAILED",
+      "reason": "Missing frozen GFZ input: '2026-05-09'"
+    },
+    "20260614": {
+      "status": "DRIVER_GATE_FAILED",
+      "reason": "Missing frozen GFZ input: '2026-05-09'"
+    }
+  },
+  "initial_numeric_check": "Initial raw-value check stopped on a GFZ missing-value sentinel. No model run and no replacement; adapted reporting records the blocked windows."
+}

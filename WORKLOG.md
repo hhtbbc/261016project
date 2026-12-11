@@ -1803,3 +1803,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - .venv310 CPU。运行 `scripts/acquire_swarm_initial_sources_v106.py`、`scripts/run_swarm_initial_state_comparison_v106.py prepare`、`scripts/audit_swarm_initial_sources_v106.py`、两日期 `scripts/run_swarm_initial_state_comparison_v106.py DATE B2|D2` 和 `scripts/analyze_swarm_initial_state_comparison_v106.py`（均 python -Bu）。编译40阶完整力与120秒回归通过，Hill 定向测试3项通过。
 - 3月 I2 B/D 六小时 RMS 66.43/97.12 m，1月14.82/35.47 m；仅改变初态带来 95.60%–99.01% 改善，但 Direct 在两日六小时均落后经验密度。四条合计34,664次有效RHS，单条443.0–449.5秒，峰值192.73 MiB。
 - 初态提升是两窗高收益方向，理想诊断无法证明业务优于 SGP4。下一步优先核验独立起点 P/V 的截止可用性及误差证据。保持正式门禁，V106 到此结束。报告 reports/SWARM_INITIAL_STATE_COMPARISON_V106.md。
+
+## 2026-12-11 V107 FAST 产品准入与质量灵敏度
+
+- 实际发现 ESA FAST GPSxNAV 和 MOD，核验 2026-06-13/14 两对原件和最终 SP3，均有361个参考历元及同期辅助数据。发布凭证与坐标和参考点缺口保持。两窗 GFZ 2026-05-09 Fobs=-1，未补值。业务/条件导航六小时传播均未准入。
+- `.venv310` CPU 实际运行七个入口，包含目录审计、档案获取、GFZ、产品及气动审计、新质量传播和独立复算。完整命令见 experiments/swarm_operational_initial_state_v107/README.md，3项定向测试通过。
+- 新 2023-03-24 六小时质量试验在原始 TLE 状态上以固定400.4 kg对照400 kg，合计8,666 RHS，工作进程447.43 s、峰值163.05 MiB。六小时 RMS 2231.46654→2231.35673 m，沿轨终点变化−0.29096 m。逐时实测质量门禁不变，固体潮延期。
+- 下一步优先前瞻保存 FAST 到达与可用驱动证据，正式门禁保持。报告 reports/SWARM_OPERATIONAL_INITIAL_STATE_V107.md。本轮停止。

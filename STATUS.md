@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V107）：两日 ESA FAST GPSxNAV/MOD 实物均已核验，发布时间、参考点/框架和 GFZ 驱动未闭合，未开始业务导航轨道传播。新六小时合成质量实验使既有窗口 RMS 降低 0.11 m。保留 SGP4 和正式门禁。见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V107.md。
+
 > 最新（V106）：两日期四条六小时理想初态传播完成。仅换 SP3 起点后，六小时 RMS 降低 95.60%–99.01%。Direct 在两日期同理想初态下都落后冻结 NRLMSISE-00。MOD 0601 两份已取得但未准入 I1，保留 SGP4 为业务基线。见 reports/SWARM_INITIAL_STATE_COMPARISON_V106.md。
 
 > 最新（V105）：两日期 EGM2008 90 阶六小时传播完成。相对 40 阶累计 RMS 分别增加 2.08 m（3 月）和 4.64 m（1 月），SGP4 两日仍最低。保留 40 阶冻结对照和 90 阶敏感性工具。3 月同期 0601 气动证据已补齐原件，正式门禁保持。见 reports/SWARM_HIGH_DEGREE_GRAVITY_V105.md。

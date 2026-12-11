@@ -1,0 +1,18 @@
+{
+  "available_at_origin_verified": 0,
+  "retrospective_candidates": 4,
+  "selected_window_dates": [
+    "20260613",
+    "20260614"
+  ],
+  "strict_operational_qualification": false,
+  "actual_NAV_or_FAST_RK45": 0,
+  "release": "Neither provider publishing log nor time-stamped delivery receipt is available.",
+  "independent": "Different navigation/processing routes share sensor and raw inputs; precise orbit is a product comparator.",
+  "blockers": [
+    "Publication evidence unavailable",
+    "Endpoint frame realization and spacecraft reference-point bridges not validated",
+    "Frozen NRLMSISE-00 input missing GFZ Fobs 2026-05-09 in both centered81 windows"
+  ],
+  "resolution": "No gap filling, no frame approximation, no propagation using unadmitted candidates."
+}

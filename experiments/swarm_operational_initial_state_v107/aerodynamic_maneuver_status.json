@@ -1,0 +1,122 @@
+{
+  "frozen_0601_evidence_sha256": "367bdab5c3a4bd16358c2c7c1006b86c01671b2ee848ea7a4d0778a255d36c19",
+  "existing_0601": {
+    "prior_V105_SHA256": "5df5d7d7bf8b750deb785bcaaeaa9595601dd43b228e5de3b6575500016f5b9e",
+    "source": "experiments/swarm_high_degree_gravity_v105/aerodynamic_evidence_status.json",
+    "march24_mass_kg": [
+      400.345,
+      400.447
+    ],
+    "january4_mass_kg": [
+      400.717,
+      400.808
+    ],
+    "march24_maneuver_Id4_rows": 2325,
+    "january4_maneuver_Id4_rows": 14265,
+    "march24_positive_dt_thr_rows": 0,
+    "january4_positive_dt_thr_rows": 49,
+    "quaternion": "raw metadata ITRF <- S/C; active/passive and component order UNKNOWN for 0601",
+    "Flags_q_SyncStatus": "UNKNOWN: Issue 5.13 alone does not establish applicable product-version semantics",
+    "Maneuver_Id4": "UNKNOWN: unverified AUXAORBMAN version and codebook",
+    "effective_area": "UNKNOWN: orbit-frame vectors do not establish exposed projected area or matching reference area",
+    "Cd_and_reference_area": "UNKNOWN: needs matching gas-surface and geometry model",
+    "thruster": "UNKNOWN: reported on-time and nominal force lack verified channel direction and net impulse",
+    "actual_force_changes": false,
+    "mass_uncertainty": null
+  },
+  "current_products": {
+    "20260613/SC_ADYN": {
+      "zip_sha256": "3ac77ecba67848062ceb19311d8f81f268c9c584830e1c6222c972f47419a6b9",
+      "filename": "SW_OPER_SC_ADYN_1B_20260613T000000_20260613T235959_0602.CDF.ZIP",
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSC_xDYN%2FSat_A%2FSW_OPER_SC_ADYN_1B_20260613T000000_20260613T235959_0602.CDF.ZIP",
+      "cdf_SHA256": "944cf8292350c29d820716992612398708b9b99ab5a8811b167a61281f9eb225",
+      "version": "0602",
+      "rows": 21600,
+      "first_UTC": "2026-06-13T06:07:02.756789062",
+      "last_UTC": "2026-06-13T12:07:01.756804688",
+      "global_input_evidence": {
+        "Ref_Doc": [
+          "SW-RS-DSC-SY-0007"
+        ]
+      },
+      "mass_range_kg": [
+        382.161,
+        382.228
+      ],
+      "nonzero_dt_thr_rows": 79,
+      "nonzero_nominal_f_thr_rows": 0
+    },
+    "20260613/STRAATT": {
+      "zip_sha256": "7b4e2392dbef2d5e1310a0203b994d86a66a50ddfa0dbc83b8ae0803325a2f44",
+      "filename": "SW_OPER_STRAATT_1B_20260613T000000_20260613T235959_0602.CDF.ZIP",
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSTRxATT%2FSat_A%2FSW_OPER_STRAATT_1B_20260613T000000_20260613T235959_0602.CDF.ZIP",
+      "cdf_SHA256": "c6b256be31cb93120cad981f7870688a4106d989d4d7b585dff6110744c2ba2c",
+      "version": "0602",
+      "rows": 21600,
+      "first_UTC": "2026-06-13T06:07:02.000000000",
+      "last_UTC": "2026-06-13T12:07:01.000000000",
+      "global_input_evidence": {
+        "Ref_Doc": [
+          "SW-RS-DSC-SY-0007"
+        ]
+      },
+      "finite_q_rows": 21600,
+      "maneuver_raw": {
+        "0": 14465,
+        "4": 7135
+      }
+    },
+    "20260614/SC_ADYN": {
+      "zip_sha256": "cbe43f421ec58ccd2f05f4c4eea18a55a199b1369aca79d4eea2852737d372ca",
+      "filename": "SW_OPER_SC_ADYN_1B_20260614T000000_20260614T235959_0602.CDF.ZIP",
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSC_xDYN%2FSat_A%2FSW_OPER_SC_ADYN_1B_20260614T000000_20260614T235959_0602.CDF.ZIP",
+      "cdf_SHA256": "89d60e179cefb3cd3c9f7bb51c9b029216f5ebea2223c79338119ac860cc9131",
+      "version": "0602",
+      "rows": 21600,
+      "first_UTC": "2026-06-14T02:13:02.756804688",
+      "last_UTC": "2026-06-14T08:13:01.756804688",
+      "global_input_evidence": {
+        "Ref_Doc": [
+          "SW-RS-DSC-SY-0007"
+        ]
+      },
+      "mass_range_kg": [
+        382.16200000000003,
+        382.20300000000003
+      ],
+      "nonzero_dt_thr_rows": 61,
+      "nonzero_nominal_f_thr_rows": 0
+    },
+    "20260614/STRAATT": {
+      "zip_sha256": "d4d06e7cf13e88dc7f3130990a24ab0ff438d5057109cd42cb8734ec8cadb707",
+      "filename": "SW_OPER_STRAATT_1B_20260614T000000_20260614T235959_0602.CDF.ZIP",
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSTRxATT%2FSat_A%2FSW_OPER_STRAATT_1B_20260614T000000_20260614T235959_0602.CDF.ZIP",
+      "cdf_SHA256": "f7168f51ca6937044321effc5758bef93a8f95f614b0ea6605d7e96f767ffc8e",
+      "version": "0602",
+      "rows": 21600,
+      "first_UTC": "2026-06-14T02:13:02.000000000",
+      "last_UTC": "2026-06-14T08:13:01.000000000",
+      "global_input_evidence": {
+        "Ref_Doc": [
+          "SW-RS-DSC-SY-0007"
+        ]
+      },
+      "finite_q_rows": 21600,
+      "maneuver_raw": {
+        "0": 21600
+      }
+    }
+  },
+  "definition_sha256": "da83898d9008a78fa898a87622b019aa91f44a74717a1a988755a39c656129b4",
+  "definition_scope": "Existing SW-RS-DSC-SY-0007 PDF gives spacecraft mass and raw attitude/force fields. No version-matched AD05/0601 mapping proven.",
+  "AUXAORBMAN": "Named in processing metadata. No corresponding public original and no codebook verified.",
+  "Maneuver_Id_4": "UNKNOWN",
+  "Flags_q": "UNKNOWN at the required product-version level",
+  "SyncStatus": "UNKNOWN at the required product-version level",
+  "mass_schedule_gate": "BLOCKED: no verified applicable 0601 quality rule",
+  "new_propagation_mass": "400.4 kg artificial scalar on historical engineering arc",
+  "effective_area": "UNKNOWN: outer geometry, occultation and basis unresolved",
+  "actual_Cd": "UNKNOWN",
+  "net_thrust": "UNKNOWN",
+  "force_interpretation": "m_SC kg; dt_thr seconds (on-time); f_thr combined nominal mN. Neither an event count nor net actual impulse."
+}
