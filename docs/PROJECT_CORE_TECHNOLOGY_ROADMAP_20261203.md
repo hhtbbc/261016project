@@ -37,3 +37,5 @@ V106 实际状态。M2 完成两日期四条六小时 SP3 理想初态受控传�
 V107 实际状态。两个新历史窗口取得 ESA FAST GPSxNAV、FAST MOD、最终 SP3 及同期 0602 质量和姿态实物。未取得历史发布时间，参考点与坐标实现未闭合且两个日期的中心 81 日 GFZ 驱动缺数据，导航初态业务准入为零。完成固定 +0.4 kg 的新六小时质量灵敏度传播，结果为亚米级。M4 增加 FAST 源和原生闭合证据，保留 SGP4 与 M5 门禁。优先前瞻记录 FAST 到达凭证并冻结可用驱动。见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V107.md。
 
 V108 实际状态。M4 增加最新 FAST GPSxNAV/MOD 原件接收、独立 ZIP/HDR/SP3 核验和可哈希的因果驱动及四组冻结协议。接收时钟未获误差界，参考点与地球框架桥、因果 EOP、天气驱动和对应最终 SP3 未闭合。未冻结 t0 或执行正式轨道实验。M2 与 M5 不升级。下一步先在可审计时钟上同时冻结 FAST/TLE 与配套输入，再用最终 SP3 独立评分。详见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V108.md。
+
+V109 输入准入进展。官方 NOAA Kp→ap 查表和 IERS EOP 诊断覆盖已证实，尚未形成因果驱动或共同 t0。两次 TIME_ERROR，FAST/TLE 同步接收未执行。FAST 框架与参考点、最终 SP3 等门禁保持，M2/M5 未升级。详见 reports/SWARM_OPERATIONAL_ORBIT_V109.md。

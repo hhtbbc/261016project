@@ -1,0 +1,28 @@
+{
+  "before": {
+    "utc": "2026-12-11T05:02:19.498075+00:00",
+    "clock": "CLOCK_REALTIME",
+    "kernel_adjtimex_state": 5,
+    "ntp_kernel_state": "TIME_ERROR",
+    "independent_traceable_uncertainty_s": null,
+    "hostname_sha256": "65e98a88838ee6868ea4d40142844c59579ce9c02d5a46535f11c827760479e6"
+  },
+  "after": {
+    "utc": "2026-12-11T05:02:19.498414+00:00",
+    "clock": "CLOCK_REALTIME",
+    "kernel_adjtimex_state": 5,
+    "ntp_kernel_state": "TIME_ERROR",
+    "independent_traceable_uncertainty_s": null,
+    "hostname_sha256": "65e98a88838ee6868ea4d40142844c59579ce9c02d5a46535f11c827760479e6"
+  },
+  "queries": {
+    "timedatectl": "COMMAND_NOT_FOUND",
+    "chronyc": "COMMAND_NOT_FOUND",
+    "chronyc_sources": "COMMAND_NOT_FOUND",
+    "adjtimex": "COMMAND_NOT_FOUND"
+  },
+  "ptp_device_count": 0,
+  "status": "BLOCKED",
+  "approved_TSA": null,
+  "UTC_uncertainty_s": null
+}

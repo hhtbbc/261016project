@@ -1,0 +1,178 @@
+{
+  "eop_iers.dat": {
+    "url": "https://datacenter.iers.org/data/latestVersion/finals.all.iau2000.txt",
+    "request_start_UTC": "2026-12-11T05:03:02.286408+00:00",
+    "received_complete_UTC": "2026-12-11T05:03:10.323570+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://datacenter.iers.org/data/latestVersion/finals.all.iau2000.txt",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:53 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Thu, 10 Dec 2026 17:36:58 GMT"
+      ],
+      [
+        "Content-Length",
+        "3783124"
+      ],
+      [
+        "Cache-Control",
+        "no-cache, no-store"
+      ],
+      [
+        "Content-Type",
+        "text/plain; charset=UTF-8"
+      ]
+    ],
+    "sha256": "74671baa82f08f085e122d98692ffd94e716f3329aef1d7187bb755d9ed77a7d",
+    "bytes": 3783124,
+    "file": "eop_iers.dat",
+    "elapsed_s": 8.037186060100794
+  },
+  "iers_itrf.html": {
+    "url": "https://www.iers.org/iers/en/dataproducts/itrf/itrf",
+    "request_start_UTC": "2026-12-11T05:03:02.287999+00:00",
+    "received_complete_UTC": "2026-12-11T05:03:10.204012+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://www.iers.org/iers/en/dataproducts/itrf/itrf",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:59 GMT"
+      ],
+      [
+        "expires",
+        "Fri, 11 Dec 2026 13:28:49 GMT"
+      ],
+      [
+        "cache-control",
+        "max-age=30410"
+      ],
+      [
+        "Transfer-Encoding",
+        "chunked"
+      ],
+      [
+        "Content-Type",
+        "text/html; charset=utf-8"
+      ]
+    ],
+    "sha256": "8cee4c362fa036f4ff7c0c9e1299b04cd01720e42b07607b40cb269fd0daaa96",
+    "bytes": 138925,
+    "file": "iers_itrf.html",
+    "elapsed_s": 7.9160481579601765
+  },
+  "igs_frame.html": {
+    "url": "https://igs.org/itrf/",
+    "request_start_UTC": "2026-12-11T05:03:02.290003+00:00",
+    "received_complete_UTC": null,
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://igs.org/itrf/",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:53 GMT"
+      ],
+      [
+        "Transfer-Encoding",
+        "chunked"
+      ],
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ]
+    ],
+    "error": "Intake byte cap exceeded",
+    "elapsed_s": 7.759189646691084,
+    "partial_file": "igs_frame.html",
+    "partial_bytes": 524288,
+    "partial_sha256": "077330a988c4e5c95f2169d3c3cc13983124199f9b1cc105140d37e296a47079"
+  },
+  "noaa_definition.html": {
+    "url": "https://www.spaceweather.gov/products/45-day-forecast",
+    "request_start_UTC": "2026-12-11T05:03:02.290996+00:00",
+    "received_complete_UTC": "2026-12-11T05:03:02.683144+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://www.spaceweather.gov/products/45-day-forecast",
+    "response_headers": [
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ],
+      [
+        "Content-Length",
+        "71190"
+      ],
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:29 GMT"
+      ],
+      [
+        "Cache-Control",
+        "max-age=300, public"
+      ],
+      [
+        "Expires",
+        "Sun, 19 Nov 1978 05:00:00 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Fri, 11 Dec 2026 00:24:36 GMT"
+      ],
+      [
+        "ETag",
+        "\"1796948676\""
+      ],
+      [
+        "Age",
+        "23"
+      ]
+    ],
+    "sha256": "5aad228d98bb8d464f4c479bd8dc5d8e1d4031749a59ed7537c3ec1e58e7f974",
+    "bytes": 71190,
+    "file": "noaa_definition.html",
+    "elapsed_s": 0.3921758010983467
+  },
+  "iers_bulletin_c.txt": {
+    "url": "https://datacenter.iers.org/data/latestVersion/bulletinC.txt",
+    "request_start_UTC": "2026-12-11T05:03:02.290462+00:00",
+    "received_complete_UTC": "2026-12-11T05:03:03.706592+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://datacenter.iers.org/data/latestVersion/bulletinC.txt",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:53 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Mon, 06 Jul 2026 07:53:13 GMT"
+      ],
+      [
+        "Content-Length",
+        "1528"
+      ],
+      [
+        "Cache-Control",
+        "no-cache, no-store"
+      ],
+      [
+        "Content-Type",
+        "text/plain; charset=UTF-8"
+      ]
+    ],
+    "sha256": "310e172eadacacca3adf92cb9bd646fcc0d6320e35e996a106d2644ede3b52f0",
+    "bytes": 1528,
+    "file": "iers_bulletin_c.txt",
+    "elapsed_s": 1.416151002049446
+  },
+  "raw_header_receipt_SHA256": "dfb255218ba9b04e46676e9e9e36b55d2302d3658bbecb238263578fbac882ef"
+}

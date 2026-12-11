@@ -1817,3 +1817,12 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - .venv310 CPU 实际执行 collect_swarm_operational_inputs_v108.py、audit_swarm_driver_sources_v108.py、verify_swarm_prospective_intake_v108.py（均 python -Bu）及9项定向测试。逐分钟跨日因果驱动、时钟/初态冻结和完整速度回转通过。第一次 ZIP 核验缺 Path 导入，修正后用原下载体继续。命令见 experiments/swarm_operational_initial_state_v108/README.md。
 - NOAA 当期45日报告实测时间覆盖，短期三小时为 Kp，当前无已验收未来 ap 和 Fobs 约定。GFZ 旧缺测日期复核，17 UTC 加拿大观测未代入原协议。EOP 至 2026-09-11，参考点及最终 SP3 未闭合。
 - 仅冻结协议 SHA，无正式 t0、B0–B3 或轨道结果，正式 RHS=0。后续优先具备 UTC 误差界的前瞻 FAST/TLE 接收，以及同时冻结 EOP 和因果天气。报告 reports/SWARM_OPERATIONAL_INITIAL_STATE_V108.md。
+
+## 2026-12-11：V109 FAST 输入准入与因果驱动
+
+- 目标：在继承 V108 的条件下闭合共同起点输入。
+- 执行：两次只读 adjtimex 查询，官方 NOAA Kp 对照、IERS EOP 和 ESA 最终 SP3 目录核验。
+- 结果：两次 TIME_ERROR，未接收新 FAST/TLE。24 个预报桶完成 ap 换算，EOP 数值覆盖诊断区间，最终 SP3 未发布到相应窗口。B0–B3 未运行，RHS 0。
+- 环境及验证：.venv310，单线程 CPU；python -B -m unittest discover -s tests，筛选 test_swarm_operational*，15 项通过，约 1.90 秒与 210316 KiB 峰值 RSS。
+- 入口：experiments/swarm_operational_orbit_v109/、scripts/audit_swarm_operational_orbit_v109.py、reports/SWARM_OPERATIONAL_ORBIT_V109.md。
+- 下一步：在已授权、可信授时主机上同步接收并记录各输入的最迟可信可用时间。

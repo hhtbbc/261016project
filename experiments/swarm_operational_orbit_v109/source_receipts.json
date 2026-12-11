@@ -1,0 +1,119 @@
+{
+  "kp_ap.html": {
+    "url": "https://www.ngdc.noaa.gov/geomag/indices/kp_ap.html",
+    "request_start_UTC": "2026-12-11T05:02:19.499478+00:00",
+    "received_complete_UTC": "2026-12-11T05:02:21.127657+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://www.ngdc.noaa.gov/geomag/indices/kp_ap.html",
+    "response_headers": [
+      [
+        "date",
+        "Fri, 11 Dec 2026 05:01:10 GMT"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ],
+      [
+        "content-type",
+        "text/html; charset=UTF-8"
+      ]
+    ],
+    "sha256": "68a8644e4afcf8a2c1174cac95c00e03d565a71ddf8c814e876a2cd6355a30a7",
+    "bytes": 11523,
+    "file": "kp_ap.html",
+    "elapsed_s": 1.6281932406127453
+  },
+  "eop.dat": {
+    "url": "https://maia.usno.navy.mil/ser7/finals2000A.daily",
+    "request_start_UTC": "2026-12-11T05:02:19.501466+00:00",
+    "received_complete_UTC": null,
+    "formal_publication_UTC": null,
+    "error": "<urlopen error _ssl.c:1000: The handshake operation timed out>",
+    "elapsed_s": 30.117944203317165
+  },
+  "bulletin_a.txt": {
+    "url": "https://maia.usno.navy.mil/ser7/ser7.dat",
+    "request_start_UTC": "2026-12-11T05:02:19.502711+00:00",
+    "received_complete_UTC": null,
+    "formal_publication_UTC": null,
+    "error": "<urlopen error _ssl.c:1000: The handshake operation timed out>",
+    "elapsed_s": 30.11169035360217
+  },
+  "final_sp3_listing.json": {
+    "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A",
+    "request_start_UTC": "2026-12-11T05:02:19.503675+00:00",
+    "received_complete_UTC": "2026-12-11T05:02:35.140943+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:09 GMT"
+      ],
+      [
+        "Transfer-Encoding",
+        "chunked"
+      ],
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ]
+    ],
+    "sha256": "02d9668b4558b8acf78ac8c7b77edb18a6decdc4924b001104c9386cbf6bcab7",
+    "bytes": 1807152,
+    "file": "final_sp3_listing.json",
+    "elapsed_s": 15.637290988117456
+  },
+  "itrf2020.html": {
+    "url": "https://itrf.ign.fr/en/solutions/ITRF2020",
+    "request_start_UTC": "2026-12-11T05:02:21.128013+00:00",
+    "received_complete_UTC": null,
+    "formal_publication_UTC": null,
+    "error": "HTTP Error 503: Service Unavailable",
+    "elapsed_s": 21.81232700124383
+  },
+  "noaa_45day_definition.html": {
+    "url": "https://www.swpc.noaa.gov/products/45-day-forecast",
+    "request_start_UTC": "2026-12-11T05:02:35.141227+00:00",
+    "received_complete_UTC": null,
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://www.spaceweather.gov/products/45-day-forecast",
+    "response_headers": [
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ],
+      [
+        "Content-Length",
+        "71190"
+      ],
+      [
+        "Date",
+        "Fri, 11 Dec 2026 05:01:29 GMT"
+      ],
+      [
+        "Cache-Control",
+        "max-age=300, public"
+      ],
+      [
+        "Expires",
+        "Sun, 19 Nov 1978 05:00:00 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Fri, 11 Dec 2026 00:24:36 GMT"
+      ],
+      [
+        "ETag",
+        "\"1796948676\""
+      ]
+    ],
+    "error": "Unexpected cross-host redirect",
+    "elapsed_s": 5.0870375372469425
+  },
+  "raw_header_receipt_SHA256": "45e4848d888211bacb408a843bdd524450c22464dcb938d05fc547f2395bffef"
+}

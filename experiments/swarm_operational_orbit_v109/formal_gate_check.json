@@ -1,0 +1,43 @@
+{
+  "status": "BLOCKED",
+  "t0": null,
+  "OPERATIONAL_CAUSAL": false,
+  "CONDITIONAL_HINDCAST_executed": false,
+  "PROVISIONAL_ORBIT_COMPARISON_executed": false,
+  "propagations": 0,
+  "rhs": 0,
+  "gates": {
+    "01_FAST_receipt": [
+      "BLOCKED",
+      "UTC uncertainty unbounded. No new FAST intake."
+    ],
+    "02_TLE_receipt": [
+      "BLOCKED",
+      "No contemporaneous intake after trusted UTC approval."
+    ],
+    "03_frame_and_reference_point": [
+      "BLOCKED",
+      "GPSxNAV realization, both reference points and product-specific IGS08 bridge unverified."
+    ],
+    "04_common_6D_state": [
+      "BLOCKED",
+      "No product six-vector conversion. IERS numeric coverage only."
+    ],
+    "05_weather": [
+      "BLOCKED",
+      "NOAA Kp to ap mapping verified for archived bytes. Flux convention, time provenance and complete driver unresolved."
+    ],
+    "06_dynamics": [
+      "PASS_PROTOCOL_ONLY",
+      "V108 settings unchanged."
+    ],
+    "07_SP3_reference": [
+      "AWAITING_FINAL_SP3",
+      "December 11 not in current catalogue."
+    ],
+    "08_freeze": [
+      "BLOCKED",
+      "No common origin or authorized input freeze."
+    ]
+  }
+}

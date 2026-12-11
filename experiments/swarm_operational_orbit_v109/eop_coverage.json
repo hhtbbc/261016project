@@ -1,0 +1,41 @@
+{
+  "status": "PASS_PROTOCOL_ONLY",
+  "qa_interval_utc": [
+    "2026-12-11T03:24:21+00:00",
+    "2026-12-11T12:00:00+00:00"
+  ],
+  "formal_t0": null,
+  "numeric_coverage": true,
+  "anchors": [
+    {
+      "utc": "2026-12-11T00:00:00+00:00",
+      "pm_flag": "P",
+      "ut1_flag": "P",
+      "celestial_flag": "P",
+      "xp_arcsec": 0.094998,
+      "yp_arcsec": 0.341641,
+      "ut1_utc_s": -0.1006674,
+      "dx_mas": 0.429,
+      "dy_mas": 0.148
+    },
+    {
+      "utc": "2026-12-12T00:00:00+00:00",
+      "pm_flag": "P",
+      "ut1_flag": "P",
+      "celestial_flag": "P",
+      "xp_arcsec": 0.094187,
+      "yp_arcsec": 0.342738,
+      "ut1_utc_s": -0.1011307,
+      "dx_mas": 0.434,
+      "dy_mas": 0.144
+    }
+  ],
+  "eop_sha256": "74671baa82f08f085e122d98692ffd94e716f3329aef1d7187bb755d9ed77a7d",
+  "bulletin_c_sha256": "310e172eadacacca3adf92cb9bd646fcc0d6320e35e996a106d2644ede3b52f0",
+  "frozen_leap_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+  "gps_minus_utc_s": 18,
+  "utc_tai_s": -37,
+  "issue_utc": null,
+  "trusted_receive_bound_utc": null,
+  "operational_admission": "BLOCKED"
+}
