@@ -1,0 +1,85 @@
+{
+  "Kp_ap_nowcast.txt": {
+    "url": "https://kp.gfz.de/fileadmin/files_for_gfz_cms/Kp_ap_nowcast.txt",
+    "request_start_UTC": "2026-12-11T04:40:04.036051+00:00",
+    "received_complete_UTC": "2026-12-11T04:40:04.964759+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/fileadmin/files_for_gfz_cms/Kp_ap_nowcast.txt",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 04:38:53 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Fri, 11 Dec 2026 04:29:41 GMT"
+      ],
+      [
+        "Content-Length",
+        "16362"
+      ],
+      [
+        "Cache-Control",
+        "max-age=2592000"
+      ],
+      [
+        "Expires",
+        "Sun, 10 Jan 2027 04:38:53 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/plain; charset=utf-8"
+      ]
+    ],
+    "sha256": "a3ca0b7c8eef9fd2f0d94f92265c17cbe74c8157cfd84921c3b1cc802deeb8a0",
+    "bytes": 16362,
+    "file": "Kp_ap_nowcast.txt",
+    "elapsed_s": 0.9287351407110691,
+    "data_rows": 240,
+    "latest_binned_source_row": "2026 12 11 21.0 22.50 34678.87500 34678.93750 -1.000   -1 0",
+    "availability": "Observation/nowcast snapshot; no per-bucket first-publication receipt or future ap forecast"
+  },
+  "Kp_ap_Ap_SN_F107_nowcast.txt": {
+    "url": "https://kp.gfz.de/fileadmin/files_for_gfz_cms/Kp_ap_Ap_SN_F107_nowcast.txt",
+    "request_start_UTC": "2026-12-11T04:40:04.965063+00:00",
+    "received_complete_UTC": "2026-12-11T04:40:05.725177+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/fileadmin/files_for_gfz_cms/Kp_ap_Ap_SN_F107_nowcast.txt",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 04:38:54 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Fri, 11 Dec 2026 04:29:41 GMT"
+      ],
+      [
+        "Content-Length",
+        "8362"
+      ],
+      [
+        "Cache-Control",
+        "max-age=2592000"
+      ],
+      [
+        "Expires",
+        "Sun, 10 Jan 2027 04:38:54 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/plain; charset=utf-8"
+      ]
+    ],
+    "sha256": "74d57c64f819cc2fcf4ee2313455ddc7311ecd01d8bc362d44ba1fc06ec3b71a",
+    "bytes": 8362,
+    "file": "Kp_ap_Ap_SN_F107_nowcast.txt",
+    "elapsed_s": 0.7601383216679096,
+    "data_rows": 30,
+    "latest_binned_source_row": "2026 12 11 34678 34678.5 2636 20  3.000  2.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000   15    7   -1   -1   -1   -1   -1   -1    -1  -1     -1.0     -1.0 0",
+    "availability": "Observation/nowcast snapshot; no per-bucket first-publication receipt or future ap forecast"
+  },
+  "raw_header_receipt_SHA256": "41077899b07de09d72faad4d73cec231b04e5359176c71f1a9d4b4d3779569ad"
+}

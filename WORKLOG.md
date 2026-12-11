@@ -1810,3 +1810,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - `.venv310` CPU 实际运行七个入口，包含目录审计、档案获取、GFZ、产品及气动审计、新质量传播和独立复算。完整命令见 experiments/swarm_operational_initial_state_v107/README.md，3项定向测试通过。
 - 新 2023-03-24 六小时质量试验在原始 TLE 状态上以固定400.4 kg对照400 kg，合计8,666 RHS，工作进程447.43 s、峰值163.05 MiB。六小时 RMS 2231.46654→2231.35673 m，沿轨终点变化−0.29096 m。逐时实测质量门禁不变，固体潮延期。
 - 下一步优先前瞻保存 FAST 到达与可用驱动证据，正式门禁保持。报告 reports/SWARM_OPERATIONAL_INITIAL_STATE_V107.md。本轮停止。
+
+## 2026-12-11 V108 FAST 前瞻接收及因果冻结构建
+
+- 实际接收覆盖 12 月 10 日 19:28:21 至 12 月 11 日 03:24:21 UTC 的最新共同切片 NAV/MOD 0602。核验 28,561+28,561 原生 P/V、CRC/SHA、GPS/HDR 时间及 HTTP 证据，原件共 11,375,317 字节，接收目录处理 131.53 s。时钟内核两次 TIME_ERROR，发布时间继续为空。
+- .venv310 CPU 实际执行 collect_swarm_operational_inputs_v108.py、audit_swarm_driver_sources_v108.py、verify_swarm_prospective_intake_v108.py（均 python -Bu）及9项定向测试。逐分钟跨日因果驱动、时钟/初态冻结和完整速度回转通过。第一次 ZIP 核验缺 Path 导入，修正后用原下载体继续。命令见 experiments/swarm_operational_initial_state_v108/README.md。
+- NOAA 当期45日报告实测时间覆盖，短期三小时为 Kp，当前无已验收未来 ap 和 Fobs 约定。GFZ 旧缺测日期复核，17 UTC 加拿大观测未代入原协议。EOP 至 2026-09-11，参考点及最终 SP3 未闭合。
+- 仅冻结协议 SHA，无正式 t0、B0–B3 或轨道结果，正式 RHS=0。后续优先具备 UTC 误差界的前瞻 FAST/TLE 接收，以及同时冻结 EOP 和因果天气。报告 reports/SWARM_OPERATIONAL_INITIAL_STATE_V108.md。

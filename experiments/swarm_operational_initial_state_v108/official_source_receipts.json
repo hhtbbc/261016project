@@ -1,0 +1,472 @@
+{
+  "assets": {
+    "noaa_45day.txt": {
+      "url": "https://services.swpc.noaa.gov/text/45-day-forecast.txt",
+      "request_start_UTC": "2026-12-11T04:36:49.684946+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:50.675895+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://services.swpc.noaa.gov/text/45-day-forecast.txt",
+      "response_headers": [
+        [
+          "Content-Type",
+          "text/plain"
+        ],
+        [
+          "Content-Length",
+          "1539"
+        ],
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:40 GMT"
+        ],
+        [
+          "Last-Modified",
+          "Fri, 11 Dec 2026 04:35:14 GMT"
+        ],
+        [
+          "ETag",
+          "\"603-6625437d8f64e\""
+        ],
+        [
+          "Cache-Control",
+          "max-age=60"
+        ],
+        [
+          "Expires",
+          "Fri, 11 Dec 2026 04:36:40 GMT"
+        ]
+      ],
+      "sha256": "1209e07fa472f1d4c7e5ccb97984c5090b6c9cba5b5abc07fdce626ff6bb7481",
+      "bytes": 1539,
+      "file": "noaa_45day.txt",
+      "elapsed_s": 0.9909449592232704
+    },
+    "noaa_3day.txt": {
+      "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
+      "request_start_UTC": "2026-12-11T04:36:49.688591+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:50.532629+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
+      "response_headers": [
+        [
+          "Content-Type",
+          "text/plain"
+        ],
+        [
+          "Content-Length",
+          "1921"
+        ],
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:21 GMT"
+        ],
+        [
+          "Last-Modified",
+          "Fri, 11 Dec 2026 04:35:13 GMT"
+        ],
+        [
+          "ETag",
+          "\"781-6625437d7350d\""
+        ],
+        [
+          "Cache-Control",
+          "max-age=60"
+        ],
+        [
+          "Expires",
+          "Fri, 11 Dec 2026 04:36:21 GMT"
+        ],
+        [
+          "Age",
+          "19"
+        ]
+      ],
+      "sha256": "1b24b42764db314178157b8c600849fa1a6ad1bd6882142b55372b088697ffe0",
+      "bytes": 1921,
+      "file": "noaa_3day.txt",
+      "elapsed_s": 0.8440515175461769
+    },
+    "noaa_45day_product.html": {
+      "url": "https://swpc-drupal.woc.noaa.gov/products/45-day-forecast",
+      "request_start_UTC": "2026-12-11T04:36:49.687609+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:54.153458+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swpc-drupal.woc.noaa.gov/products/45-day-forecast",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:42 GMT"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ],
+        [
+          "Content-Length",
+          "71198"
+        ],
+        [
+          "Cache-Control",
+          "max-age=300, public"
+        ],
+        [
+          "Expires",
+          "Sun, 19 Nov 1978 05:00:00 GMT"
+        ],
+        [
+          "Last-Modified",
+          "Fri, 11 Dec 2026 00:39:19 GMT"
+        ],
+        [
+          "ETag",
+          "\"1796949559\""
+        ]
+      ],
+      "sha256": "79a151d7702b94f5a9b6bcdd8fa09dbb2f38fe5d87f1dcda68e067d59b8495a3",
+      "bytes": 71198,
+      "file": "noaa_45day_product.html",
+      "elapsed_s": 4.465865012258291
+    },
+    "nrc_fluxtable.txt": {
+      "url": "https://www.spaceweather.gc.ca/solar_flux_data/daily_flux_values/fluxtable.txt",
+      "request_start_UTC": "2026-12-11T04:36:49.688142+00:00",
+      "received_complete_UTC": "2026-12-11T04:37:10.352888+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://www.spaceweather.gc.ca/solar_flux_data/daily_flux_values/fluxtable.txt",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:48 GMT"
+        ],
+        [
+          "Content-Type",
+          "text/plain; charset=UTF-8"
+        ],
+        [
+          "Content-Length",
+          "2202473"
+        ],
+        [
+          "Last-Modified",
+          "Fri, 11 Dec 2026 03:48:10 GMT"
+        ],
+        [
+          "ETag",
+          "\"219b69-662538f861280\""
+        ]
+      ],
+      "sha256": "bb1fffe59c81595b85201e04ff6c094bde9ca150d753758ef9d4caf3df562ddd",
+      "bytes": 2202473,
+      "file": "nrc_fluxtable.txt",
+      "elapsed_s": 20.66476199030876
+    },
+    "nrc_flux_definition.html": {
+      "url": "https://www.spaceweather.gc.ca/forecast-prevision/solar-solaire/solarflux/sx-3-en.php",
+      "request_start_UTC": "2026-12-11T04:36:50.532882+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:51.673223+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://www.spaceweather.gc.ca/forecast-prevision/solar-solaire/solarflux/sx-3-en.php",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:41 GMT"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ]
+      ],
+      "sha256": "3353596d878650c534a287913545c15f542fe0a129464d1ce850bd9a3d1a85b9",
+      "bytes": 16890,
+      "file": "nrc_flux_definition.html",
+      "elapsed_s": 1.1403617896139622
+    },
+    "gfz_20260509.json": {
+      "url": "https://kp.gfz.de/app/json/?start=2026-05-09T00%3A00%3A00Z&end=2026-05-09T23%3A59%3A59Z&index=Fobs",
+      "request_start_UTC": "2026-12-11T04:36:50.676252+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:52.203919+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://kp.gfz.de/app/json/?start=2026-05-09T00%3A00%3A00Z&end=2026-05-09T23%3A59%3A59Z&index=Fobs",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:41 GMT"
+        ],
+        [
+          "Content-Length",
+          "106"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ]
+      ],
+      "sha256": "81dcd58b11bed74b2826558e006a69f1a9f7cf5a0deccb8609282ab225bd1d5b",
+      "bytes": 106,
+      "file": "gfz_20260509.json",
+      "elapsed_s": 1.5276824906468391
+    },
+    "gfz_formats.html": {
+      "url": "https://kp.gfz.de/en/data",
+      "request_start_UTC": "2026-12-11T04:36:51.673465+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:52.842183+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://kp.gfz.de/en/data",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:41 GMT"
+        ],
+        [
+          "Expires",
+          "Fri, 11 Dec 2026 05:17:50 GMT"
+        ],
+        [
+          "Cache-Control",
+          "max-age=2529"
+        ],
+        [
+          "Content-Length",
+          "67727"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=utf-8"
+        ]
+      ],
+      "sha256": "46ff4a688b9f1931b28111921c45b9db8f05bd9e76b5265511a034a912e7dd35",
+      "bytes": 67727,
+      "file": "gfz_formats.html",
+      "elapsed_s": 1.1687472723424435
+    },
+    "igs_igc20.html": {
+      "url": "https://lists.igs.org/pipermail/igsmail/2025/008630.html",
+      "request_start_UTC": "2026-12-11T04:36:52.204158+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:53.418325+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://lists.igs.org/pipermail/igsmail/2025/008630.html",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:42 GMT"
+        ],
+        [
+          "Last-Modified",
+          "Fri, 21 Nov 2025 15:57:16 GMT"
+        ],
+        [
+          "ETag",
+          "\"17bd-6441cde1ee98d\""
+        ],
+        [
+          "Content-Length",
+          "6077"
+        ],
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "sha256": "c74e2106fe197a22d13590817df0ab6f00b849b5708615e25e2348834efbe055",
+      "bytes": 6077,
+      "file": "igs_igc20.html",
+      "elapsed_s": 1.214186042547226
+    },
+    "igs_igs08.pdf": {
+      "url": "https://files.igs.org/pub/resource/pubs/IGS08_The_IGS_Realization_of_ITRF2008.pdf",
+      "request_start_UTC": "2026-12-11T04:36:52.842467+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:55.289068+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://files.igs.org/pub/resource/pubs/IGS08_The_IGS_Realization_of_ITRF2008.pdf",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:43 GMT"
+        ],
+        [
+          "Last-Modified",
+          "Wed, 14 Nov 2012 21:08:20 GMT"
+        ],
+        [
+          "ETag",
+          "\"cb632-4ce7aef1f9900\""
+        ],
+        [
+          "Content-Length",
+          "833074"
+        ],
+        [
+          "Content-Type",
+          "application/pdf"
+        ]
+      ],
+      "sha256": "dcb14570f56e083ab5017db919b36253024f144d3be20ea4db6410b7dcbcf5f3",
+      "bytes": 833074,
+      "file": "igs_igs08.pdf",
+      "elapsed_s": 2.44662631675601
+    },
+    "ign_itrf2020.html": {
+      "url": "https://itrf.ign.fr/en/solutions/itrf2020",
+      "request_start_UTC": "2026-12-11T04:36:53.418554+00:00",
+      "received_complete_UTC": null,
+      "formal_publication_UTC": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "elapsed_s": 21.424776028841734
+    },
+    "esa_NAV_definition.html": {
+      "url": "https://swarmhandbook.earth.esa.int/catalogue/SW_GPSxNAV_1B",
+      "request_start_UTC": "2026-12-11T04:36:54.153859+00:00",
+      "received_complete_UTC": null,
+      "formal_publication_UTC": null,
+      "error": "HTTP Error 403: Forbidden",
+      "elapsed_s": 1.1378726996481419
+    },
+    "esa_MOD_definition.html": {
+      "url": "https://swarm-disc.github.io/product-catalogue-tools/SW_MODx_SC_1B.html",
+      "request_start_UTC": "2026-12-11T04:36:55.289345+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:55.813323+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-disc.github.io/product-catalogue-tools/SW_MODx_SC_1B.html",
+      "response_headers": [
+        [
+          "Content-Length",
+          "3081"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "Last-Modified",
+          "Tue, 29 Sep 2026 10:15:59 GMT"
+        ],
+        [
+          "ETag",
+          "\"6abb8fdf-c09\""
+        ],
+        [
+          "expires",
+          "Fri, 11 Dec 2026 04:45:45 GMT"
+        ],
+        [
+          "Cache-Control",
+          "max-age=600"
+        ],
+        [
+          "Age",
+          "0"
+        ],
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:45 GMT"
+        ]
+      ],
+      "sha256": "6ebcf69cd47daf3be09901e29c42a523dde36b086dd4714471a31ec422be229a",
+      "bytes": 3081,
+      "file": "esa_MOD_definition.html",
+      "elapsed_s": 0.5239988155663013
+    },
+    "esa_COM_definition.html": {
+      "url": "https://swarm-disc.github.io/product-catalogue-tools/SW_SP3xCOM_2_.html",
+      "request_start_UTC": "2026-12-11T04:36:55.291909+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:55.832997+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-disc.github.io/product-catalogue-tools/SW_SP3xCOM_2_.html",
+      "response_headers": [
+        [
+          "Content-Length",
+          "4879"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "Last-Modified",
+          "Tue, 29 Sep 2026 10:15:59 GMT"
+        ],
+        [
+          "ETag",
+          "\"6abb8fdf-130f\""
+        ],
+        [
+          "expires",
+          "Fri, 11 Dec 2026 04:45:45 GMT"
+        ],
+        [
+          "Cache-Control",
+          "max-age=600"
+        ],
+        [
+          "Age",
+          "0"
+        ],
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:45 GMT"
+        ]
+      ],
+      "sha256": "17af080affd5558319a2ed7da5dd89515231fe42df96cba03d3dc8d65e78b4b7",
+      "bytes": 4879,
+      "file": "esa_COM_definition.html",
+      "elapsed_s": 0.5410983450710773
+    }
+  },
+  "findings": {
+    "noaa45": {
+      "issue_UTC": "2026-12-11T00:00:00Z",
+      "daily_Ap": {
+        "first": "2026-12-11",
+        "last": "2027-01-24",
+        "count": 45
+      },
+      "daily_F107": {
+        "first": "2026-12-11",
+        "last": "2027-01-24",
+        "count": 45
+      },
+      "F107_observed_distance_equivalence": "UNVERIFIED",
+      "three_hour_Ap": false
+    },
+    "noaa3": {
+      "issue_UTC": "2026-12-11T00:30:00Z",
+      "three_hour_Kp_rows": 8,
+      "three_hour_Ap": false
+    },
+    "nrc_gap_date": [
+      {
+        "obs_UTC": "2026-05-09T17:00:00Z",
+        "observed_sfu": 121.5,
+        "adjusted_sfu": 123.8,
+        "receipt_publication_UTC": null
+      }
+    ],
+    "nrc_substituted_into_gfz": false,
+    "gfz_gap_recheck": [
+      [
+        "2026-05-09T00:00:00Z",
+        -1.0
+      ]
+    ]
+  },
+  "existing_ESA_raw_evidence": {
+    "data/raw/swarm_a_slr_v87/esa_level1b_product_definition.pdf": "da83898d9008a78fa898a87622b019aa91f44a74717a1a988755a39c656129b4",
+    "data/raw/swarm_a_slr_v88/esa_algorithms_retry.pdf": "db5b9cb4632c476bf0b48ba2c0d40306c5420e5680ae7ae78db35dce2905ea91"
+  },
+  "raw_header_receipt_SHA256": "0d55aaec53d5bb4026cc09bbedb0f7f64b4738fc210523e930777056c24fb51c"
+}

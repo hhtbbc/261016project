@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V108）：完成 12 月 11 日最新 FAST GPSxNAV/MOD 实际接收，原件共 11,375,317 字节。机器时钟 TIME_ERROR，正式接收截止未登记。因果天气、坐标参考点、EOP 和最终 SP3 仍阻塞。新增冻结协议及9项通过的合成测试，正式传播0次。见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V108.md。
+
 > 最新（V107）：两日 ESA FAST GPSxNAV/MOD 实物均已核验，发布时间、参考点/框架和 GFZ 驱动未闭合，未开始业务导航轨道传播。新六小时合成质量实验使既有窗口 RMS 降低 0.11 m。保留 SGP4 和正式门禁。见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V107.md。
 
 > 最新（V106）：两日期四条六小时理想初态传播完成。仅换 SP3 起点后，六小时 RMS 降低 95.60%–99.01%。Direct 在两日期同理想初态下都落后冻结 NRLMSISE-00。MOD 0601 两份已取得但未准入 I1，保留 SGP4 为业务基线。见 reports/SWARM_INITIAL_STATE_COMPARISON_V106.md。

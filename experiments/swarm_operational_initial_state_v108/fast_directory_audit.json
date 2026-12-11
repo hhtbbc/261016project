@@ -1,0 +1,697 @@
+{
+  "catalogs": {
+    "swarm": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm",
+      "request_start_UTC": "2026-12-11T04:35:32.332897+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:33.340576+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:22 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "b2845e06dc6e4f795e7dcdd7e2379fbc01f7fb1c3ebf68fed77dd386a6aaf6a3",
+      "bytes": 1000,
+      "file": "listing_swarm.json",
+      "elapsed_s": 1.0077048540115356,
+      "success": true,
+      "returned": 6,
+      "pagination": null,
+      "directory_names": [
+        "Advanced",
+        "Fast",
+        "Level1b",
+        "Level2daily",
+        "Level2longterm",
+        "Multimission"
+      ]
+    },
+    "swarm/Fast": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast",
+      "request_start_UTC": "2026-12-11T04:35:33.341014+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:34.136786+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:23 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "c08191fcb187b3f127339d38dfa37f28022974c941fdabca3d328f2f762c6b18",
+      "bytes": 366,
+      "file": "listing_swarm_Fast.json",
+      "elapsed_s": 0.7957971431314945,
+      "success": true,
+      "returned": 2,
+      "pagination": null,
+      "directory_names": [
+        "Level1b",
+        "Level2"
+      ]
+    },
+    "swarm/Fast/Level1b": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b",
+      "request_start_UTC": "2026-12-11T04:35:34.137164+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:34.942248+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:24 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "dece225c17792c7bb412ccabaf5af5644b0a1babac5fbe7cad6026a7347003be",
+      "bytes": 2583,
+      "file": "listing_swarm_Fast_Level1b.json",
+      "elapsed_s": 0.8051076680421829,
+      "success": true,
+      "returned": 15,
+      "pagination": null,
+      "directory_names": [
+        "ASMxAUX",
+        "EFIxLPI",
+        "EFIx_LP",
+        "GPSxNAV",
+        "GPSx_RN",
+        "GPSx_RO",
+        "LP_x_CA",
+        "MAGx_CA",
+        "MAGx_HR",
+        "MAGx_LR",
+        "MODx_SC",
+        "SC_xDYN",
+        "STRxATT",
+        "STRxEPF",
+        "VFMxAUX"
+      ]
+    },
+    "swarm/Fast/Level1b/GPSxNAV": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FGPSxNAV",
+      "request_start_UTC": "2026-12-11T04:35:34.942654+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:35.749518+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FGPSxNAV",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:25 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "b2a87f3930a48e1698c543f8eda96e07f455892cabfc36cef82d66f177ee1118",
+      "bytes": 570,
+      "file": "listing_swarm_Fast_Level1b_GPSxNAV.json",
+      "elapsed_s": 0.8068893514573574,
+      "success": true,
+      "returned": 3,
+      "pagination": null,
+      "directory_names": [
+        "Sat_A",
+        "Sat_B",
+        "Sat_C"
+      ]
+    },
+    "swarm/Fast/Level1b/GPSxNAV/Sat_A": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FGPSxNAV%2FSat_A",
+      "request_start_UTC": "2026-12-11T04:35:35.749919+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:43.534066+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FGPSxNAV%2FSat_A",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:32 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "1a7b18bd6abf614b786794ebc0121b08dae2b7ee695a70d5e2780c51571fe6ff",
+      "bytes": 174051,
+      "file": "listing_swarm_Fast_Level1b_GPSxNAV_Sat_A.json",
+      "elapsed_s": 7.784183107316494,
+      "success": true,
+      "returned": 586,
+      "pagination": null,
+      "directory_names": []
+    },
+    "swarm/Fast/Level1b/MODx_SC": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FMODx_SC",
+      "request_start_UTC": "2026-12-11T04:35:43.536350+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:44.356224+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FMODx_SC",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:33 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "07f7272fe9396f17bef9bb8da3e7013af96bd1d6d9b17aca0855424e587c9a0e",
+      "bytes": 570,
+      "file": "listing_swarm_Fast_Level1b_MODx_SC.json",
+      "elapsed_s": 0.8198966979980469,
+      "success": true,
+      "returned": 3,
+      "pagination": null,
+      "directory_names": [
+        "Sat_A",
+        "Sat_B",
+        "Sat_C"
+      ]
+    },
+    "swarm/Fast/Level1b/MODx_SC/Sat_A": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FMODx_SC%2FSat_A",
+      "request_start_UTC": "2026-12-11T04:35:44.356620+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:47.960535+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FFast%2FLevel1b%2FMODx_SC%2FSat_A",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:34 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "092122dc73dfbb27f4c2c5d214feded1fd125b62bf5e26da7c3bd54b57358d52",
+      "bytes": 174077,
+      "file": "listing_swarm_Fast_Level1b_MODx_SC_Sat_A.json",
+      "elapsed_s": 3.603943172842264,
+      "success": true,
+      "returned": 586,
+      "pagination": null,
+      "directory_names": []
+    },
+    "swarm/Level1b": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b",
+      "request_start_UTC": "2026-12-11T04:35:47.962511+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:48.779759+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:38 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "694bea6a56e8f4d6ffd99c6c4e75272781a28c833680f31021c71017d93c8ae7",
+      "bytes": 416,
+      "file": "listing_swarm_Level1b.json",
+      "elapsed_s": 0.817279014736414,
+      "success": true,
+      "returned": 2,
+      "pagination": null,
+      "directory_names": [
+        "Entire_mission_data",
+        "Latest_baselines"
+      ]
+    },
+    "swarm/Level1b/Latest_baselines": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines",
+      "request_start_UTC": "2026-12-11T04:35:48.780144+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:50.035101+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:39 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "fc345481a51f0e4eaec50240c037c4ab3313c759722968be304d961836c35b89",
+      "bytes": 5896,
+      "file": "listing_swarm_Level1b_Latest_baselines.json",
+      "elapsed_s": 1.2549819238483906,
+      "success": true,
+      "returned": 31,
+      "pagination": null,
+      "directory_names": [
+        "ASMxAUX",
+        "EFIxLPI",
+        "EFIx_LP",
+        "GPSxNAV",
+        "GPSx_RN",
+        "GPSx_RO",
+        "LP_x_CA",
+        "MAGx_CA",
+        "MAGx_HR",
+        "MAGx_LR",
+        "MODx_SC",
+        "ORBCNT",
+        "SC_xDYN",
+        "STRxATT",
+        "STRxEPF",
+        "VFMxAUX"
+      ]
+    },
+    "swarm/Level1b/Latest_baselines/MODx_SC": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC",
+      "request_start_UTC": "2026-12-11T04:35:50.035536+00:00",
+      "received_complete_UTC": "2026-12-11T04:35:51.684395+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:41 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "effa306a7e5b2a88d19f9056195f98e9e003942e0b49b4b58a6f1587f2b9a37c",
+      "bytes": 606,
+      "file": "listing_swarm_Level1b_Latest_baselines_MODx_SC.json",
+      "elapsed_s": 1.6488787271082401,
+      "success": true,
+      "returned": 3,
+      "pagination": null,
+      "directory_names": [
+        "Sat_A",
+        "Sat_B",
+        "Sat_C"
+      ]
+    },
+    "swarm/Level1b/Latest_baselines/MODx_SC/Sat_A": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC%2FSat_A",
+      "request_start_UTC": "2026-12-11T04:35:51.684721+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:01.990582+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC%2FSat_A",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:42 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "1e8ecb7a5b17a3d7eb9f02970ef35fdc65ca63022fbae6f33e35bed65dbda2ba",
+      "bytes": 1468724,
+      "file": "listing_swarm_Level1b_Latest_baselines_MODx_SC_Sat_A.json",
+      "elapsed_s": 10.305895239114761,
+      "success": true,
+      "returned": 4753,
+      "pagination": null,
+      "directory_names": []
+    },
+    "swarm/Level2daily": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily",
+      "request_start_UTC": "2026-12-11T04:36:02.003387+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:02.812349+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:52 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "b732b3f2be5cfbbdc7d80b7ea4d24ca05e78d6803aac751d0537081bed208df6",
+      "bytes": 424,
+      "file": "listing_swarm_Level2daily.json",
+      "elapsed_s": 0.8089792802929878,
+      "success": true,
+      "returned": 2,
+      "pagination": null,
+      "directory_names": [
+        "Entire_mission_data",
+        "Latest_baselines"
+      ]
+    },
+    "swarm/Level2daily/Latest_baselines": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines",
+      "request_start_UTC": "2026-12-11T04:36:02.812712+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:03.634786+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:53 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "36d30a2abd651e29518d2aac0fd6659859b013138f09c408cf55a1fdbdebc983",
+      "bytes": 6883,
+      "file": "listing_swarm_Level2daily_Latest_baselines.json",
+      "elapsed_s": 0.8220992088317871,
+      "success": true,
+      "returned": 37,
+      "pagination": null,
+      "directory_names": [
+        "ACC",
+        "AEJ",
+        "AOB",
+        "DNS",
+        "EEF",
+        "EFI",
+        "FAC",
+        "IBI",
+        "IPD",
+        "MIT",
+        "NIX",
+        "PC1",
+        "POD",
+        "PPI",
+        "TEC",
+        "TIX",
+        "ULF",
+        "WHI"
+      ]
+    },
+    "swarm/Level2daily/Latest_baselines/POD": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD",
+      "request_start_UTC": "2026-12-11T04:36:03.635283+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:04.438540+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:54 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "b07e92c147356403985868d643f2293ff16e77438b48bbfb979687e2cbd9bb00",
+      "bytes": 592,
+      "file": "listing_swarm_Level2daily_Latest_baselines_POD.json",
+      "elapsed_s": 0.8032814152538776,
+      "success": true,
+      "returned": 3,
+      "pagination": null,
+      "directory_names": [
+        "KIN",
+        "RD",
+        "VAL"
+      ]
+    },
+    "swarm/Level2daily/Latest_baselines/POD/RD": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD",
+      "request_start_UTC": "2026-12-11T04:36:04.438915+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:05.245332+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:54 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "ba0fa1cca6e48aed67a92c22ed9496ab6b85005a5fd224466a12e778aa65e5f9",
+      "bytes": 618,
+      "file": "listing_swarm_Level2daily_Latest_baselines_POD_RD.json",
+      "elapsed_s": 0.8064409233629704,
+      "success": true,
+      "returned": 3,
+      "pagination": null,
+      "directory_names": [
+        "Sat_A",
+        "Sat_B",
+        "Sat_C"
+      ]
+    },
+    "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A",
+      "request_start_UTC": "2026-12-11T04:36:05.245702+00:00",
+      "received_complete_UTC": "2026-12-11T04:36:30.622638+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:34:57 GMT"
+        ],
+        [
+          "Transfer-Encoding",
+          "chunked"
+        ],
+        [
+          "Content-Type",
+          "text/html; charset=UTF-8"
+        ]
+      ],
+      "sha256": "02d9668b4558b8acf78ac8c7b77edb18a6decdc4924b001104c9386cbf6bcab7",
+      "bytes": 1807152,
+      "file": "listing_swarm_Level2daily_Latest_baselines_POD_RD_Sat_A.json",
+      "elapsed_s": 25.376970820128918,
+      "success": true,
+      "returned": 5792,
+      "pagination": null,
+      "directory_names": []
+    }
+  },
+  "latest": {
+    "GPSxNAV": [
+      {
+        "mtime": 1796932737,
+        "size": 3418035,
+        "name": "SW_FAST_GPSANAV_1B_20261210T132021_20261210T192821_0602.ZIP",
+        "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20261210T132021_20261210T192821_0602.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      },
+      {
+        "mtime": 1796961040,
+        "size": 4416149,
+        "name": "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+        "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    ],
+    "FAST_MOD": [
+      {
+        "mtime": 1796932732,
+        "size": 5384249,
+        "name": "SW_FAST_MODA_SC_1B_20261210T132021_20261210T192821_0602.ZIP",
+        "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20261210T132021_20261210T192821_0602.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      },
+      {
+        "mtime": 1796961032,
+        "size": 6959168,
+        "name": "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+        "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    ],
+    "OPER_MOD": [
+      {
+        "mtime": 1796896908,
+        "size": 4332444,
+        "name": "SW_OPER_MODA_SC_1B_20261206T000000_20261206T235959_0602.ZIP",
+        "path": "swarm/Level1b/Latest_baselines/MODx_SC/Sat_A/SW_OPER_MODA_SC_1B_20261206T000000_20261206T235959_0602.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      },
+      {
+        "mtime": 1796948213,
+        "size": 4332587,
+        "name": "SW_OPER_MODA_SC_1B_20261207T000000_20261207T235959_0602.ZIP",
+        "path": "swarm/Level1b/Latest_baselines/MODx_SC/Sat_A/SW_OPER_MODA_SC_1B_20261207T000000_20261207T235959_0602.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    ],
+    "SP3COM": [
+      {
+        "mtime": 1793019461,
+        "size": 440026,
+        "name": "SW_OPER_SP3ACOM_2__20261005T235942_20261006T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20261005T235942_20261006T235942_0203.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      },
+      {
+        "mtime": 1793019463,
+        "size": 440200,
+        "name": "SW_OPER_SP3ACOM_2__20261006T235942_20261007T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20261006T235942_20261007T235942_0203.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    ]
+  },
+  "selected": {
+    "GPSxNAV": {
+      "mtime": 1796961040,
+      "size": 4416149,
+      "name": "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "path": "swarm/Fast/Level1b/GPSxNAV/Sat_A/SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "is_dir": false,
+      "is_readable": true,
+      "is_writable": false,
+      "is_executable": false,
+      "more": 0
+    },
+    "FAST_MOD": {
+      "mtime": 1796961032,
+      "size": 6959168,
+      "name": "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "path": "swarm/Fast/Level1b/MODx_SC/Sat_A/SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "is_dir": false,
+      "is_readable": true,
+      "is_writable": false,
+      "is_executable": false,
+      "more": 0
+    }
+  },
+  "selected_rule": "latest common native start across ESA FAST NAV and MOD, no readiness inference from file times",
+  "evaluation_search": "current final archive only; no new final SP3 downloaded",
+  "raw_header_receipt_SHA256": "129b3e6fe6279154c20bfa5d81cc5e402e07ab6179d7e200e0495a2afc092004"
+}

@@ -1,0 +1,46 @@
+{
+  "status": "BLOCKED",
+  "formal_origin_UTC": null,
+  "formal_propagation_count": 0,
+  "RHS": 0,
+  "gates": {
+    "01_FAST_receipt": {
+      "status": "BLOCKED_AT_ORIGIN",
+      "bytes_received": true,
+      "evidence": "Both read-only adjtimex samples have TIME_ERROR; UTC uncertainty unverified; t0 unset."
+    },
+    "02_TLE_receipt": {
+      "status": "BLOCKED",
+      "evidence": "No same-window TLE intake for these unadmitted FAST inputs."
+    },
+    "03_frame_and_reference_point": {
+      "status": "BLOCKED",
+      "evidence": "GPSxNAV realization and both FAST reference points are unresolved; no certified product-level IGS08 to IGc20 bridge."
+    },
+    "04_common_6D_state": {
+      "status": "BLOCKED",
+      "evidence": "No authorized frame/point bridge or origin state receipts. Existing frozen EOP is also outside the December window.",
+      "frozen_IERS_B_last_UTC": "2026-09-11T00:00:00.000"
+    },
+    "05_weather": {
+      "status": "BLOCKED",
+      "evidence": "Current/future 3-hour Ap and forecast flux scale proof missing. No real OPERATIONAL_CAUSAL driver frozen."
+    },
+    "06_dynamics": {
+      "status": "PASS_PROTOCOL_ONLY",
+      "evidence": "Unified V106 compiled EGM2008 40 and historical force settings identified; not run."
+    },
+    "07_SP3_reference": {
+      "status": "BLOCKED",
+      "evidence": "Latest final SP3 listing ends in October; no complete December-window final archive.",
+      "latest_SP3": [
+        "SW_OPER_SP3ACOM_2__20261005T235942_20261006T235942_0203.ZIP",
+        "SW_OPER_SP3ACOM_2__20261006T235942_20261007T235942_0203.ZIP"
+      ]
+    },
+    "08_freeze": {
+      "status": "BLOCKED",
+      "evidence": "Protocol is fixed, but a formal experiment freeze requires every input receipt and a common t0."
+    }
+  }
+}

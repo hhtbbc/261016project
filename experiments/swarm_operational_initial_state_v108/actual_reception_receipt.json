@@ -1,0 +1,89 @@
+{
+  "clock_before": {
+    "utc": "2026-12-11T04:35:32.332725+00:00",
+    "clock": "CLOCK_REALTIME",
+    "kernel_adjtimex_state": 5,
+    "ntp_kernel_state": "TIME_ERROR",
+    "independent_traceable_uncertainty_s": null,
+    "hostname_sha256": "65e98a88838ee6868ea4d40142844c59579ce9c02d5a46535f11c827760479e6"
+  },
+  "clock_after": {
+    "utc": "2026-12-11T04:37:43.863535+00:00",
+    "clock": "CLOCK_REALTIME",
+    "kernel_adjtimex_state": 5,
+    "ntp_kernel_state": "TIME_ERROR",
+    "independent_traceable_uncertainty_s": null,
+    "hostname_sha256": "65e98a88838ee6868ea4d40142844c59579ce9c02d5a46535f11c827760479e6"
+  },
+  "assets": {
+    "GPSxNAV": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FGPSxNAV%2FSat_A%2FSW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "request_start_UTC": "2026-12-11T04:36:30.641335+00:00",
+      "received_complete_UTC": "2026-12-11T04:37:10.338089+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FGPSxNAV%2FSat_A%2FSW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:21 GMT"
+        ],
+        [
+          "Content-Disposition",
+          "attachment; filename=\"SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP\""
+        ],
+        [
+          "Content-Length",
+          "4416149"
+        ],
+        [
+          "Content-Type",
+          "application/zip"
+        ]
+      ],
+      "sha256": "8de267c78d2211046cdf247eac9ec4364096c122bf970f4d88b0141287e76d05",
+      "bytes": 4416149,
+      "file": "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "elapsed_s": 39.696782384067774,
+      "product": "GPSxNAV",
+      "listed_name": "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "directory_mtime_unix": 1796961040
+    },
+    "FAST_MOD": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FMODx_SC%2FSat_A%2FSW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "request_start_UTC": "2026-12-11T04:36:30.641899+00:00",
+      "received_complete_UTC": "2026-12-11T04:37:43.861358+00:00",
+      "formal_publication_UTC": null,
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FFast%2FLevel1b%2FMODx_SC%2FSat_A%2FSW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "response_headers": [
+        [
+          "Date",
+          "Fri, 11 Dec 2026 04:35:21 GMT"
+        ],
+        [
+          "Content-Disposition",
+          "attachment; filename=\"SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP\""
+        ],
+        [
+          "Content-Length",
+          "6959168"
+        ],
+        [
+          "Content-Type",
+          "application/zip"
+        ]
+      ],
+      "sha256": "0bb679db0ce171e1af6ebeda0bd941833c46291bfabc0e6ac0882c534bd50dfb",
+      "bytes": 6959168,
+      "file": "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "elapsed_s": 73.2194804996252,
+      "product": "FAST_MOD",
+      "listed_name": "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP",
+      "directory_mtime_unix": 1796961032
+    }
+  },
+  "wall_s": 131.53091175481677,
+  "peak_RSS_MiB": 441.61328125,
+  "raw_header_receipt_SHA256": "0279695d0223b9a2f884c7b0d946b431f35520f0219f4d97f3677ad1fd8a7884"
+}

@@ -1,0 +1,56 @@
+{
+  "mode": "PRE_REGISTERED_PROTOCOL_ONLY",
+  "actual_t0_UTC": null,
+  "admission": "BLOCKED",
+  "satellite": {
+    "name": "Swarm-A",
+    "NORAD": 39452,
+    "SP3": "L47"
+  },
+  "duration_s": 21600,
+  "output_spacing_s": 60,
+  "exact_common_samples": 361,
+  "start_selection": "Predetermine cutoff on established product epoch phase; no use of future SP3 positions. Accept assets only with origin-visible receipts.",
+  "groups": {
+    "B0": "RK45 / TLE through SGP4 TEME state at t0",
+    "B1": "RK45 / GPSxNAV",
+    "B2": "RK45 / FAST MOD",
+    "B3": "SGP4 WGS72 using exactly the B0 TLE"
+  },
+  "state_age_s_max": 43200,
+  "forecast_state_reference_frame": "GCRS",
+  "force_model": "V106 H6 EGM2008 compiled 40x40 + ERFA Sun/Moon, synthetic aero",
+  "force_config_sha256": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+  "gravity_kernel_SHA256": "0f054b1e624d8a965bcf429f25c3ad00c50f96603b4b219644ad768b681714d8",
+  "rk45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15
+  },
+  "aero": {
+    "mass_kg": 400,
+    "Cd": 2.2,
+    "area_m2": 1,
+    "wind": "zero ITRS"
+  },
+  "driver": "NRLMSISE-00 pymsis version=0; t0-frozen records, bucket changes only inside eligible timeline",
+  "evaluations": {
+    "horizons_s": [
+      3600,
+      10800,
+      21600
+    ],
+    "absolute_reference": "product comparison, shared GNSS",
+    "R_A_C_basis": "final SP3 GCRS position and velocity at each matched epoch"
+  },
+  "explicit_publication": "Do not infer publication from HTTP Date, file mtime or HDR creation.",
+  "evaluation_access": "Final SP3 only used for scoring, never passed to solver or parameter selection.",
+  "configuration_kind": "Protocol SHA is auditable, not a run-freeze receipt."
+}

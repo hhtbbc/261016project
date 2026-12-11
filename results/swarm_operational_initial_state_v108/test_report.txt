@@ -1,0 +1,15 @@
+test_bounded_aging_window_requires_additional_bins (test_swarm_operational_state_v108.CausalTests) ... ok
+test_every_query_minute_and_cross_midnight (test_swarm_operational_state_v108.CausalTests) ... ok
+test_late_revisions_do_not_mutate_frozen_schedule (test_swarm_operational_state_v108.CausalTests) ... ok
+test_missing_future_slot_and_query_outside_span (test_swarm_operational_state_v108.CausalTests) ... ok
+test_no_future_observation_adjusted_flux_kp_or_sentinel (test_swarm_operational_state_v108.CausalTests) ... ok
+test_version_zero_backend_accepts_only_the_frozen_timeline (test_swarm_operational_state_v108.CausalTests) ... ok
+test_freeze_commits_config_driver_and_shared_tle (test_swarm_operational_state_v108.FreezeTests) ... ok
+test_no_missing_clock_no_past_proof_or_reference_point (test_swarm_operational_state_v108.FreezeTests) ... ok
+test_velocity_roundtrip_and_earth_rotation_term (test_swarm_operational_state_v108.FreezeTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.631s
+
+OK
+wall_s=1.002157 peak_RSS_MiB=145.961 RHS=0

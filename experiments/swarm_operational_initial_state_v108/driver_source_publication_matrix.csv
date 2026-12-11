@@ -1,0 +1,9 @@
+input,source,issued_UTC,local_receipt_UTC,valid_coverage,raw_SHA256,status
+Fobs historical,GFZ JSON,,2026-12-11T04:36:52.203919+00:00,2026-05-09,81dcd58b11bed74b2826558e006a69f1a9f7cf5a0deccb8609282ab225bd1d5b,−1 missing value reconfirmed
+Fobs historical and previous-day source candidate,NRCan/DRAO,,2026-12-11T04:37:10.352888+00:00,2026-05-09 17:00 UTC 121.5 sfu observed,bb1fffe59c81595b85201e04ff6c094bde9ca150d753758ef9d4caf3df562ddd,Different measurement time from local-noon; daily selection and historical publication unverified; not substituted
+Daily F10.7 forecast,NOAA SWPC,2026-12-11T00:00:00Z,2026-12-11T04:36:50.675895+00:00,2026-12-11 to 2027-01-24,1209e07fa472f1d4c7e5ccb97984c5090b6c9cba5b5abc07fdce626ff6bb7481,45 dates; observed-distance Fobs convention unverified
+Daily planetary Ap forecast,NOAA SWPC,2026-12-11T00:00:00Z,2026-12-11T04:36:50.675895+00:00,2026-12-11 to 2027-01-24,1209e07fa472f1d4c7e5ccb97984c5090b6c9cba5b5abc07fdce626ff6bb7481,"Daily only, not 3-hour ap"
+3-hour Kp forecast,NOAA SWPC,2026-12-11T00:30:00Z,2026-12-11T04:36:50.532629+00:00,2026-12-11 to 2026-12-13,1b24b42764db314178157b8c600849fa1a6ad1bd6882142b55372b088697ffe0,Kp is not a direct MSIS ap input
+Historical/current 3-hour ap,GFZ,,2026-12-11T04:40:04.964759+00:00,Rolling latest 30 days,a3ca0b7c8eef9fd2f0d94f92265c17cbe74c8157cfd84921c3b1cc802deeb8a0,"Latest future bins contain -1, no first-release per bin and no future native ap forecast"
+Daily Ap and historical Fobs,GFZ,,2026-12-11T04:40:05.725177+00:00,Rolling latest 30 days,74d57c64f819cc2fcf4ee2313455ddc7311ecd01d8bc362d44ba1fc06ec3b71a,Latest incomplete day missing daily values; no 81-day snapshot at origin
+Centered81 F10.7A,Origin-frozen matched observations plus official forecasts,,,D−40 through D+40 inclusive for each output UTC day,,BLOCKED for actual inputs; no conversion or substitution enabled

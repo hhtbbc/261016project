@@ -35,3 +35,5 @@ V105 实际状态。M2 完成原 TLE 瞬时初态不变的两条 EGM2008 90 阶�
 V106 实际状态。M2 完成两日期四条六小时 SP3 理想初态受控传播。经验大气和 Direct 的累计 RMS 随初态改善降低 95.60%–99.01%，但 Direct 在两日期的六小时 RMS 均高于同初态的经验大气。两份 MOD 0601 已取得，发布时效、参考点登记与共享信息使其未获 I1 准入。M4 增加独立初态准入表、理想精度边界与灵敏度结果。继续以 SGP4 为业务基线，下一项优先取得起点可用的独立高精度 P/V。M3 全流程效率和 M5 正式验证仍待完成。见 reports/SWARM_INITIAL_STATE_COMPARISON_V106.md。
 
 V107 实际状态。两个新历史窗口取得 ESA FAST GPSxNAV、FAST MOD、最终 SP3 及同期 0602 质量和姿态实物。未取得历史发布时间，参考点与坐标实现未闭合且两个日期的中心 81 日 GFZ 驱动缺数据，导航初态业务准入为零。完成固定 +0.4 kg 的新六小时质量灵敏度传播，结果为亚米级。M4 增加 FAST 源和原生闭合证据，保留 SGP4 与 M5 门禁。优先前瞻记录 FAST 到达凭证并冻结可用驱动。见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V107.md。
+
+V108 实际状态。M4 增加最新 FAST GPSxNAV/MOD 原件接收、独立 ZIP/HDR/SP3 核验和可哈希的因果驱动及四组冻结协议。接收时钟未获误差界，参考点与地球框架桥、因果 EOP、天气驱动和对应最终 SP3 未闭合。未冻结 t0 或执行正式轨道实验。M2 与 M5 不升级。下一步先在可审计时钟上同时冻结 FAST/TLE 与配套输入，再用最终 SP3 独立评分。详见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V108.md。
