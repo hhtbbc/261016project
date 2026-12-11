@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V106）：两日期四条六小时理想初态传播完成。仅换 SP3 起点后，六小时 RMS 降低 95.60%–99.01%。Direct 在两日期同理想初态下都落后冻结 NRLMSISE-00。MOD 0601 两份已取得但未准入 I1，保留 SGP4 为业务基线。见 reports/SWARM_INITIAL_STATE_COMPARISON_V106.md。
+
 > 最新（V105）：两日期 EGM2008 90 阶六小时传播完成。相对 40 阶累计 RMS 分别增加 2.08 m（3 月）和 4.64 m（1 月），SGP4 两日仍最低。保留 40 阶冻结对照和 90 阶敏感性工具。3 月同期 0601 气动证据已补齐原件，正式门禁保持。见 reports/SWARM_HIGH_DEGREE_GRAVITY_V105.md。
 
 > 最新（V104）：两日期四条六小时适配传播完成。Direct 适配在 3 月改善 5.98%，1 月恶化 121.61%；SGP4 两日仍为最低。保留原始初态，优先核验更高阶引力及同期气动证据。见 reports/SWARM_ORBIT_INITIAL_ADAPTATION_V104.md。

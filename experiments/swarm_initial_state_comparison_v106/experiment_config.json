@@ -1,0 +1,15 @@
+{
+  "dates": ["2023-03-24", "2023-01-04"],
+  "origin_UTC": "06:59:52",
+  "duration_s": 21600,
+  "output_step_s": 60,
+  "initial_sources": {"I0":"V98 original TLE state", "I1":"official native PV, compatible reference point and no later record", "I2":"same SP3 native t0 PV, oracle diagnostic"},
+  "aero": {"mass_kg":400,"Cd":2.2,"area_m2":1,"wind":"zero ITRS"},
+  "RK45": {"rtol":1e-12,"atol":[1e-5,1e-5,1e-5,1e-8,1e-8,1e-8],"max_step":15},
+  "gravity": "EGM2008 degree and order 40",
+  "compiled_regression": {"probe_force_m_s2":2e-12,"span_s":120,"position_m":0.0001,"velocity_m_s":1e-7},
+  "position_perturbations_m":[1,10,100],
+  "velocity_perturbations_m_s":[0.001,0.01,0.1],
+  "history_D_reuse": "Require anchored identical run inputs including prepared Direct array identity and same frame and solver",
+  "labels":["CONDITIONAL_HINDCAST","SP3_REFERENCE_INITIAL_STATE","ORACLE_INITIALIZATION_DIAGNOSTIC","END_TO_END_SPEEDUP_NOT_YET_MEASURED"]
+}

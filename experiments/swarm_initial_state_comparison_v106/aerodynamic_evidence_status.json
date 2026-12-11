@@ -1,0 +1,24 @@
+{
+  "prior_V105_SHA256": "5df5d7d7bf8b750deb785bcaaeaa9595601dd43b228e5de3b6575500016f5b9e",
+  "source": "experiments/swarm_high_degree_gravity_v105/aerodynamic_evidence_status.json",
+  "march24_mass_kg": [
+    400.345,
+    400.447
+  ],
+  "january4_mass_kg": [
+    400.717,
+    400.808
+  ],
+  "march24_maneuver_Id4_rows": 2325,
+  "january4_maneuver_Id4_rows": 14265,
+  "march24_positive_dt_thr_rows": 0,
+  "january4_positive_dt_thr_rows": 49,
+  "quaternion": "raw metadata ITRF <- S/C; active/passive and component order UNKNOWN for 0601",
+  "Flags_q_SyncStatus": "UNKNOWN: Issue 5.13 alone does not establish applicable product-version semantics",
+  "Maneuver_Id4": "UNKNOWN: unverified AUXAORBMAN version and codebook",
+  "effective_area": "UNKNOWN: orbit-frame vectors do not establish exposed projected area or matching reference area",
+  "Cd_and_reference_area": "UNKNOWN: needs matching gas-surface and geometry model",
+  "thruster": "UNKNOWN: reported on-time and nominal force lack verified channel direction and net impulse",
+  "actual_force_changes": false,
+  "mass_uncertainty": null
+}

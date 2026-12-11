@@ -1796,3 +1796,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 项目 .venv310 CPU。运行 `scripts/prepare_high_degree_gravity_v105.py`、`scripts/run_swarm_high_degree_gravity_v105.py validate/short/DATE`、`scripts/analyze_swarm_high_degree_gravity_v105.py` 和 `scripts/audit_swarm_aerodynamics_v105.py`（均使用 python -Bu）。GCC 与环境见 experiments/swarm_high_degree_gravity_v105/README.md。首次预检气动对象参数错误已更正并保留日志，未影响正式传播。
 - 3月和1月六小时累计 RMS 分别为 2233.55 m 和 1504.55 m，比40阶增加 2.08 m 和 4.64 m。两条 8,666 RHS 均通过完整性检查，传播 449.00–455.61秒，峰值 164.64 MiB。3月 ESA 两份 0601 文件已核验，质量 400.345–400.447 kg，原机动码和实际气动仍待落实。
 - 保留现有40阶对照及SGP4，后续优先独立核验起点轨道信息和同期气动、机动证据。M5 门禁保持。本轮停止。报告 reports/SWARM_HIGH_DEGREE_GRAVITY_V105.md。
+
+## 2026-12-11 V106 独立初态准入及统一传播
+
+- 下载两日期的官方 MOD 0601 并验证 CRC 与 SHA，实际 ZIP 共 8,667,745 字节。两份是 2025 年重处理，且精确文件名均为评价 SP3 HDR 所列输入。未取得合格 I1；本轮没有运行 B1/D1，采用原生 SP3 t0 的 I2 诊断。
+- .venv310 CPU。运行 `scripts/acquire_swarm_initial_sources_v106.py`、`scripts/run_swarm_initial_state_comparison_v106.py prepare`、`scripts/audit_swarm_initial_sources_v106.py`、两日期 `scripts/run_swarm_initial_state_comparison_v106.py DATE B2|D2` 和 `scripts/analyze_swarm_initial_state_comparison_v106.py`（均 python -Bu）。编译40阶完整力与120秒回归通过，Hill 定向测试3项通过。
+- 3月 I2 B/D 六小时 RMS 66.43/97.12 m，1月14.82/35.47 m；仅改变初态带来 95.60%–99.01% 改善，但 Direct 在两日六小时均落后经验密度。四条合计34,664次有效RHS，单条443.0–449.5秒，峰值192.73 MiB。
+- 初态提升是两窗高收益方向，理想诊断无法证明业务优于 SGP4。下一步优先核验独立起点 P/V 的截止可用性及误差证据。保持正式门禁，V106 到此结束。报告 reports/SWARM_INITIAL_STATE_COMPARISON_V106.md。

@@ -1,0 +1,48 @@
+{
+  "listing_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC%2FSat_A",
+  "listing_bytes": 1468724,
+  "listing_sha256": "1e8ecb7a5b17a3d7eb9f02970ef35fdc65ca63022fbae6f33e35bed65dbda2ba",
+  "archive_budget_bytes": 12582912,
+  "dates": {
+    "20230324": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC%2FSat_A%2FSW_OPER_MODA_SC_1B_20230324T000000_20230324T235959_0601.ZIP",
+      "archive_sha256": "26be0cfb5e1652d223424661a9a3feaafdb3bc0b26e0cf2799ef11a377f5dcf4",
+      "archive_bytes": 4333937,
+      "listing_mtime_unix": 1752949893,
+      "members": {
+        ".sp3": {
+          "name": "SW_OPER_MODA_SC_1B_20230324T000000_20230324T235959_0601.sp3",
+          "bytes": 20997063,
+          "crc32": "7da9662c",
+          "sha256": "d1e37f6d7dc41f937da81539ef7927005566eb55e61da491918662150194a0a3"
+        },
+        ".hdr": {
+          "name": "SW_OPER_MODA_SC_1B_20230324T000000_20230324T235959_0601.HDR",
+          "bytes": 21227,
+          "crc32": "bbef68c4",
+          "sha256": "930ee7bc1278ac5c629679a639182ec8a4e52829d3a8d23532f459b2cc1b4090"
+        }
+      }
+    },
+    "20230104": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FMODx_SC%2FSat_A%2FSW_OPER_MODA_SC_1B_20230104T000000_20230104T235959_0601.ZIP",
+      "archive_sha256": "7c2c9b2540987723e573c99f2263adba754917d4b821ac2b642a2602861a37fb",
+      "archive_bytes": 4333808,
+      "listing_mtime_unix": 1752959252,
+      "members": {
+        ".sp3": {
+          "name": "SW_OPER_MODA_SC_1B_20230104T000000_20230104T235959_0601.sp3",
+          "bytes": 20997063,
+          "crc32": "e0dc8433",
+          "sha256": "09e4920a90c7496d69b1efa97dffa7c3f8255eb3f46d9e3a1069b86a28870555"
+        },
+        ".hdr": {
+          "name": "SW_OPER_MODA_SC_1B_20230104T000000_20230104T235959_0601.HDR",
+          "bytes": 21227,
+          "crc32": "5722f401",
+          "sha256": "92579265fb1d38cdeeb91cb9e117bb1f608d242c845751b94ff8b8598e38ce68"
+        }
+      }
+    }
+  }
+}
