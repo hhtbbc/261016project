@@ -1826,3 +1826,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 环境及验证：.venv310，单线程 CPU；python -B -m unittest discover -s tests，筛选 test_swarm_operational*，15 项通过，约 1.90 秒与 210316 KiB 峰值 RSS。
 - 入口：experiments/swarm_operational_orbit_v109/、scripts/audit_swarm_operational_orbit_v109.py、reports/SWARM_OPERATIONAL_ORBIT_V109.md。
 - 下一步：在已授权、可信授时主机上同步接收并记录各输入的最迟可信可用时间。
+
+## 2026-12-11：V110 可信 UTC 接收链
+
+- 目标：闭合统一起点输入。实现 Linux 只读授时预检、接收误差界、60 秒余量检查与完整预报桶验证。
+- 实际：当前主机未通过预检，FAST/TLE 未下载。NOAA 两种 45 天载荷逐日一致，EOP 状态标记复核，ESA SP3 目录仅查尾页。未冻结 t0，无轨道传播，RHS 0。
+- 验证：.venv310、单线程 CPU，python -B -m unittest discover -s tests 筛选 test_swarm_operational*；结果和资源见 experiments/swarm_operational_orbit_v110/verification.json。
+- 后续：需要已授权、具有可信 UTC 参考源的主机；详细阻塞见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。

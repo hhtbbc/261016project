@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V110）：加入只读授时预检及接收上界、完整预报桶门禁；NOAA 45 天文本与 JSON 逐日一致。时钟、FAST 六维、因果天气、EOP 正式准入及最终 SP3 仍阻塞。无 t0 和正式传播。见 reports/SWARM_OPERATIONAL_ORBIT_V110.md。
+
 > 最新（V109）：24 个 NOAA Kp 预报桶已完成官方 ap 换算；IERS EOP 数值覆盖诊断区间。UTC、FAST 产品坐标与参考点、完整因果天气及最终 SP3 未闭合。未冻结 t0，B0–B3 传播 0 次。见 reports/SWARM_OPERATIONAL_ORBIT_V109.md。
 
 > 最新（V108）：完成 12 月 11 日最新 FAST GPSxNAV/MOD 实际接收，原件共 11,375,317 字节。机器时钟 TIME_ERROR，正式接收截止未登记。因果天气、坐标参考点、EOP 和最终 SP3 仍阻塞。新增冻结协议及9项通过的合成测试，正式传播0次。见 reports/SWARM_OPERATIONAL_INITIAL_STATE_V108.md。

@@ -24,11 +24,12 @@ def samples():
             left=start+i*step
             right=left+step
             observed=right+timedelta(minutes=5)<=T0
-            issued=right+timedelta(minutes=1) if observed else T0-timedelta(minutes=6)
+            issued=right+timedelta(minutes=1) if observed else min(left, T0-timedelta(minutes=6))
             received=issued+timedelta(seconds=10)
             value=100+i if k=="Fobs" else 1+i
             output.append(DriverRecord(k,CONVENTION[k],left,right,value,
-                "OBSERVED" if observed else "OFFICIAL_FORECAST",issued,received,"SYNTHETIC","test",SHA))
+                "OBSERVED" if observed else "OFFICIAL_FORECAST",issued,received,"SYNTHETIC","test",SHA,
+                clock_uncertainty_s=.1,clock_source="SYNTHETIC",clock_receipt_sha256=SHA))
     return output
 
 

@@ -1,0 +1,143 @@
+{
+  "noaa_45day.json": {
+    "url": "https://services.swpc.noaa.gov/json/45-day-forecast.json",
+    "request_start_UTC": "2026-12-11T06:51:18.931142+00:00",
+    "received_complete_UTC": "2026-12-11T06:51:20.261478+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://services.swpc.noaa.gov/json/45-day-forecast.json",
+    "response_headers": [
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "6297"
+      ],
+      [
+        "Date",
+        "Fri, 11 Dec 2026 06:50:09 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Fri, 11 Dec 2026 06:49:30 GMT"
+      ],
+      [
+        "ETag",
+        "\"1899-662561808da59\""
+      ],
+      [
+        "Cache-Control",
+        "max-age=60"
+      ],
+      [
+        "Expires",
+        "Fri, 11 Dec 2026 06:51:09 GMT"
+      ]
+    ],
+    "sha256": "f8de9c61f96179afe120fa95ebfde7e6b6e2b2cc683e6e7ca9bdc86764201248",
+    "bytes": 6297,
+    "file": "noaa_45day.json",
+    "elapsed_s": 1.3303372003138065
+  },
+  "noaa_45day.txt": {
+    "url": "https://services.swpc.noaa.gov/text/45-day-forecast.txt",
+    "request_start_UTC": "2026-12-11T06:51:18.932693+00:00",
+    "received_complete_UTC": "2026-12-11T06:51:20.260339+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://services.swpc.noaa.gov/text/45-day-forecast.txt",
+    "response_headers": [
+      [
+        "Content-Type",
+        "text/plain"
+      ],
+      [
+        "Content-Length",
+        "1539"
+      ],
+      [
+        "Date",
+        "Fri, 11 Dec 2026 06:50:09 GMT"
+      ],
+      [
+        "Last-Modified",
+        "Fri, 11 Dec 2026 06:49:59 GMT"
+      ],
+      [
+        "ETag",
+        "\"603-6625619c9352f\""
+      ],
+      [
+        "Cache-Control",
+        "max-age=60"
+      ],
+      [
+        "Expires",
+        "Fri, 11 Dec 2026 06:51:09 GMT"
+      ]
+    ],
+    "sha256": "1209e07fa472f1d4c7e5ccb97984c5090b6c9cba5b5abc07fdce626ff6bb7481",
+    "bytes": 1539,
+    "file": "noaa_45day.txt",
+    "elapsed_s": 1.3276608772575855
+  },
+  "sp3_tail.json": {
+    "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=20&pos=5790&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A",
+    "request_start_UTC": "2026-12-11T06:51:18.933301+00:00",
+    "received_complete_UTC": "2026-12-11T06:51:19.961861+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=20&pos=5790&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FRD%2FSat_A",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 06:50:09 GMT"
+      ],
+      [
+        "Transfer-Encoding",
+        "chunked"
+      ],
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ]
+    ],
+    "sha256": "fbc9e252be05be372f912fb55caa120790ad77792fad474a02603541bf2e8282",
+    "bytes": 672,
+    "file": "sp3_tail.json",
+    "elapsed_s": 1.0285771638154984
+  },
+  "eop_metadata.html": {
+    "url": "https://datacenter.iers.org/versionMetadata.php?filename=latestVersionMeta%2F10_FINALS.DATA_IAU2000_V2013_0110.txt",
+    "request_start_UTC": "2026-12-11T06:51:18.933954+00:00",
+    "received_complete_UTC": "2026-12-11T06:51:21.472881+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://datacenter.iers.org/versionMetadata.php?filename=latestVersionMeta%2F10_FINALS.DATA_IAU2000_V2013_0110.txt",
+    "response_headers": [
+      [
+        "Date",
+        "Fri, 11 Dec 2026 06:50:11 GMT"
+      ],
+      [
+        "Cache-Control",
+        "no-cache, no-store"
+      ],
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ],
+      [
+        "Transfer-Encoding",
+        "chunked"
+      ]
+    ],
+    "sha256": "1044804004593e5e258c181cbc58a9ea5e0a82de75c66419b5d76d4e58369f19",
+    "bytes": 7216,
+    "file": "eop_metadata.html",
+    "elapsed_s": 2.5389418974518776
+  },
+  "raw_header_receipt_SHA256": "30cd31d5b72767ca4e1039f39385f2589aa43aa2108d00a714a6b73ad9b60dea"
+}

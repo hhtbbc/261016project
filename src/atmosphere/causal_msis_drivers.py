@@ -7,6 +7,8 @@ import math
 import re
 from types import MappingProxyType
 
+from atmosphere.trusted_intake import availability_upper_bound
+
 from atmosphere.msis_density_provider import MsisDrivers, _dt
 
 DAY = timedelta(days=1)
@@ -47,6 +49,9 @@ class DriverRecord:
     source: str
     version: str
     sha256: str
+    clock_uncertainty_s: float | None = None
+    clock_source: str | None = None
+    clock_receipt_sha256: str | None = None
 
     def __post_init__(self):
         for field in ("start","end","issued","received"):
@@ -61,13 +66,23 @@ class DriverRecord:
             raise ValueError("Invalid driver source type or chronology")
         if self.category=="OBSERVED" and self.issued<self.end:
             raise ValueError("Observation release precedes full bucket completion")
-        if self.category=="OFFICIAL_FORECAST" and self.issued>=self.end:
-            raise ValueError("Forecast issue is after its usable bucket")
+        if self.category=="OFFICIAL_FORECAST" and self.issued>self.start:
+            raise ValueError("Forecast issue is after the start of its complete bucket")
         if not self.source or not self.version or not re.fullmatch("[0-9a-f]{64}",self.sha256):
             raise ValueError("Missing driver source provenance")
 
+    @property
+    def availability_upper_bound(self):
+        if not self.clock_source or not re.fullmatch("[0-9a-f]{64}", self.clock_receipt_sha256 or ""):
+            return None
+        try:
+            return availability_upper_bound(self.received, self.clock_uncertainty_s)
+        except (TypeError, ValueError, OverflowError):
+            return None
+
     def serialized(self):
-        return {key: value.isoformat() if isinstance(value,datetime) else value for key,value in asdict(self).items()}
+        fields = dict(asdict(self), trusted_availability_upper_bound=self.availability_upper_bound)
+        return {key: value.isoformat() if isinstance(value, datetime) else value for key, value in fields.items()}
 
 
 class FrozenOperationalDrivers:
@@ -85,7 +100,8 @@ class FrozenOperationalDrivers:
             raise ValueError("State aging outside the registered twelve hours")
         visible={}
         for record in records:
-            if record.received>self._origin:
+            bound = record.availability_upper_bound
+            if bound is None or bound > self._origin:
                 continue
             key=(record.kind,record.start)
             priority=(record.category=="OBSERVED",record.issued,record.received)

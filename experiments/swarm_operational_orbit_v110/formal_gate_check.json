@@ -1,0 +1,46 @@
+{
+  "status": "BLOCKED",
+  "t0": null,
+  "OPERATIONAL_CAUSAL": false,
+  "CONDITIONAL_HINDCAST_executed": false,
+  "PROVISIONAL_ORBIT_COMPARISON_executed": false,
+  "propagations": 0,
+  "rhs": 0,
+  "gates": {
+    "01_FAST_receipt": [
+      "BLOCKED",
+      "UTC uncertainty unbounded. No new FAST intake."
+    ],
+    "02_TLE_receipt": [
+      "BLOCKED",
+      "No contemporaneous intake after trusted UTC approval."
+    ],
+    "03_frame_and_reference_point": [
+      "BLOCKED",
+      "GPSxNAV realization, both reference points and product-specific IGS08 bridge unverified."
+    ],
+    "04_common_6D_state": [
+      "BLOCKED",
+      "No product-level frame/reference point bridge or trusted EOP release/receive proof."
+    ],
+    "05_weather": [
+      "BLOCKED",
+      "Tightened cutoff and complete bucket validation, no accepted operational records or complete official timeline."
+    ],
+    "06_dynamics": [
+      "PASS_PROTOCOL_ONLY",
+      "V108 settings unchanged."
+    ],
+    "07_SP3_reference": [
+      "AWAITING_FINAL_SP3",
+      "December 11 not in current catalogue."
+    ],
+    "08_freeze": [
+      "BLOCKED",
+      "No common origin or authorized input freeze."
+    ]
+  },
+  "inherited_gate_sha256": "5bd07dd1030062b55f716119c2b396bcefc0b3cb82da0355c7d47cb27fcab384",
+  "minimum_origin_margin_s": 60,
+  "staged_evaluation_authorized": false
+}

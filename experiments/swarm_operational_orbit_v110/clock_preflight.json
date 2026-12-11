@@ -1,0 +1,20 @@
+{
+  "status": "BLOCKED",
+  "clock_uncertainty_s": null,
+  "ptp_device_count": 0,
+  "max_age_s": null,
+  "max_error_s": null,
+  "acquisition_authorized": false,
+  "scope": "CLOCK_PREFLIGHT_ONLY; recheck throughout each actual receipt",
+  "before_kernel": {
+    "utc": "2026-12-11T06:51:18.865751+00:00",
+    "clock": "CLOCK_REALTIME",
+    "kernel_adjtimex_state": 5,
+    "ntp_kernel_state": "TIME_ERROR",
+    "independent_traceable_uncertainty_s": null,
+    "hostname_sha256": "65e98a88838ee6868ea4d40142844c59579ce9c02d5a46535f11c827760479e6"
+  },
+  "reason": "chronyc unavailable",
+  "elapsed_s": 0.00035783275961875916,
+  "canonical_payload_sha256": "17c532e885ea2cc61f14f824a25eced5b5c992b97b541c85b6a8551af8dfaa22"
+}

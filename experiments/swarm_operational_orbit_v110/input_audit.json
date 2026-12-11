@@ -1,0 +1,77 @@
+{
+  "status": "BLOCKED",
+  "noaa45": {
+    "issued": "2026-12-11T00:00:00Z",
+    "version": 1.0,
+    "first": "2026-12-11T00:00:00Z",
+    "last": "2027-01-24T00:00:00Z",
+    "units": {
+      "ap": "nT",
+      "f107": "sfu"
+    },
+    "text_json_matched_days": 45,
+    "flux_convention": null,
+    "admitted_driver_records": 0
+  },
+  "fast": {
+    "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.sp3": {
+      "sha256": "31a92bf5ee45af568e5aaa19fa7ecdd645ce71df7e66ace83b45a2681ea91891",
+      "hdr_sha256": "3f7e152e18dab0192c21d8bb0015d0dc10419edb3dbc778c7dd32eedc3a72ee4",
+      "first_line": "#cV2026 12 10 19 28 39.00000000   28561     d  ITRF FIT  GMV",
+      "reference_point": null,
+      "conversion_admitted": false
+    },
+    "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.sp3": {
+      "sha256": "d5ee51311a46beb76626af96a695120603bebe3bd39c2f3bcbd6e5888c49dd85",
+      "hdr_sha256": "0dd6084e9cb651466fe08361085155bc17d9967aebf9235532f406cfff9091ca",
+      "first_line": "#cV2026 12 10 19 28 39.00000000   28561 ORBIT IGS08 BHN ESOC",
+      "reference_point": null,
+      "conversion_admitted": false
+    }
+  },
+  "eop": {
+    "status": "PASS_PROTOCOL_ONLY",
+    "anchors": [
+      {
+        "utc": "2026-12-11T00:00:00+00:00",
+        "pm_flag": "P",
+        "ut1_flag": "P",
+        "celestial_flag": "P",
+        "xp_arcsec": 0.094998,
+        "yp_arcsec": 0.341641,
+        "ut1_utc_s": -0.1006674,
+        "dx_mas": 0.429,
+        "dy_mas": 0.148
+      },
+      {
+        "utc": "2026-12-12T00:00:00+00:00",
+        "pm_flag": "P",
+        "ut1_flag": "P",
+        "celestial_flag": "P",
+        "xp_arcsec": 0.094187,
+        "yp_arcsec": 0.342738,
+        "ut1_utc_s": -0.1011307,
+        "dx_mas": 0.434,
+        "dy_mas": 0.144
+      }
+    ],
+    "edition_issue_utc_for_exact_bytes": null,
+    "trusted_receive_bound_utc": null,
+    "metadata_product": "finals.data (IAU2000)",
+    "frozen_product": "finals.all (IAU2000)",
+    "frozen_sha256": "74671baa82f08f085e122d98692ffd94e716f3329aef1d7187bb755d9ed77a7d"
+  },
+  "sp3": {
+    "status": "AWAITING_FINAL_SP3",
+    "tail_page_offset": 5790,
+    "page_limit": 20,
+    "entries": [
+      "SW_OPER_SP3ACOM_2__20261005T235942_20261006T235942_0203.ZIP",
+      "SW_OPER_SP3ACOM_2__20261006T235942_20261007T235942_0203.ZIP"
+    ],
+    "matching_files": []
+  },
+  "formal_t0": null,
+  "formal_groups_executed": [],
+  "rhs": 0
+}
