@@ -1,0 +1,51 @@
+{
+  "windows": {
+    "20260622": {
+      "t0": "2026-06-22T06:56:02+00:00",
+      "calibration_start": "2026-06-22T03:56:02+00:00",
+      "end": "2026-06-22T12:56:02+00:00",
+      "sp3": {
+        "mtime": 1784029660,
+        "size": 440224,
+        "name": "SW_OPER_SP3ACOM_2__20260621T235942_20260622T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260621T235942_20260622T235942_0203.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    },
+    "20260623": {
+      "t0": "2026-06-23T04:35:02+00:00",
+      "calibration_start": "2026-06-23T01:35:02+00:00",
+      "end": "2026-06-23T10:35:02+00:00",
+      "sp3": {
+        "mtime": 1784029662,
+        "size": 439895,
+        "name": "SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    }
+  },
+  "source_candidate_sha256": "1de86cda15b50bab9a15c76bfb965db54adca71eb78e85d9ea75f85b1f41515e",
+  "rules": {
+    "method_order": [
+      "B0",
+      "B3",
+      "B4"
+    ],
+    "tle": "latest epoch no later than t0 within 3 days; earliest collection breaks equal epochs as in V112",
+    "density": "V113 3h history; fixed 0.5 shrinkage; nominal flag and positive finite paired values; 80 percent, 6000 s",
+    "interpolation": "native reference epochs, frozen IERS-B",
+    "dynamics": "V112 40x40 compiled, ERFA third bodies, zero wind, 400 kg, Cd 2.2, area 1 m2, same Tight RK45",
+    "scoring": "1/3/6h cumulative, terminal separately; no future state or density values before method receipts",
+    "stop": "at most once per group; blocked input skips only dependent groups; no replacement dates"
+  },
+  "window_scope": "V112 preregistered candidates; V114 first planned same-method evaluation; adjacent dependent windows"
+}

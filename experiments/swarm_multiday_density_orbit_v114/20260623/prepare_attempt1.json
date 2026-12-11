@@ -1,0 +1,6 @@
+{
+  "B0": "BLOCKED",
+  "B3": "BLOCKED",
+  "B4": "BLOCKED",
+  "reason": "Traceback (most recent call last):\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 300, in prepare\n    prepare_config(w)\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 123, in prepare_config\n    observations=v112.FrozenGfzDrivers(v112.RAW/'gfz_normalized.json')\nAttributeError: module 'run_swarm_historical_fast_orbit_v112' has no attribute 'FrozenGfzDrivers'\n"
+}

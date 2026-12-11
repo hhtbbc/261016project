@@ -1,0 +1,134 @@
+{
+  "day": "20260623",
+  "window": {
+    "t0": "2026-06-23T04:35:02+00:00",
+    "calibration_start": "2026-06-23T01:35:02+00:00",
+    "end": "2026-06-23T10:35:02+00:00",
+    "sp3": {
+      "mtime": 1784029662,
+      "size": 439895,
+      "name": "SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+      "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+      "is_dir": false,
+      "is_readable": true,
+      "is_writable": false,
+      "is_executable": false,
+      "more": 0
+    }
+  },
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_ORBIT_COMPARISON",
+    "AVAILABILITY_UNVERIFIED",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "PROVISIONAL_EPHEMERIS"
+  ],
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15
+  },
+  "protocol_sha256": "2fcf40f0d17114ee1955f544b1584e0ff7ad75bf26f1b795799ca3c9021a2f2f",
+  "reference": "data/raw/swarm_multiday_density_orbit_v114/20260623/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.sp3",
+  "reference_info": {
+    "frame": "IGc20",
+    "center": "CoM",
+    "satellite": "L47",
+    "native_scale": "GPS",
+    "matched_epochs": 361,
+    "model": "ITRF2020-aligned IGc20 datum, IERS-B ITRS rotation"
+  },
+  "eop": {
+    "ut1_utc_s_min": 0.011135456052083334,
+    "ut1_utc_s_max": 0.011144381878472222,
+    "xp_arcsec_min": 0.19917701422453704,
+    "xp_arcsec_max": 0.19955929961805557,
+    "yp_arcsec_min": 0.3958213239583333,
+    "yp_arcsec_max": 0.3960388440972222,
+    "all_status_iers_b": true
+  },
+  "TLE": {
+    "lines": [
+      "1 39452U 13067B   26173.83292405  .00008006  00000+0  13703-3 0  9992",
+      "2 39452  87.3321  54.1437 0003102  96.8409 263.3205 15.51045986707127"
+    ],
+    "epoch": "2026-06-22T19:59:24.638",
+    "age_hours": 8.593711688888984,
+    "archive_record": {
+      "data_source": "celestrak",
+      "date_collected": "2026-06-23 08:01:20 UTC",
+      "epoch": "2026-06-22 19:59:24 UTC",
+      "satellite_id": 39452,
+      "satellite_name": "SWARM A",
+      "tle_line1": "1 39452U 13067B   26173.83292405  .00008006  00000+0  13703-3 0  9992",
+      "tle_line2": "2 39452  87.3321  54.1437 0003102  96.8409 263.3205 15.51045986707127"
+    },
+    "publication_utc": null,
+    "source": "data/raw/swarm_historical_fast_orbit_v112/tle_remaining_satchecker.json"
+  },
+  "GCRS_si": [
+    -3748835.3336141286,
+    -5258444.710678745,
+    -2121587.414238899,
+    1673.030366441235,
+    1729.5279438802972,
+    -7269.045596222393
+  ],
+  "TEME_si": [
+    -3712135.8465001914,
+    -5280452.258297102,
+    -2131434.1873605386,
+    1681.5606788622679,
+    1739.7280865089556,
+    -7264.641854400395
+  ],
+  "initial_sha256": "1d4a3293ec4558e153ad29d53ee7a72f93e3bd607970c3638054aae09b597c3d",
+  "frozen_driver": {
+    "f107_previous_day": 121.5,
+    "f107a_centered81": 134.50493827160494,
+    "ap": [
+      6.0,
+      2.0,
+      4.0,
+      7.0,
+      7.0,
+      3.75,
+      4.5
+    ],
+    "provenance": "GFZ / HINDCAST / 90f3eab1d883f38dc01bae5ae995e82302399a17be144376b6973026ccf4c21f"
+  },
+  "driver_sha256": "90f3eab1d883f38dc01bae5ae995e82302399a17be144376b6973026ccf4c21f",
+  "required_centered81": 81,
+  "required_3h_ap_slots": 20,
+  "mass_kg": 400,
+  "cd": 2.2,
+  "area_m2": 1,
+  "wind": "zero ITRS",
+  "model": "NRLMSISE-00 version=0",
+  "propagation_s": 21600,
+  "output_step_s": 60,
+  "initial_conversion_s": 0.044876448810100555,
+  "preparation_s": 0.5376296229660511,
+  "assets": {
+    "data/raw/swarm_multiday_density_orbit_v114/20260623/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP": "faf89cbdac3b7c940da64bedc37f6028df0f0c7c926bada48689c8d8c0b0f6ab",
+    "data/raw/swarm_multiday_density_orbit_v114/20260623/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.sp3": "ead432bdae7cece6f78b31385975a402d00ee3b3f19e745a9b031121a1360acd",
+    "data/raw/swarm_multiday_density_orbit_v114/20260623/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.HDR": "fb8efe21496be5bd44f03148eb526bab09a56dc35e0af09753c4406b6ce3354c",
+    "data/raw/swarm_multiday_density_orbit_v114/20260623/selected.tle": "f1cf17d90fd05e39bb9493253e3ee4b290aaf9f2630edc1e3a0a3f91c33afa82",
+    "data/raw/swarm_historical_fast_orbit_v112/tle_remaining_satchecker.json": "d7fddbb842d3deed3391533ac18c83a43d4c67027269825137343e6ca9268b5f",
+    "data/raw/swarm_historical_fast_orbit_v112/gfz_normalized.json": "90f3eab1d883f38dc01bae5ae995e82302399a17be144376b6973026ccf4c21f",
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "logs/20261020_frozen_time_data.json": "998f78cab6c83bb93d278f96e0cf865a7d032356b7596648742b6950ea193008",
+    "data/raw/swarm_historical_fast_orbit_v112/Fobs.json": "551cf83378b01e412b918499c50704860ca62f2387db333cc812e2c114111719",
+    "data/raw/swarm_historical_fast_orbit_v112/ap.json": "c7dcead4c4af1b1c360d38831ee016a6603e03b9760d64f6a6df417daf403833",
+    "data/raw/swarm_historical_fast_orbit_v112/Ap.json": "751dc4150a298b7b9fc1f1ee5afcbdae9b58463f84fa71f5c090f8a89046365c"
+  }
+}

@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V114）：6 月 22/23 日六条新增轨迹全部完成。密度校正在两个新窗口均降低留出 RMSE 和轨道 RMS；相对 SGP4 的六小时累计轨道优势仅复现一窗。正式前瞻仍暂停。见 reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。
+
 > 最新（V113）：同窗历史 DNSAPOD 360 对、倍率 0.948357，B4 六小时累计 RMS 681.92 m，较 B0 下降 0.376%，留出密度 RMSE 下降 13.22%；FAST MOD 六维仍阻塞。见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md。
 
 > 最新（V112）：历史工程路线与正式前瞻路线独立。冻结 2026-06-21 历史窗口，B0/B3 同 TLE 实跑六小时，累计 RMS 684.50/773.55 m，终点 1116.45/404.66 m。两个 FAST 产品六维准入仍阻塞。正式前瞻路线等待外部证据。结果见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。

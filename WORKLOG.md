@@ -1854,3 +1854,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - B4 单次六小时正式传播和独立评分：密度 RMSE 下降 13.22%，累计轨道 RMS 681.92 m（比 B0 低 0.376%），终点 1109.51 m；命令与时间隔离记录见 experiments/swarm_density_initial_increment_v113/README.md。环境 .venv310 单线程。
 - FAST MOD 实物和官方产品定义未闭合输出物理点和六维桥，B2 未运行。ESOC 英文询证稿已留档，未发送。
 - 解读和资源见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md，正式前瞻门禁保留。
+
+## 2026-12-11：V114 两日重复验证
+
+- 继承 V112 的两个预登记起点、V113 密度校正规则及统一动力学。新增两日 B0/B3/B4，共六次正式传播，同日 SP3 独立评分；6 月 21 日只读复用。
+- 两新窗密度 RMSE 分别降低 43.78% 和 33.53%，B4 相对 B0 六小时累计 RMS 分别降低 3.21 m 和 3.20 m。校正 RK45 仅在 22 日六小时累计和终点均优于 SGP4。
+- .venv310 单线程顺序执行，四条 RK45 各 8666 RHS；10 项定向/回归测试及独立评分复算通过。修复启动前配置接口和 UTC 解析问题，并修复事后评分收据变量名；没有正式传播重试。
+- 命令、资产业绩和限制见 experiments/swarm_multiday_density_orbit_v114/README.md、reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。建议优先闭合高质量初态，再用非相邻窗口复验。

@@ -47,3 +47,5 @@ V111 修复 Chrony 产品实用格式及接收事务。软件和已有归档检�
 V112 主线调整。路线 A 优先使用真实历史资料开展同窗、同初态轨道传播对照，随后再开展密度与 AI 增量实验。V112 采用 2026-06-21 条件窗口，FAST 组的六维证据缺口各自保留。路线 B 的正式前瞻验证为 PAUSED_PENDING_EXTERNAL_EVIDENCE，原门禁与历史成果保留。见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。
 
 V113 在 V112 已暴露历史窗开展同初态 DNSAPOD 标量密度增量试验。FAST MOD 六维证据仍缺，保留产品门禁与待发 ESA 咨询稿；正式前瞻路线维持 PAUSED_PENDING_EXTERNAL_EVIDENCE。见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md。
+
+V114 完成两新日期、六条条件历史轨迹。DNSAPOD 校正的密度及小幅轨道收益在两窗复现，RK45 对 SGP4 的六小时优势未稳定复现。优先高质量初态和非相邻窗口，FAST 门禁及正式前瞻 PAUSED_PENDING_EXTERNAL_EVIDENCE 保留。见 reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。

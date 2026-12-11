@@ -1,0 +1,30 @@
+{
+  "method": "B0",
+  "phase": "full",
+  "wall_s": 487.7694575600326,
+  "successful_rhs_density_queries": 8666,
+  "accepted_steps": 1444,
+  "nfev": 8666,
+  "peak_RSS_MiB": 162.9609375,
+  "trajectory_SHA256": "1d7d6f1bf4c7ed57181819fc1ade1b7fabb18724383d6c224a8f4db5ff5feb2d",
+  "query_log_SHA256": "ca13554196cbeba5e87caca705df9865c4bc879b0e750b6e8846a3df1d642a6a",
+  "output_density_queries": 361,
+  "preflight_density_queries": 1,
+  "earth_rotation": {
+    "count": 8666,
+    "mean_s": 0.02617759902452366,
+    "P95_s": 0.03183425031602383
+  },
+  "gravity": {
+    "count": 8666,
+    "mean_s": 0.00010541836072783423,
+    "P95_s": 0.00014213193207979202
+  },
+  "day": "20260622",
+  "config_sha256": "e390e0c843e56052545ac7e589feb10b8a7c7efd6d22db783a00925654135bcd",
+  "calibration_sha256": null,
+  "integration_s": 477.6793724410236,
+  "method_preparation_s": 0.06149192899465561,
+  "worker_wall_s": 487.8369297385216,
+  "post_propagation_s": 10.090085119009018
+}

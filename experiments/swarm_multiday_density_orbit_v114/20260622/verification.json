@@ -1,0 +1,33 @@
+{
+  "matched_epochs": 361,
+  "scored_methods": [
+    "B0",
+    "B3",
+    "B4"
+  ],
+  "independent_RMS_and_RAC": true,
+  "initial_state": {
+    "date": "20260622",
+    "initial": "same TLE",
+    "position_m": 1291.1516014378378,
+    "velocity_m_s": 1.4483175204818122,
+    "R_m": 92.86238445514687,
+    "A_m": 1273.2708047930705,
+    "C_m": 192.95204873336863,
+    "vR_m_s": -1.444701359383528,
+    "vA_m_s": -0.09220258884257071,
+    "vC_m_s": -0.04427533106255088,
+    "semimajor_axis_delta_m": 20.163235782645643,
+    "energy_delta_m2_s2": 87.03720995038748,
+    "TLE_age_hours": 45.785141688889
+  },
+  "trajectory_increment": {
+    "B4_minus_B0_terminal_RAC_m": [
+      0.8171229980376848,
+      -13.916795693691093,
+      0.0063254021994669785
+    ],
+    "B4_minus_B0_terminal_position_distance_m": 13.940765129094382
+  },
+  "scoring_wall_s": 0.621322974562645
+}

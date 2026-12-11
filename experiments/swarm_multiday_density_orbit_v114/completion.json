@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETE_TWO_WINDOWS_SIX_RUNS",
+  "runs": {
+    "20260622": {
+      "B0": {
+        "trajectory_sha256": "1d7d6f1bf4c7ed57181819fc1ade1b7fabb18724383d6c224a8f4db5ff5feb2d",
+        "raw_log_sha256": "9beedf52afb158a03e19afc1d6e97b5dc3b6a2f25f431cbbbeeda01e8520fa4f",
+        "worker_wall_s": 487.8369297385216
+      },
+      "B3": {
+        "trajectory_sha256": "51fb1daba7f04e3ce6c6ca810f52562163d60263d80d56af8ea6b23544bac0d2",
+        "raw_log_sha256": "138c4cfa54a5bf4f7a3357593441639a95238122626c4309930c0cea5d926613",
+        "worker_wall_s": 0.2538280077278614
+      },
+      "B4": {
+        "trajectory_sha256": "7332d2ff1cf47bafadec8f23c6acb14c0b0552b21bd05f6d4f4a1b910206aaea",
+        "raw_log_sha256": "fd9ba935477ea566440d3a96d21693484e2108a01f552518370cd73a6693f5cd",
+        "worker_wall_s": 468.2614047266543
+      }
+    },
+    "20260623": {
+      "B0": {
+        "trajectory_sha256": "539b70cdd880d70ed288764f6ca25f838cbd96bae3284e40ae25a5ab24f47992",
+        "raw_log_sha256": "0bb25b27c1c58a6118cb5f0d238b543233d481185ea388d27db5ace93672c70d",
+        "worker_wall_s": 449.3007117547095
+      },
+      "B3": {
+        "trajectory_sha256": "749d99618c398a0c7932317ae0af6dc9fbe42e5857d7da7de9f12b0b794435ea",
+        "raw_log_sha256": "7be4bca61c45a687cc6c6a2256b9ac807e4bacb91bd25dcbe30924dab1e43e7b",
+        "worker_wall_s": 0.22401316836476326
+      },
+      "B4": {
+        "trajectory_sha256": "bae3c4301a9c47c3e1a7ed4fcfc3cd9c509db1578f425bc2846da61daca34d98",
+        "raw_log_sha256": "895016aafc24ab3197b1b33741cc6c63bd5b479fca0ec71ef4e2602faf5123ab",
+        "worker_wall_s": 449.4432193823159
+      }
+    }
+  },
+  "scored_software_sha256": "d62f489fa458699856f58e3bbc28ed112eb7cafbb3f98337cbd5f0a3c20a6c47",
+  "score_recovery": "Initial scoring stopped at verification receipt variable; partial CSV and reading receipt preserved in local scoring_attempt1; no propagation retried",
+  "plots": {
+    "terminal_error.png": "3bacf0ad84fb2cbb89bf779765b8ff9b8da6254e5a520fa7762bc52e79236bb6",
+    "cumulative_rms.png": "1752e8fb7d7ddf56fb7661988d70863614e09ef0468dcf2d0ad74076f6af75bf",
+    "position_error.png": "24fbad1236009081cf556969761b4bc1bccd2d31936b154c7564654a67a309c3",
+    "density_rmse.png": "9b880f2bb8e8b97cdf5bae3deb79d12da3506c2a6db84dcbc7a7a00ed51b8fc2",
+    "density_vs_orbit.png": "e7fd41a791708d91def2b67d48a94616cd70e0868d1f9620a86875da62f047b8",
+    "accuracy_cost.png": "0c6c5480524f000c0c4695fa2224db391b923067b6f910cd8c6fd31bec705a9c",
+    "along_error.png": "bdfb4c11b5ffe69ca70bf66f6c9956f089f9b274962c1691742fd9cd3c450dba"
+  },
+  "tests_passed": 10
+}

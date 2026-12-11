@@ -1,0 +1,29 @@
+{
+  "protocol_sha256": "2fcf40f0d17114ee1955f544b1584e0ff7ad75bf26f1b795799ca3c9021a2f2f",
+  "historical_module_and_force_sha256": {
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "logs/20261020_frozen_time_data.json": "998f78cab6c83bb93d278f96e0cf865a7d032356b7596648742b6950ea193008",
+    "data/raw/swarm_high_degree_gravity_v105/gravity_high_degree.so": "0f054b1e624d8a965bcf429f25c3ad00c50f96603b4b219644ad768b681714d8",
+    "scripts/run_swarm_historical_fast_orbit_v112.py": "32a44e58315933ddecccf9373525ed39ffe3d74159cc621da64b9a61f93910de",
+    "scripts/run_swarm_density_orbit_replay_v95.py": "b093ee7458ccb4ecb9824e4487039895e8df876369f44eb02b1a4fdc1bebe0f1",
+    "scripts/run_swarm_initial_state_comparison_v106.py": "db73b8257cadfae002b77c59333d01f7c8def386ce92a126a7ebe0433c25690d"
+  },
+  "window_config_sha256": {
+    "20260622": "e390e0c843e56052545ac7e589feb10b8a7c7efd6d22db783a00925654135bcd",
+    "20260623": "0b0f7461c191858383a900d4dd76cac4b6bf372ff35fc3379278615c334af712"
+  },
+  "calibration_freeze_sha256": {
+    "20260622": "a6ea46e9eb0ca74edb0178a95ca86533d66323ed98a5818a44b66a22b8ea7b39",
+    "20260623": "d34a7ef8bd585e89f63d1fcb360194c045c0c5c68c7d7c62b12c31063e8b1e4c"
+  },
+  "software": {
+    "numpy": "1.25.0",
+    "scipy": "1.15.3",
+    "astropy": "6.1.7",
+    "pymsis": "0.13.0",
+    "sgp4": "2.25",
+    "cdflib": "1.3.6"
+  },
+  "run_sha256": "63a99277332ff773e828f1f19f4a0702846c65dbe97948b648c2378eb8d889cd",
+  "scoring_sha256": "2025c2fb0599e836ee1513a51fddcc3ff1345de60b7884d772aec247dc0a48c9"
+}
