@@ -1,0 +1,44 @@
+{
+  "matched_epochs": 361,
+  "rms_independently_recomputed": true,
+  "rac_independently_recomputed": true,
+  "density_calibration_independently_recomputed": true,
+  "initial_state": {
+    "date": "2026-06-21",
+    "initial": "same TLE",
+    "position_m": 499.5170020087135,
+    "velocity_m_s": 0.5931943877279275,
+    "R_m": 59.207055560703914,
+    "A_m": 484.40901831963896,
+    "C_m": 106.58171906198807,
+    "vR_m_s": -0.4554702838361429,
+    "vA_m_s": -0.07571901986707572,
+    "vC_m_s": -0.37241513423128175,
+    "semimajor_axis_delta_m": -16.893004330806434,
+    "energy_delta_m2_s2": -72.86072903871536
+  },
+  "terminal_B4_minus_B0_RAC_m": [
+    0.4094142813545232,
+    -7.244045390974025,
+    0.004969665525475397
+  ],
+  "approximate_crossing_right_sample_s": {
+    "B0_B3": [
+      14880,
+      19380,
+      19440
+    ],
+    "B4_B0": [
+      1800
+    ]
+  },
+  "B0_B4_mean_output_drag_m_s2": {
+    "B0": 2.137553147330704e-07,
+    "B4": 2.027156106097869e-07
+  },
+  "B0_B4_mean_output_density": {
+    "B0": 1.3300354517426652e-12,
+    "B4": 1.261343870640238e-12
+  },
+  "analysis_s": 0.739894662052393
+}

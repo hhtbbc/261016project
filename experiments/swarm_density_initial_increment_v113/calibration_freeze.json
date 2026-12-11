@@ -1,0 +1,47 @@
+{
+  "log_bias": -0.05302424589331256,
+  "sample_count": 360,
+  "cutoff_UTC": "2026-06-21T04:33:02Z",
+  "source_satellite": "A",
+  "multiplier": 0.9483570184404524,
+  "coverage": 1.0,
+  "nominal": 360,
+  "span_s": 10770.0,
+  "start": "2026-06-21T01:33:02Z",
+  "product": {
+    "cdf_sha256": "24758ca25e05d28e1e4d4c48eaf73f97c2b239952e75688f0d55e3cd77220301",
+    "archive_sha256": "a93f2d758876b2941ab3dd3e1a933053e9e97b95023a915e3e1cebee2a455e97",
+    "hdr_sha256": "769c9be5eaf83f79c46996ca17419f3f59fcddea43187c8013de96c14daddb88",
+    "hapi_contract_sha256": "17ccced134a05fee2fd991acf6c1dbd44f166ed8239cf6435af11e3cef2c69ac",
+    "creation_utc": "UTC=2026-07-27T07:44:19",
+    "availability": "AVAILABILITY_UNVERIFIED",
+    "product": "Swarm-A DNSAPOD 0301",
+    "coordinates": "GRS80 geodetic ellipsoid to WGS84",
+    "time_system": "UTC",
+    "density_unit": "kg/m3",
+    "cadence_s": 30
+  },
+  "inherited_sha256": {
+    "experiments/swarm_historical_fast_orbit_v112/experiment_config.json": "80854f69acef85d966d3b1612b2d7eeb57cfb87ce2ee33bd3b9caab0a091aeee",
+    "data/raw/swarm_historical_fast_orbit_v112/full_B0.npz": "0e472438b552f9718bf1a6262849298e0cbfc5163062d418267e8c01f2673f41",
+    "data/raw/swarm_historical_fast_orbit_v112/full_B3.npz": "3f0bad29a0b70bd80c5a2cf88e52e078c09fdb04f0557e74d9b85bf7a6bc0e2f"
+  },
+  "sample_sha256": "37b0d117df32fb096223cc70f46bfe2b3f99c90b62024ed16e5647cdb46261f9",
+  "protocol_sha256": "1721ec47db904ce109d65523669854eeebc321941ce572b9a0b33a51d4d2844b",
+  "coefficient_compute_s": 0.00024461373686790466,
+  "preparation_wall_s": 0.10970456898212433,
+  "drivers": {
+    "f107_previous_day": 112.5,
+    "f107a_centered81": 133.86049382716047,
+    "ap": [
+      4.0,
+      5.0,
+      4.0,
+      5.0,
+      6.0,
+      6.0,
+      6.875
+    ],
+    "provenance": "GFZ / HINDCAST / 90f3eab1d883f38dc01bae5ae995e82302399a17be144376b6973026ccf4c21f"
+  }
+}

@@ -45,3 +45,5 @@ V110 修复业务驱动接收上界与完整预报桶的判定，完成可移植
 V111 修复 Chrony 产品实用格式及接收事务。软件和已有归档检查通过，真实可信接收待授权授时主机，FAST、天气、EOP 和最终 SP3 门禁保留，M2/M5 未升级。见 reports/SWARM_OPERATIONAL_ORBIT_V111.md。
 
 V112 主线调整。路线 A 优先使用真实历史资料开展同窗、同初态轨道传播对照，随后再开展密度与 AI 增量实验。V112 采用 2026-06-21 条件窗口，FAST 组的六维证据缺口各自保留。路线 B 的正式前瞻验证为 PAUSED_PENDING_EXTERNAL_EVIDENCE，原门禁与历史成果保留。见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。
+
+V113 在 V112 已暴露历史窗开展同初态 DNSAPOD 标量密度增量试验。FAST MOD 六维证据仍缺，保留产品门禁与待发 ESA 咨询稿；正式前瞻路线维持 PAUSED_PENDING_EXTERNAL_EVIDENCE。见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md。

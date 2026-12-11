@@ -1,0 +1,24 @@
+{
+  "role": "evaluation",
+  "permitted_records": [
+    547,
+    1267
+  ],
+  "density_reads": [
+    {
+      "first_record": 547,
+      "exclusive_end_record": 1024,
+      "byte_offset": 17481,
+      "bytes": 3816
+    },
+    {
+      "first_record": 1024,
+      "exclusive_end_record": 1267,
+      "byte_offset": 29513,
+      "bytes": 1944
+    }
+  ],
+  "read_and_coordinates_s": 0.021879330277442932,
+  "frozen_calibration_sha256": "1d1c06f8ba00d259b730cad631e9bce95ba276469f54e9450d54ddf2d4345735",
+  "frozen_trajectory_sha256": "6ab1e8e2dfa87b0d07e38367ccc3d4e439c3880b0f8a8018dde4265a6e62e8ac"
+}

@@ -1847,3 +1847,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 保留两个 FAST 产品的原件及 P/V 审计；框架和参考点门禁未闭合，B1/B2 未运行。B4 未运行。正式业务路线等待外部证据。
 - .venv310、单线程 CPU。按独立 prepare、B0、B3、analyze 入口执行，见 experiments/swarm_historical_fast_orbit_v112/README.md。
 - 两次六小时正式传播完成。RK45 六小时 RMS 684.50 m，SGP4 773.55 m；终点分别 1116.45 m 和 404.66 m。独立指标复算与三项定向测试通过，详见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。
+
+## 2026-12-11：V113 Swarm 历史密度校正增量
+
+- 继承 V112 六小时窗、共同初态、驱动、参考和存量 B0/B3。下载同日 DNSAPOD 0301，预登记 3 小时标定，360 对冻结倍率 0.948357。
+- B4 单次六小时正式传播和独立评分：密度 RMSE 下降 13.22%，累计轨道 RMS 681.92 m（比 B0 低 0.376%），终点 1109.51 m；命令与时间隔离记录见 experiments/swarm_density_initial_increment_v113/README.md。环境 .venv310 单线程。
+- FAST MOD 实物和官方产品定义未闭合输出物理点和六维桥，B2 未运行。ESOC 英文询证稿已留档，未发送。
+- 解读和资源见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md，正式前瞻门禁保留。

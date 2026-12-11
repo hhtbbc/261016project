@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V113）：同窗历史 DNSAPOD 360 对、倍率 0.948357，B4 六小时累计 RMS 681.92 m，较 B0 下降 0.376%，留出密度 RMSE 下降 13.22%；FAST MOD 六维仍阻塞。见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md。
+
 > 最新（V112）：历史工程路线与正式前瞻路线独立。冻结 2026-06-21 历史窗口，B0/B3 同 TLE 实跑六小时，累计 RMS 684.50/773.55 m，终点 1116.45/404.66 m。两个 FAST 产品六维准入仍阻塞。正式前瞻路线等待外部证据。结果见 reports/SWARM_HISTORICAL_FAST_ORBIT_V112.md。
 
 > 最新（V111）：修复 Chrony 真实 CSV 格式，交付逐件可信接收事务与手册，31 项通过。现为 WAITING_FOR_AUTHORIZED_HOST，无可信接收、t0 或传播。见 reports/SWARM_OPERATIONAL_ORBIT_V111.md。
