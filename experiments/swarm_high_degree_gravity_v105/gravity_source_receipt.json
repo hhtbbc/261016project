@@ -1,0 +1,29 @@
+{
+  "url": "https://icgem.gfz-potsdam.de/getmodel/gfc/c50128797a9cb62e936337c890e4425f03f0461d7329b09a8cc8561504465340/EGM2008.gfc",
+  "read_budget_bytes": 450560,
+  "local_prefix_sha256": "5ae41b8ae698a9c32448c8bfb27183297910e21c4edba6beb37c64ee355c6848",
+  "status": 206,
+  "content_range": "bytes 0-450559/252140870",
+  "body_bytes_read": 440120,
+  "body_sha256": "3cb4fb9f7e10bb3847feeb78785a24b67ab8f2e735ca985d60e382f5c2e32fbf",
+  "range_fallback": null,
+  "file": "data/raw/swarm_high_degree_gravity_v105/EGM2008_DEG90_PREFIX.gfc",
+  "sha256": "3cb4fb9f7e10bb3847feeb78785a24b67ab8f2e735ca985d60e382f5c2e32fbf",
+  "bytes_retained": 440120,
+  "degree": 90,
+  "coefficient_count": 4184,
+  "identical_through_40": true,
+  "header": {
+    "product_type": "gravity_field",
+    "modelname": "EGM2008",
+    "earth_gravity_constant": "0.3986004415E+15",
+    "radius": "0.63781363E+07",
+    "max_degree": "2190",
+    "errors": "calibrated",
+    "norm": "fully_normalized",
+    "tide_system": "tide_free",
+    "url": "http://earth-info.nima.mil/GandG/"
+  },
+  "full_model_downloaded": false,
+  "degree_one": "Absent in official source by geocentric convention, represented as zero"
+}

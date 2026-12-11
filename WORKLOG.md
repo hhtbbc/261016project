@@ -1789,3 +1789,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 环境与命令。项目 .venv310 CPU。使用 `python -Bu scripts/run_swarm_orbit_initial_adaptation_v104.py DATE prepare|B1|D1`，及独立 `audit_swarm_orbit_forces_v104.py`、`analyze_swarm_orbit_initial_adaptation_v104.py`。完整参数见 experiments/swarm_orbit_initial_adaptation_v104/README.md。V104 定向 unittest 3 项通过。
 - 实测。3 月 D0→D1 六小时 RMS 2205.89→2073.99 m，1 月 1516.93→3361.70 m。有效 RHS 34664/34664；单次适配与传播共 1067.73–1078.29 s。离线气动、质量和遗漏力预算见 results/swarm_orbit_initial_adaptation_v104/force_budget.csv。正式门禁保持。
 - 结论与下一步。短弧拟合改善历史相容性，未来收益反转。保留 SGP4 与 TLE 瞬时初态，下一次经授权的实验优先选择高阶静态重力单因素对照。报告 reports/SWARM_ORBIT_INITIAL_ADAPTATION_V104.md。
+
+## 2026-12-11 V105 EGM2008 高阶截断单因素复验
+
+- 在原 TLE 瞬时初态、冻结 NRLMSISE-00 和 H6 其他设置不变的条件下，完成两条六小时 B90 轨迹。官方 Range 读至90阶末项，实际保留 440,120 字节。40阶回归、SHTOOLS、解析极点、120秒双积分器和4项定向测试通过。
+- 项目 .venv310 CPU。运行 `scripts/prepare_high_degree_gravity_v105.py`、`scripts/run_swarm_high_degree_gravity_v105.py validate/short/DATE`、`scripts/analyze_swarm_high_degree_gravity_v105.py` 和 `scripts/audit_swarm_aerodynamics_v105.py`（均使用 python -Bu）。GCC 与环境见 experiments/swarm_high_degree_gravity_v105/README.md。首次预检气动对象参数错误已更正并保留日志，未影响正式传播。
+- 3月和1月六小时累计 RMS 分别为 2233.55 m 和 1504.55 m，比40阶增加 2.08 m 和 4.64 m。两条 8,666 RHS 均通过完整性检查，传播 449.00–455.61秒，峰值 164.64 MiB。3月 ESA 两份 0601 文件已核验，质量 400.345–400.447 kg，原机动码和实际气动仍待落实。
+- 保留现有40阶对照及SGP4，后续优先独立核验起点轨道信息和同期气动、机动证据。M5 门禁保持。本轮停止。报告 reports/SWARM_HIGH_DEGREE_GRAVITY_V105.md。

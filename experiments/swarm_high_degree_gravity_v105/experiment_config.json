@@ -1,0 +1,22 @@
+{
+  "windows": ["2023-03-24", "2023-01-04"],
+  "start_utc": "06:59:52",
+  "duration_s": 21600,
+  "output_step_s": 60,
+  "primary_degree_order": [90, 90],
+  "fallback_degree_order": [60, 60],
+  "fallback_rule": "Only source unavailable or measured RHS projection over 1800 s per arc. Freeze selection before opening future SP3.",
+  "rhs_count_for_projection": 8666,
+  "projected_wall_limit_s_per_arc": 1800,
+  "rss_limit_MiB": 4096,
+  "new_arcs_per_date": 1,
+  "regression_acc_abs_m_s2": 2e-12,
+  "reference_acc_abs_m_s2": 2e-12,
+  "acc_relative_to_40_high_signal": 0.00001,
+  "regression_potential_abs_m2_s2": 5e-7,
+  "short_arc_s": 120,
+  "short_rk45_dop853_limit_m": 0.02,
+  "rk45": {"rtol": 1e-12, "atol": [1e-5, 1e-5, 1e-5, 1e-8, 1e-8, 1e-8], "max_step": 15},
+  "aero": {"mass_kg": 400, "Cd": 2.2, "area_m2": 1, "wind": "zero ITRS"},
+  "labels": ["ENGINEERING_EXPLORATION", "CONDITIONAL_HINDCAST", "SYNTHETIC_AERODYNAMIC_PARAMETERS", "FORCE_MODEL_INCOMPLETE", "AVAILABILITY_UNVERIFIED", "END_TO_END_SPEEDUP_NOT_YET_MEASURED"]
+}

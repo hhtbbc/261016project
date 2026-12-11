@@ -1,0 +1,31 @@
+{
+  "method": "B90",
+  "phase": "full",
+  "wall_s": 449.00388588011265,
+  "successful_rhs_density_queries": 8666,
+  "accepted_steps": 1444,
+  "nfev": 8666,
+  "peak_RSS_MiB": 162.89453125,
+  "trajectory_SHA256": "ee0e0d43c6326aedb38c5f75d1dc1a5f45fc043b2f1fe6d6f939b6b65bd27242",
+  "query_log_SHA256": "9fdc3e3473b0fb24c867a16972fac8b5d2ad7f1b66e3864390454787b97b8efc",
+  "initial_sha256": "4acdc395c31b8c0a5301b9c0216dc2dd5f542e074a163b5749d525d48bb3bda5",
+  "gravity": {
+    "count": 8666,
+    "mean_s": 0.024171273765912268,
+    "P95_s": 0.025145028717815876
+  },
+  "density": {
+    "count": 9027,
+    "mean_s": 0.0010135494510147862,
+    "P95_s": 0.001087908074259758
+  },
+  "coefficient_setup_wall_s": 0.06346547603607178,
+  "model_initialization_wall_s": 0.007736574858427048,
+  "worker_wall_s": 449.0824972875416,
+  "load_average_at_finish": [
+    5.64990234375,
+    4.5302734375,
+    3.52978515625
+  ],
+  "cpu_affinity_count": 112
+}

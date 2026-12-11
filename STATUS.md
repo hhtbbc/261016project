@@ -1,5 +1,7 @@
 # 当前状态
 
+> 最新（V105）：两日期 EGM2008 90 阶六小时传播完成。相对 40 阶累计 RMS 分别增加 2.08 m（3 月）和 4.64 m（1 月），SGP4 两日仍最低。保留 40 阶冻结对照和 90 阶敏感性工具。3 月同期 0601 气动证据已补齐原件，正式门禁保持。见 reports/SWARM_HIGH_DEGREE_GRAVITY_V105.md。
+
 > 最新（V104）：两日期四条六小时适配传播完成。Direct 适配在 3 月改善 5.98%，1 月恶化 121.61%；SGP4 两日仍为最低。保留原始初态，优先核验更高阶引力及同期气动证据。见 reports/SWARM_ORBIT_INITIAL_ADAPTATION_V104.md。
 
 > 最新（V103）：1 月同 TLE 五组六小时完成。Direct 密度相对物理冻结场改善 34.22%，轨道 RMS 增 1.96 m；历史校正使轨道 RMS 再增 0.30 m。SGP4 两日六小时最低。离线初态分解完成，正式门禁保持。见 reports/SWARM_AI_DENSITY_ORBIT_V103.md。

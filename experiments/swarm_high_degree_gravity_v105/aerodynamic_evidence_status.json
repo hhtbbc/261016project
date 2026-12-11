@@ -1,0 +1,124 @@
+{
+  "march24": {
+    "SC_ADYN": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSC_xDYN%2FSat_A%2FSW_OPER_SC_ADYN_1B_20230324T000000_20230324T235959_0601.CDF.ZIP",
+      "zip_bytes": 3639868,
+      "zip_sha256": "d4c13068f784941790b6aab44cbd92dbbc05e656cf65e8f87c669c3309c5cbce",
+      "CDF_bytes": 3768267,
+      "CDF_sha256": "da5cb8aa31e7d66ade9e67907a19448b152ab14ad5833dc265ab6c1a7e9ff645",
+      "CDF_member": "SW_OPER_SC_ADYN_1B_20230324T000000_20230324T235959_0601_MDR_SC_DYN.cdf",
+      "member_crc32": "973e23f3",
+      "version": "0601",
+      "raw_samples": 21600,
+      "first_UTC": "2023-03-24T06:59:52.757007812",
+      "last_UTC": "2023-03-24T12:59:51.756804688",
+      "metadata_reference": [
+        "SW-RS-DSC-SY-0007"
+      ],
+      "admission": "PARTIAL_RAW_RECORDS_ONLY",
+      "mass_range_kg": [
+        400.345,
+        400.447
+      ],
+      "nonzero_on_time_rows": 0,
+      "nonzero_nominal_force_rows": 0,
+      "flags_platform_raw": {
+        "0": 21416,
+        "16": 184
+      },
+      "area_vector_units": {
+        "A_head": "m2",
+        "A_right": "m2",
+        "A_left": "m2",
+        "A_down": "m2"
+      }
+    },
+    "STRAATT": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSTRxATT%2FSat_A%2FSW_OPER_STRAATT_1B_20230324T000000_20230324T235959_0601.CDF.ZIP",
+      "zip_bytes": 2776395,
+      "zip_sha256": "93e6a4b3ae5d0f20424dfed90546da5c0aec797c869a7778ce4946d496b92365",
+      "CDF_bytes": 2907436,
+      "CDF_sha256": "39f164cf42cba3b89150ce1d2076151ed883260dc4e2a0fb1181f4b8060df5c7",
+      "CDF_member": "SW_OPER_STRAATT_1B_20230324T000000_20230324T235959_0601_MDR_SAT_AT.cdf",
+      "member_crc32": "dc54ed36",
+      "version": "0601",
+      "raw_samples": 21600,
+      "first_UTC": "2023-03-24T06:59:52.000000000",
+      "last_UTC": "2023-03-24T12:59:51.000000000",
+      "metadata_reference": [
+        "SW-RS-DSC-SY-0007"
+      ],
+      "admission": "PARTIAL_RAW_RECORDS_ONLY",
+      "finite_quaternion_rows": 21600,
+      "flags_q_raw": {
+        "0": 14209,
+        "1": 16,
+        "2": 180,
+        "5": 5315,
+        "17": 1880
+      },
+      "maneuver_id_raw": {
+        "0": 19275,
+        "4": 2325
+      },
+      "quaternion_component_order_and_quality_dictionary": "UNVERIFIED"
+    }
+  },
+  "limits": {
+    "actual_effective_area": "UNKNOWN; published orbit-frame vectors need geometry, basis and visibility",
+    "physical_Cd_and_reference_area": "UNKNOWN; no certified matched gas-surface and reference-area model",
+    "net_thrust": "UNKNOWN; nonzero on-time is an event candidate, nominal zero cannot exclude impulse",
+    "quality_policy": "Raw 0601 codes only. Issue 5.13 mapping does not establish version-specific quality.",
+    "integrated_into_force": false
+  },
+  "january4_SC_ADYN": {
+    "date": "2023-01-04",
+    "mass_status": "PARTIAL_OBSERVED_0601",
+    "path": "data/raw/swarm_physical_force_readiness_v1/extracted/SW_OPER_SC_ADYN_1B_20230104T000000_20230104T235959_0601_MDR_SC_DYN.cdf",
+    "sha256": "b07c7b523fcd5118d7edf6d329a5ccf17dfe9209376415d77ad78eb4127593b4",
+    "latest_past_matching": true,
+    "age_min_s": 0.243195312,
+    "age_max_s": 0.243210938,
+    "matched_points": 361,
+    "mass_range_kg": [
+      400.717,
+      400.808
+    ],
+    "force_fraction_from_mass_only": [
+      -0.0020159278257918523,
+      -0.001789292692847999
+    ],
+    "nonzero_on_time_rows": 49,
+    "nonzero_nominal_force_rows": 0,
+    "thrust_evidence_rows": 21600,
+    "thrust_statistics_scope": "1Hz product rows within six-hour UTC window",
+    "actual_thrust": "UNKNOWN; nominal f_thr and dt_thr alone do not identify calibrated net force",
+    "actual_Cd_and_area": "UNKNOWN",
+    "range_is_uncertainty": false
+  },
+  "january4_STRAATT": {
+    "CDF_sha256": "3a76ca56c98694f465b366c9a8d3aec4286e3825c49776c01b6ab5700b08fb2e",
+    "version": "0601",
+    "raw_samples": 21600,
+    "first_UTC": "2023-01-04T06:59:52.000000000",
+    "last_UTC": "2023-01-04T12:59:51.000000000",
+    "metadata_reference": [
+      "SW-RS-DSC-SY-0007"
+    ],
+    "admission": "PARTIAL_RAW_RECORDS_ONLY",
+    "finite_quaternion_rows": 21600,
+    "flags_q_raw": {
+      "0": 14776,
+      "3": 207,
+      "6": 5298,
+      "18": 1286,
+      "1": 31,
+      "4": 2
+    },
+    "maneuver_id_raw": {
+      "0": 7335,
+      "4": 14265
+    },
+    "quaternion_component_order_and_quality_dictionary": "UNVERIFIED"
+  }
+}

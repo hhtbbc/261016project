@@ -1,0 +1,42 @@
+{
+  "degree": 90,
+  "source_sha256": "3cb4fb9f7e10bb3847feeb78785a24b67ab8f2e735ca985d60e382f5c2e32fbf",
+  "binary_sha256": "0f054b1e624d8a965bcf429f25c3ad00c50f96603b4b219644ad768b681714d8",
+  "kernel_sha256": "ae8c7ed87d5cec71117eda9b530ca6f947d0c5a2065709f64e51174656a5133a",
+  "legacy40_acceleration_max_m_s2": 3.7682474556446864e-15,
+  "legacy40_potential_max_m2_s2": 7.450580596923828e-09,
+  "reference": "Frozen SHTOOLS 4.14.1 MakeGravGridPoint, no centrifugal force; exact poles independently via Legendre endpoint limits",
+  "off_pole_points": 21,
+  "exact_poles": 2,
+  "microbenchmarks": {
+    "legacy_40": {
+      "count": 56,
+      "mean_s": 0.017433070577681065,
+      "P95_s": 0.017595774494111538
+    },
+    "normalized_40": {
+      "count": 168,
+      "mean_s": 5.409655915129752e-05,
+      "P95_s": 5.9344619512557986e-05
+    },
+    "normalized_90": {
+      "count": 168,
+      "mean_s": 0.00010673506628899347,
+      "P95_s": 0.00011265166103839875
+    }
+  },
+  "by_degree": {
+    "90": {
+      "reference_max_m_s2": 7.826686491911798e-14,
+      "pole_max_m_s2": 5.329070519114097e-15,
+      "signal_RMS_m_s2": 2.7811798165986695e-06,
+      "full_rhs": {
+        "count": 124,
+        "mean_s": 0.05014153837316459,
+        "P95_s": 0.05104500483721495
+      },
+      "projected_arc_s": 434.5265715418443
+    }
+  },
+  "peak_RSS_MiB": 170.359375
+}
