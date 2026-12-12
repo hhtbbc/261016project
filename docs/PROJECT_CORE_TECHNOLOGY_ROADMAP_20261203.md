@@ -49,3 +49,5 @@ V112 主线调整。路线 A 优先使用真实历史资料开展同窗、同初
 V113 在 V112 已暴露历史窗开展同初态 DNSAPOD 标量密度增量试验。FAST MOD 六维证据仍缺，保留产品门禁与待发 ESA 咨询稿；正式前瞻路线维持 PAUSED_PENDING_EXTERNAL_EVIDENCE。见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md。
 
 V114 完成两新日期、六条条件历史轨迹。DNSAPOD 校正的密度及小幅轨道收益在两窗复现，RK45 对 SGP4 的六小时优势未稳定复现。优先高质量初态和非相邻窗口，FAST 门禁及正式前瞻 PAUSED_PENDING_EXTERNAL_EVIDENCE 保留。见 reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。
+
+V115 完成同机 RK45 步长上限单因素对照。60 s 上限在 06-23 窗口通过亚米一致性门槛，完整耗时下降 12.85%，保留 15 s 基线与 FAST 初态外部证据门禁。07-07 和 07-21 完成元数据预登记。正式前瞻维持 PAUSED_PENDING_EXTERNAL_EVIDENCE。见 reports/SWARM_INITIAL_EFFICIENCY_V115.md。

@@ -1,0 +1,151 @@
+{
+  "selected": [
+    {
+      "date": "2026-07-07",
+      "t0": "2026-07-07T06:00:02.000",
+      "end": "2026-07-07T12:00:02.000",
+      "evaluation_phase": "SP3 10-second native phase inferred from record convention; exact grid pending P/V-independent validation",
+      "calibration_start": "2026-07-07T03:00:02.000",
+      "TLE": {
+        "epoch": "2026-07-07T03:42:38.185",
+        "age_hours": 2.289948675555384,
+        "archive_collection": "2026-07-07 08:31:26 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26188.15460862  .00007807  00000-0  13218-3 0  9997",
+          "2 39452  87.3308  48.8185 0003259  96.0368 264.1264 15.51348395709341"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "TLE_pre_origin_archive_candidate": {
+        "epoch": "2026-07-06T19:58:11.683",
+        "age_hours": 10.030643715555778,
+        "archive_collection": "2026-07-07 00:31:43 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.83207966  .00008174  00000-0  13844-3 0  9998",
+          "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "SP3COM": {
+        "name": "SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP",
+        "mtime": 1785241661,
+        "size": 439738
+      },
+      "DNSAPOD": {
+        "name": "SW_OPER_DNSAPOD_2__20260707T000000_20260707T235930_0301.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/DNS/POD/Sat_A/SW_OPER_DNSAPOD_2__20260707T000000_20260707T235930_0301.ZIP",
+        "mtime": 1787575062,
+        "size": 139599
+      },
+      "f107_previous_day": 125.3,
+      "f107a_centered81": 132.23703703703706,
+      "ap": [
+        3.0,
+        2.0,
+        4.0,
+        0.0,
+        4.0,
+        6.375,
+        18.0
+      ],
+      "eop": {
+        "ut1_utc_s_min": 0.012580725927083333,
+        "ut1_utc_s_max": 0.012754066975694445,
+        "xp_arcsec_min": 0.2107820125,
+        "xp_arcsec_max": 0.2110520375,
+        "yp_arcsec_min": 0.3839284890625,
+        "yp_arcsec_max": 0.38400724635416666,
+        "all_status_iers_b": true
+      },
+      "high_quality_navigation": "not admitted",
+      "admission": "PREREGISTERED_METADATA_ONLY"
+    },
+    {
+      "date": "2026-07-21",
+      "t0": "2026-07-21T06:00:02.000",
+      "end": "2026-07-21T12:00:02.000",
+      "evaluation_phase": "SP3 10-second native phase inferred from record convention; exact grid pending P/V-independent validation",
+      "calibration_start": "2026-07-21T03:00:02.000",
+      "TLE": {
+        "epoch": "2026-07-21T03:38:09.477",
+        "age_hours": 2.3645896355559417,
+        "archive_collection": "2026-07-21 14:58:16 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26202.15149858  .00007690  00000-0  12932-3 0  9995",
+          "2 39452  87.3303  43.6096 0003324  91.0473 269.1169 15.51531605711514"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "TLE_pre_origin_archive_candidate": {
+        "epoch": "2026-07-20T19:53:46.243",
+        "age_hours": 10.104376995555228,
+        "archive_collection": "2026-07-21 00:30:58 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.82900744  .00006641  00000-0  11161-3 0  9995",
+          "2 39452  87.3302  43.7296 0003330  91.3308 268.8334 15.51525725711463"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "SP3COM": {
+        "name": "SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203.ZIP",
+        "mtime": 1786458472,
+        "size": 439993
+      },
+      "DNSAPOD": {
+        "name": "SW_OPER_DNSAPOD_2__20260721T000000_20260721T235930_0301.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/DNS/POD/Sat_A/SW_OPER_DNSAPOD_2__20260721T000000_20260721T235930_0301.ZIP",
+        "mtime": 1787575084,
+        "size": 135980
+      },
+      "f107_previous_day": 136.9,
+      "f107a_centered81": 129.77407407407406,
+      "ap": [
+        14.0,
+        15.0,
+        12.0,
+        7.0,
+        4.0,
+        2.75,
+        2.375
+      ],
+      "eop": {
+        "ut1_utc_s_min": 0.009199399166666667,
+        "ut1_utc_s_max": 0.009205399722222223,
+        "xp_arcsec_min": 0.21622376369212964,
+        "xp_arcsec_max": 0.2165195410763889,
+        "yp_arcsec_min": 0.37107448052083336,
+        "yp_arcsec_max": 0.37121474350694444,
+        "all_status_iers_b": true
+      },
+      "high_quality_navigation": "not admitted",
+      "admission": "PREREGISTERED_METADATA_ONLY"
+    }
+  ],
+  "excluded": [],
+  "asset_sha256": {
+    "data/raw/swarm_operational_initial_state_v107/swarm_Level2daily_Latest_baselines_POD_RD_Sat_A.json": "02d9668b4558b8acf78ac8c7b77edb18a6decdc4924b001104c9386cbf6bcab7",
+    "data/raw/swarm_initial_efficiency_v115/dns_catalog.json": "cc3cb2ec84e212ff8b90ff30df65d711c57115756fb9120664e22111f5751be8",
+    "data/raw/swarm_initial_efficiency_v115/candidate_gfz_normalized.json": "d0572747a330ea8f2581f5ce1856ec67108a437905f8802b2edf8576dc29937d",
+    "data/raw/swarm_initial_efficiency_v115/tle_candidate.json": "144f6394507a3c845fb5548f0288b7e45ea31d46ac154ee9115a4f32a8eea17f",
+    "data/raw/swarm_initial_efficiency_v115/Fobs.json": "1d54fe4580913ae2ec4ba24f663209ab0d714279c9da050fb8b90bbd3069b16a",
+    "data/raw/swarm_initial_efficiency_v115/Ap.json": "272e6adab90dfbea08c873e4507a23a4e913cc908db250c898e209cfe33546c2",
+    "data/raw/swarm_initial_efficiency_v115/ap.json": "60e6414d813ac1a1df8f14b4303ea0d231958d73e4c6f31afa6003d91a815dc0"
+  },
+  "preregistered_protocol_sha256": "7f271d3ef7440bc884a25b74dc438367da5fd44a9c7f6a652f418ada955f59c8",
+  "propagation_count": 0,
+  "used_future_PV_or_density_labels": false
+}

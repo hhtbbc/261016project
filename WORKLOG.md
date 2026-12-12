@@ -1861,3 +1861,8 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 两新窗密度 RMSE 分别降低 43.78% 和 33.53%，B4 相对 B0 六小时累计 RMS 分别降低 3.21 m 和 3.20 m。校正 RK45 仅在 22 日六小时累计和终点均优于 SGP4。
 - .venv310 单线程顺序执行，四条 RK45 各 8666 RHS；10 项定向/回归测试及独立评分复算通过。修复启动前配置接口和 UTC 解析问题，并修复事后评分收据变量名；没有正式传播重试。
 - 命令、资产业绩和限制见 experiments/swarm_multiday_density_orbit_v114/README.md、reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。建议优先闭合高质量初态，再用非相邻窗口复验。
+
+
+## 2026-12-12 V115
+
+核验九条历史轨迹 SHA，核查 FAST MOD 产品级参考点及替代导航源，按归档收集时间审查历史 TLE。使用 .venv310 单线程，经 run_swarm_initial_efficiency_v115.py 完成 600 s 预检及 P0/P1 各一次六小时传播，后以 analyze_swarm_initial_efficiency_v115.py 核验并评分。RHS 8666→7448，完整耗时下降 12.85%，最大位置差 2.406 mm，保留 15 s 基线。10 项定向与回归测试通过。初态未准入，07-07 和 07-21 仅登记。复现命令、环境、数据和验证收据见 experiments/swarm_initial_efficiency_v115/README.md。下一轮优先完成独立初态证据及完整流程计时。

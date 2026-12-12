@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "position_RMS_m": 0.001037416126884775,
+    "max_position_m": 0.0024060856030019644,
+    "terminal_position_m": 0.0024060856030019644,
+    "velocity_RMS_m_s": 1.1784732934719105e-06,
+    "max_velocity_m_s": 2.7118574105586615e-06
+  },
+  "checks": {
+    "position_RMS_m": true,
+    "max_position_m": true,
+    "terminal_position_m": true,
+    "max_velocity_m_s": true
+  },
+  "P0_vs_V114_max_position_m": 0.0,
+  "RAC_RMS_m": [
+    8.006448057740141e-05,
+    0.0010343219503258982,
+    4.842013141242952e-08
+  ],
+  "terminal_RAC_m": [
+    0.00013214567163685113,
+    -0.0024024540472060048,
+    3.878735733520242e-08
+  ],
+  "performance": {
+    "core_speedup": 1.1523371838244871,
+    "method_speedup": 1.147473858233057,
+    "worker_speedup": 1.1477776070457677,
+    "full_process_s": {
+      "P0": 448.38,
+      "P1": 390.754
+    },
+    "method_reduction_pct": 12.852045140282787,
+    "RHS_reduction_pct": 14.054927302100161
+  },
+  "numerical_status": "NUMERICAL_EQUIVALENCE_PASS",
+  "performance_status": "PERFORMANCE_TARGET_NOT_MET"
+}

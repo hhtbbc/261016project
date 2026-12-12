@@ -1,0 +1,38 @@
+{
+  "method": "P1",
+  "phase": "short",
+  "wall_s": 11.960211101919413,
+  "successful_rhs_density_queries": 230,
+  "accepted_steps": 38,
+  "nfev": 230,
+  "peak_RSS_MiB": 209.015625,
+  "trajectory_SHA256": "1efd91c7c2b27eb6b90a8bcd55b3df1128c9bdd243cab4bddacc9bea266e3b6b",
+  "query_log_SHA256": "21576f8ac56a164ad14178a4112a85e73158bc9a7c02cc629f87960e3d988481",
+  "core_s": 11.678226169198751,
+  "prep_s": 0.31712350994348526,
+  "output_diagnostics_and_write_s": 0.28198493272066116,
+  "worker_s": 12.278669122606516,
+  "step_s": {
+    "min": 0.007625729663177155,
+    "median": 17.845678973304757,
+    "max": 17.953563382041636
+  },
+  "positive_output_density": true,
+  "valid_states": true,
+  "output_density_queries": 11,
+  "earth_rotation": {
+    "count": 230,
+    "mean_s": 0.024263197054033694,
+    "P95_s": 0.024125466868281365
+  },
+  "gravity": {
+    "count": 230,
+    "mean_s": 9.759925305843353e-05,
+    "P95_s": 0.00010959450155496596
+  },
+  "load_average_after": [
+    2.2685546875,
+    2.330078125,
+    2.34912109375
+  ]
+}

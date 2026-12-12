@@ -1,0 +1,133 @@
+{
+  "tle_candidate.json": {
+    "url": "https://satchecker.cps.iau.org/tools/get-tle-data/?id=39452&id_type=catalog&start_date_jd=2461225.5&end_date_jd=2461262.750023148",
+    "request_start_UTC": "2026-12-12T02:27:44.357614+00:00",
+    "received_complete_UTC": "2026-12-12T02:27:45.717263+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://satchecker.cps.iau.org/tools/get-tle-data/?id=39452&id_type=catalog&start_date_jd=2461225.5&end_date_jd=2461262.750023148",
+    "response_headers": [
+      [
+        "Date",
+        "Sat, 12 Dec 2026 02:26:34 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "57943"
+      ]
+    ],
+    "sha256": "144f6394507a3c845fb5548f0288b7e45ea31d46ac154ee9115a4f32a8eea17f",
+    "bytes": 57943,
+    "file": "tle_candidate.json",
+    "elapsed_s": 1.3596729598939419
+  },
+  "dns_catalog.json": {
+    "url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FDNS%2FPOD%2FSat_A",
+    "request_start_UTC": "2026-12-12T02:27:44.359711+00:00",
+    "received_complete_UTC": "2026-12-12T02:28:08.388707+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://swarm-diss.eo.esa.int/?do=list&maxfiles=10000&pos=0&file=swarm%2FLevel2daily%2FLatest_baselines%2FDNS%2FPOD%2FSat_A",
+    "response_headers": [
+      [
+        "Date",
+        "Sat, 12 Dec 2026 02:26:34 GMT"
+      ],
+      [
+        "Transfer-Encoding",
+        "chunked"
+      ],
+      [
+        "Content-Type",
+        "text/html; charset=UTF-8"
+      ]
+    ],
+    "sha256": "cc3cb2ec84e212ff8b90ff30df65d711c57115756fb9120664e22111f5751be8",
+    "bytes": 1452680,
+    "file": "dns_catalog.json",
+    "elapsed_s": 24.029024820774794
+  },
+  "Fobs.json": {
+    "url": "https://kp.gfz.de/app/json/?start=2026-05-28T00%3A00%3A00Z&end=2026-09-19T23%3A59%3A59Z&index=Fobs",
+    "request_start_UTC": "2026-12-12T02:27:44.360576+00:00",
+    "received_complete_UTC": "2026-12-12T02:27:46.218069+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/app/json/?start=2026-05-28T00%3A00%3A00Z&end=2026-09-19T23%3A59%3A59Z&index=Fobs",
+    "response_headers": [
+      [
+        "Date",
+        "Sat, 12 Dec 2026 02:26:34 GMT"
+      ],
+      [
+        "Content-Length",
+        "3402"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "1d54fe4580913ae2ec4ba24f663209ab0d714279c9da050fb8b90bbd3069b16a",
+    "bytes": 3402,
+    "file": "Fobs.json",
+    "elapsed_s": 1.8575094155967236
+  },
+  "Ap.json": {
+    "url": "https://kp.gfz.de/app/json/?start=2026-07-07T00%3A00%3A00Z&end=2026-08-10T23%3A59%3A59Z&index=Ap&status=def",
+    "request_start_UTC": "2026-12-12T02:27:44.361724+00:00",
+    "received_complete_UTC": "2026-12-12T02:27:46.638843+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/app/json/?start=2026-07-07T00%3A00%3A00Z&end=2026-08-10T23%3A59%3A59Z&index=Ap&status=def",
+    "response_headers": [
+      [
+        "Date",
+        "Sat, 12 Dec 2026 02:26:35 GMT"
+      ],
+      [
+        "Content-Length",
+        "1255"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "272e6adab90dfbea08c873e4507a23a4e913cc908db250c898e209cfe33546c2",
+    "bytes": 1255,
+    "file": "Ap.json",
+    "elapsed_s": 2.2771400809288025
+  },
+  "ap.json": {
+    "url": "https://kp.gfz.de/app/json/?start=2026-07-04T00%3A00%3A00Z&end=2026-08-10T23%3A59%3A59Z&index=ap&status=def",
+    "request_start_UTC": "2026-12-12T02:27:44.361299+00:00",
+    "received_complete_UTC": "2026-12-12T02:27:46.255070+00:00",
+    "formal_publication_UTC": null,
+    "http_status": 200,
+    "final_url": "https://kp.gfz.de/app/json/?start=2026-07-04T00%3A00%3A00Z&end=2026-08-10T23%3A59%3A59Z&index=ap&status=def",
+    "response_headers": [
+      [
+        "Date",
+        "Sat, 12 Dec 2026 02:26:34 GMT"
+      ],
+      [
+        "Content-Length",
+        "10201"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "sha256": "60e6414d813ac1a1df8f14b4303ea0d231958d73e4c6f31afa6003d91a815dc0",
+    "bytes": 10201,
+    "file": "ap.json",
+    "elapsed_s": 1.8937928229570389
+  },
+  "raw_header_receipt_SHA256": "a39369e98e7791058c8aead177f0665e552822eeae4d745afd6bbed86dc81dc0"
+}

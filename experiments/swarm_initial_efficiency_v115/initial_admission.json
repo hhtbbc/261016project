@@ -1,0 +1,36 @@
+{
+  "status": "BLOCKED_HIGH_QUALITY_INITIAL_STATE",
+  "FAST_MOD": "BLOCKED_FRAME_REFERENCE_POINT",
+  "file": "SW_FAST_MODA_SC_1B_20260620T203121_20260621T040721_0602.ZIP",
+  "archive_sha256": "833822a3ebf682d5b6f74e963c55bf630a4bc97c8d66ce672a1ddd53a7b71857",
+  "hdr_sha256": "54bc8d6a782ed5933cc214f57c5b3d33460af20a851481d5e23a61dd3e434651",
+  "native_end_utc": "2026-06-21T04:07:21Z",
+  "planned_continuation_s": 1541,
+  "propagated_I0": false,
+  "propagated_I4": false,
+  "evidence": [
+    {
+      "product": "FAST MOD 0602",
+      "source": "https://vires.services/hapi/",
+      "finding": "Published spherical positions; no product-specific 6D physical reference point"
+    },
+    {
+      "product": "SP3 header CoN",
+      "source": "https://www.ngs.noaa.gov/igsacc/procedures/",
+      "finding": "Crust-fixed loading correction field; not evidence of spacecraft center of mass"
+    },
+    {
+      "product": "OPER MOD",
+      "source": "https://swarm-disc.github.io/product-catalogue-tools/SW_MODx_SC_1B.html",
+      "finding": "Generic ITRF documentation and postprocessed archive do not close reference point or timing"
+    },
+    {
+      "product": "SP3COM",
+      "source": "https://swarm-disc.github.io/product-catalogue-tools/SW_SP3xCOM_2_.html",
+      "finding": "CoM documented; excluded as final reference with shared observations/fit"
+    }
+  ],
+  "existing_NAV_solution": "No ready project GNSS POD tool found",
+  "draft_reused": true,
+  "reached_out": false
+}

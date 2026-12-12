@@ -1,0 +1,95 @@
+{
+  "window": {
+    "t0": "2026-06-23T04:35:02+00:00",
+    "calibration_start": "2026-06-23T01:35:02+00:00",
+    "end": "2026-06-23T10:35:02+00:00",
+    "sp3": {
+      "mtime": 1784029662,
+      "size": 439895,
+      "name": "SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+      "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260622T235942_20260623T235942_0203.ZIP",
+      "is_dir": false,
+      "is_readable": true,
+      "is_writable": false,
+      "is_executable": false,
+      "more": 0
+    }
+  },
+  "date": "20260623",
+  "order": [
+    "P0",
+    "P1"
+  ],
+  "short_seconds": 600,
+  "full_seconds": 21600,
+  "settings": {
+    "P0": {
+      "rtol": 1e-12,
+      "atol": [
+        1e-05,
+        1e-05,
+        1e-05,
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      "max_step": 15
+    },
+    "P1": {
+      "rtol": 1e-12,
+      "atol": [
+        1e-05,
+        1e-05,
+        1e-05,
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      "max_step": 60
+    }
+  },
+  "limits": {
+    "position_RMS_m": 0.1,
+    "max_position_m": 0.5,
+    "terminal_position_m": 0.5,
+    "max_velocity_m_s": 0.001
+  },
+  "full_process_reduction_target_pct": 20,
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_ORBIT_COMPARISON",
+    "AVAILABILITY_UNVERIFIED",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "PROVISIONAL_EPHEMERIS"
+  ],
+  "historical_track_sha256": {
+    "B0": "539b70cdd880d70ed288764f6ca25f838cbd96bae3284e40ae25a5ab24f47992",
+    "B3": "749d99618c398a0c7932317ae0af6dc9fbe42e5857d7da7de9f12b0b794435ea",
+    "B4": "bae3c4301a9c47c3e1a7ed4fcfc3cd9c509db1578f425bc2846da61daca34d98"
+  },
+  "config_sha256": "0b0f7461c191858383a900d4dd76cac4b6bf372ff35fc3379278615c334af712",
+  "calibration_sha256": "d34a7ef8bd585e89f63d1fcb360194c045c0c5c68c7d7c62b12c31063e8b1e4c",
+  "initial_sha256": "1d4a3293ec4558e153ad29d53ee7a72f93e3bd607970c3638054aae09b597c3d",
+  "multiplier": 0.9380355142198004,
+  "logging": "same V95 full RHS JSONL for P0 and P1",
+  "host": {
+    "machine": "x86_64",
+    "kernel": "5.4.0-218-generic",
+    "cpu": "Intel(R) Xeon(R) Platinum 8336C CPU @ 2.30GHz",
+    "affinity_CPU_count": 112,
+    "python": "3.10.19",
+    "packages": {
+      "numpy": "1.25.0",
+      "scipy": "1.15.3",
+      "astropy": "6.1.7",
+      "pymsis": "0.13.0"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}

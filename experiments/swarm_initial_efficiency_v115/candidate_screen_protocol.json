@@ -1,0 +1,9 @@
+{
+  "search": "2026-07-07 to 2026-08-10 inclusive, chronological",
+  "t0": "06:00:02 UTC fixed phase of ten-second SP3 grid",
+  "period_s": 21600,
+  "days_separation": 14,
+  "exclusion": "missing directory product or TLE in previous three days, invalid definitive GFZ or IERS-B coverage; no future P/V or density values used",
+  "objective": "first eligible day then first eligible day at least 14 days later; prefer admitted navigation if already documented",
+  "forecast": "same TLE B0/B3/B4; P1 only if later authorized; cumulative RMS +1/+3/+6h and terminal error"
+}
