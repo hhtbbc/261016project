@@ -1887,3 +1887,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 核查 ESA DISS 公开根目录、L1B 全任务和最新基线、HIGHWAY Native STAC。未找到 STRAATT 明确引用的 AUXAORBMAN 0732 原件或版本配套代码字典，正式事件及净冲量保持未知。已准备 ESOC 询证稿，未发送。复核两份 0602 平台产品，21601 对 UTC 严格起点前匹配，配对非零名义力 5576 条均对应原码 2。原码段延续至 06:15:14，但未作为机动结束时间。
 
 下载并校验同日 KIN/VAL，精确 UTC 对齐 2100 个历元，COM/KIN 三维差 RMS 2.41 cm，主名义推力时段 4.19 cm；起点两解对原 TLE 的沿轨残差均约 13.81 km。VAL SLR 图日标注 −14.6±11.9 mm，图上未见主活动窗覆盖。初次 UTC 导出亚微秒误差和平台时间戳实际抖动均完成只读修正，保留失败及中间产物。环境 .venv310 单线程，V116/V117 原 53 项与 V118 新 7 项通过，无新增传播、实际 Δv 或事件参数估算。入口见 experiments/swarm_maneuver_evidence_v118/README.md。下一步由 ESA/ESOC 提供 0732/AD05、确切执行记录和校准矢量。
+
+## 2026-12-12 V119 Swarm-A 机动外部证据
+
+- 沿官方目录链接核对 53 个 DISS 分支和 HIGHWAY Native STAC，保留原始响应 SHA，目标 AUXAORBMAN 0732 及 AD05 适用编码表未取得。核对 0602 CDF、CPF 归档和两条 SLR 法向点收据。官方事件、力矢量和 Δv 未确认。
+- 命令与环境：使用 .venv310 和 CPU，执行 scripts/audit_swarm_maneuver_catalogue_v119.py、scripts/assess_swarm_maneuver_evidence_v119.py、unittest discover 和 V116–V119 定向回归。
+- 验证：定向 67 项通过，旧全量 1,013 项有 10 个环境或夹具错误，V118 已发布哈希清单通过。新增传播 0 次。结果与收据见 experiments/swarm_maneuver_external_evidence_v119/。
+- 决策：机动重建保留 BLOCKED，准备未发送的英文询证稿及附件，等待 ESA/ESOC 补齐执行记录、标定和独立六维状态。

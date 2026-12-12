@@ -1,0 +1,67 @@
+{
+  "origin_utc": "2026-07-21T06:00:02+00:00",
+  "candidates": [
+    {
+      "product": "FAST GPSxNAV",
+      "status": "BLOCKED",
+      "source_SHA256": "2a986fa0bb5ea6393f587fd4cbbb039298a7f5fcc055c3f1d0c66f2b7c706cea",
+      "filename_ends_before_main_nominal_force": [
+        "SW_FAST_GPSANAV_1B_20260720T215221_20260721T035721_0602.ZIP"
+      ],
+      "crosses_origin_by_filename": [
+        "SW_FAST_GPSANAV_1B_20260721T035721_20260721T070421_0602.ZIP"
+      ],
+      "missing": "Version-specific frame/reference point, actual availability, processing usage and uncertainty. Filename coverage is not a native-state check."
+    },
+    {
+      "product": "FAST MODx_SC",
+      "status": "BLOCKED",
+      "source_SHA256": "0343c6d430d3e6ec200e02976669abdda77128bcb48342663550b7207af71bc4",
+      "filename_ends_before_main_nominal_force": [
+        "SW_FAST_MODA_SC_1B_20260720T215221_20260721T035720_0602.ZIP"
+      ],
+      "crosses_origin_by_filename": [
+        "SW_FAST_MODA_SC_1B_20260721T035721_20260721T070420_0602.ZIP"
+      ],
+      "missing": "Version-specific frame/reference point, actual availability, processing usage and uncertainty. Filename coverage is not a native-state check."
+    },
+    {
+      "product": "SP3COM 0203",
+      "status": "BLOCKED",
+      "has_PV": true,
+      "frame": "IGc20",
+      "point": "CoM",
+      "missing": "Retrospective POD with shared inputs; no independently admitted initial covariance/release-time evidence"
+    },
+    {
+      "product": "SP3KIN 0203",
+      "status": "BLOCKED",
+      "has_PV": false,
+      "frame": "IGc20",
+      "point": "CoM",
+      "missing": "Position-only actual file; common POD inputs"
+    },
+    {
+      "product": "OPER MOD 0602",
+      "status": "BLOCKED",
+      "has_PV": "PRODUCT_FAMILY",
+      "frame": "UNVERIFIED_FOR_EVENT",
+      "point": "UNVERIFIED_FOR_EVENT",
+      "missing": "Existing V118 HDR specifically cites this product as POD input; not independent"
+    },
+    {
+      "product": "EDC ESA CPFv2 438790 / 439073",
+      "status": "BLOCKED",
+      "admitted_state": false,
+      "missing": "Predictions for laser tracking, not independent measurements. Public excerpts show sampled position; full six-dimensional coverage, covariance and independent estimation not verified. 439073 arrived after t0."
+    },
+    {
+      "product": "EDC SLR normal points 1105825 / 1105630",
+      "status": "BLOCKED",
+      "missing": "Independent range observations in two displayed passes outside primary activity, not native P/V or event logs"
+    }
+  ],
+  "eligible_pre_event": 0,
+  "eligible_post_event": 0,
+  "FAST": "BLOCKED_FRAME_REFERENCE_POINT / BLOCKED_HIGH_QUALITY_INITIAL_STATE"
+}

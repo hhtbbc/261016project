@@ -1,6 +1,8 @@
 # 当前状态
 
-> 最新（V118）：取得 07-21 SP3KIN/VAL 0203。2,100 个共同历元的 COM–KIN 位置差 RMS 2.41 cm，起点差 2.79 cm，两轨共享四项处理输入。VAL 的独立 SLR 观测未显示主要推力窗覆盖。AUXAORBMAN 0732 未在所查询的公开目录列出，正式事件、实际冲量和机动后初态重建尚未准入。FAST/正式前瞻门禁维持，见 reports/SWARM_MANEUVER_EVIDENCE_AND_REFERENCE_LINEAGE_V118.md。
+> 最新（V119）：Swarm DISS 53 个公开分支与 Native STAC 定向查证结束。0732 未列出，AD05 编码 2、正式执行事件与实际 Δv 仍未知，独立合格六维状态 0 个。重建 BLOCKED，等待 ESA/ESOC 外部证据。见 reports/SWARM_MANEUVER_EXTERNAL_EVIDENCE_V119.md。
+
+> 历史（V118）：取得 07-21 SP3KIN/VAL 0203。2,100 个共同历元的 COM–KIN 位置差 RMS 2.41 cm，起点差 2.79 cm，两轨共享四项处理输入。VAL 的独立 SLR 观测未显示主要推力窗覆盖。AUXAORBMAN 0732 未在所查询的公开目录列出，正式事件、实际冲量和机动后初态重建尚未准入。FAST/正式前瞻门禁维持，见 reports/SWARM_MANEUVER_EVIDENCE_AND_REFERENCE_LINEAGE_V118.md。
 
 > 历史（V117）：官方 Swarm-A 平台遥测与 07-21 起点前的轨道相位分离同窗，支持冻结 TLE 未反映轨道变化；事件类型和净冲量未确认。共享坐标缓存第二窗口完整耗时降 46.23%，轨迹和 RHS 日志 SHA 与 V116 B0 一致。FAST 双产品询证稿未发送，正式前瞻继续暂停。见 reports/SWARM_INITIAL_STATE_DIAGNOSIS_AND_FRAME_CACHE_V117.md。
 

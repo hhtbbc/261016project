@@ -1,0 +1,525 @@
+{
+  "source_document": {
+    "document": "SW-RS-DSC-SY-0007",
+    "issue": "5.27",
+    "date": "2025-12-17",
+    "SHA256": "da83898d9008a78fa898a87622b019aa91f44a74717a1a988755a39c656129b4",
+    "access": "Inherited original retained locally"
+  },
+  "fields": [
+    {
+      "field": "dt_thr",
+      "status": "DOCUMENTED_PRODUCT_FIELD",
+      "pages": [
+        29,
+        60
+      ],
+      "meaning": "12 on-time channels in seconds, with on-time anchored by Timestamp in specification",
+      "remaining": "Per-channel geometry, realized on-time verification and calibration"
+    },
+    {
+      "field": "f_thr",
+      "status": "NOMINAL_ONLY",
+      "pages": [
+        29,
+        60
+      ],
+      "meaning": "Three nominal combined force components in mN",
+      "remaining": "Frame/axes, calibration and achieved force"
+    },
+    {
+      "field": "m_SC",
+      "status": "DOCUMENTED_PRODUCT_FIELD",
+      "pages": [
+        60
+      ],
+      "meaning": "Spacecraft mass field in kg",
+      "remaining": "Calibration/uncertainty for executed maneuver"
+    },
+    {
+      "field": "Flags_Platform",
+      "status": "PARTIAL",
+      "pages": [
+        60
+      ],
+      "meaning": "Table 6-7 describes value 16 as thruster firing; target CDF contains 320 raw 16 rows",
+      "remaining": "Explicit 0602 compatibility/crosswalk and relation to a verified event ID"
+    },
+    {
+      "field": "q",
+      "status": "CONFLICTING_DIRECTIONS",
+      "pages": [
+        28,
+        59
+      ],
+      "meaning": "Overview prose specifies ITRF to S/C; detailed table and target CDF indicate ITRF from S/C",
+      "remaining": "Confirm active/passive convention, ordering and 0602 validity flags in a worked vector example"
+    },
+    {
+      "field": "Maneuver_Id=2",
+      "status": "UNKNOWN",
+      "pages": [
+        28,
+        35,
+        59
+      ],
+      "meaning": "Current identification code; exact value mapping delegated to AD05",
+      "remaining": "Applicable 0602 AD05 edition, code 2 meaning, official crosswalk to 0732"
+    }
+  ],
+  "products": {
+    "SC_ADYN": {
+      "version": "0602",
+      "source_SHA256": "e394634af6d94d00760608a13ca510521991f1ac3f195f5f240a6af635cfa0b7",
+      "timestamp": "UTC CDF_EPOCH",
+      "CDF_attributes": {
+        "f_thr": {
+          "DESCRIPTION": "Nominal thrust force of activated thrusters (combined x, y, z)",
+          "UNITS": "mN"
+        },
+        "dt_thr": {
+          "DESCRIPTION": "Thruster on-time",
+          "UNITS": "s"
+        },
+        "m_SC": {
+          "DESCRIPTION": "Actual mass of S/C",
+          "UNITS": "kg"
+        },
+        "thr_set": {
+          "DESCRIPTION": "Flag indicating which thruster branch is active ",
+          "UNITS": "-"
+        },
+        "Flags_Platform": {
+          "DESCRIPTION": "Flags characterizing the S/C platform information",
+          "UNITS": "-"
+        }
+      },
+      "raw_flags_counts": {
+        "0": 21282,
+        "16": 320
+      },
+      "raw_16_adjoining_runs": [
+        {
+          "first_utc": "2026-07-21T00:11:46.756000000",
+          "last_utc": "2026-07-21T00:11:49.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:14:50.756000000",
+          "last_utc": "2026-07-21T00:14:53.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:18:54.757000000",
+          "last_utc": "2026-07-21T00:18:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:19:06.756000000",
+          "last_utc": "2026-07-21T00:19:09.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:24:02.756000000",
+          "last_utc": "2026-07-21T00:24:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:24:14.757000000",
+          "last_utc": "2026-07-21T00:24:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:25:22.756000000",
+          "last_utc": "2026-07-21T00:25:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:40:42.756000000",
+          "last_utc": "2026-07-21T00:40:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:42:02.756000000",
+          "last_utc": "2026-07-21T00:42:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:51:30.756000000",
+          "last_utc": "2026-07-21T00:51:33.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:57:22.756000000",
+          "last_utc": "2026-07-21T00:57:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T00:58:42.756000000",
+          "last_utc": "2026-07-21T00:58:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:08:14.757000000",
+          "last_utc": "2026-07-21T01:08:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:10:14.757000000",
+          "last_utc": "2026-07-21T01:10:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:14:42.756000000",
+          "last_utc": "2026-07-21T01:14:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:16:42.756000000",
+          "last_utc": "2026-07-21T01:16:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:34:14.757000000",
+          "last_utc": "2026-07-21T01:34:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:38:10.756000000",
+          "last_utc": "2026-07-21T01:38:13.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:39:22.756000000",
+          "last_utc": "2026-07-21T01:39:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:40:42.756000000",
+          "last_utc": "2026-07-21T01:40:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:44:14.757000000",
+          "last_utc": "2026-07-21T01:44:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:44:54.757000000",
+          "last_utc": "2026-07-21T01:44:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:45:34.757000000",
+          "last_utc": "2026-07-21T01:45:37.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:57:22.756000000",
+          "last_utc": "2026-07-21T01:57:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T01:59:22.756000000",
+          "last_utc": "2026-07-21T01:59:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:14:58.757000000",
+          "last_utc": "2026-07-21T02:15:01.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:16:30.757000000",
+          "last_utc": "2026-07-21T02:16:33.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:19:46.756000000",
+          "last_utc": "2026-07-21T02:19:49.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:20:58.757000000",
+          "last_utc": "2026-07-21T02:21:01.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:22:42.756000000",
+          "last_utc": "2026-07-21T02:22:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:24:02.756000000",
+          "last_utc": "2026-07-21T02:24:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:26:14.757000000",
+          "last_utc": "2026-07-21T02:26:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:26:26.756000000",
+          "last_utc": "2026-07-21T02:26:29.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:28:54.757000000",
+          "last_utc": "2026-07-21T02:28:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:41:22.756000000",
+          "last_utc": "2026-07-21T02:41:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:43:22.756000000",
+          "last_utc": "2026-07-21T02:43:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:54:54.757000000",
+          "last_utc": "2026-07-21T02:54:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T02:58:10.756000000",
+          "last_utc": "2026-07-21T02:58:13.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:00:54.757000000",
+          "last_utc": "2026-07-21T03:00:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:07:22.756000000",
+          "last_utc": "2026-07-21T03:07:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:09:22.756000000",
+          "last_utc": "2026-07-21T03:09:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:23:10.757000000",
+          "last_utc": "2026-07-21T03:23:13.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:33:22.756000000",
+          "last_utc": "2026-07-21T03:33:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:35:22.756000000",
+          "last_utc": "2026-07-21T03:35:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:39:34.757000000",
+          "last_utc": "2026-07-21T03:39:37.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:39:50.757000000",
+          "last_utc": "2026-07-21T03:39:53.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:51:38.757000000",
+          "last_utc": "2026-07-21T03:51:41.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:53:34.757000000",
+          "last_utc": "2026-07-21T03:53:37.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:58:18.757000000",
+          "last_utc": "2026-07-21T03:58:21.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T03:59:22.756000000",
+          "last_utc": "2026-07-21T03:59:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:01:22.756000000",
+          "last_utc": "2026-07-21T04:01:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:01:30.756000000",
+          "last_utc": "2026-07-21T04:01:33.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:08:14.757000000",
+          "last_utc": "2026-07-21T04:08:17.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:08:54.757000000",
+          "last_utc": "2026-07-21T04:08:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:09:34.757000000",
+          "last_utc": "2026-07-21T04:09:37.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:18:18.757000000",
+          "last_utc": "2026-07-21T04:18:21.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:18:42.756000000",
+          "last_utc": "2026-07-21T04:18:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:18:54.757000000",
+          "last_utc": "2026-07-21T04:18:57.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:20:42.756000000",
+          "last_utc": "2026-07-21T04:20:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:26:42.756000000",
+          "last_utc": "2026-07-21T04:26:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:30:02.756000000",
+          "last_utc": "2026-07-21T04:30:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:38:02.756000000",
+          "last_utc": "2026-07-21T04:38:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:41:22.756000000",
+          "last_utc": "2026-07-21T04:41:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:42:18.757000000",
+          "last_utc": "2026-07-21T04:42:21.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:43:34.757000000",
+          "last_utc": "2026-07-21T04:43:37.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:45:06.756000000",
+          "last_utc": "2026-07-21T04:45:09.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:50:42.756000000",
+          "last_utc": "2026-07-21T04:50:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:53:06.756000000",
+          "last_utc": "2026-07-21T04:53:09.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:53:58.756000000",
+          "last_utc": "2026-07-21T04:54:01.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:54:42.756000000",
+          "last_utc": "2026-07-21T04:54:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T04:56:18.757000000",
+          "last_utc": "2026-07-21T04:56:21.756000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:06:02.756000000",
+          "last_utc": "2026-07-21T05:06:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:09:18.756000000",
+          "last_utc": "2026-07-21T05:09:25.757000000",
+          "rows": 8
+        },
+        {
+          "first_utc": "2026-07-21T05:20:02.756000000",
+          "last_utc": "2026-07-21T05:20:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:23:22.756000000",
+          "last_utc": "2026-07-21T05:23:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:34:02.756000000",
+          "last_utc": "2026-07-21T05:34:05.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:37:22.756000000",
+          "last_utc": "2026-07-21T05:37:25.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:48:42.756000000",
+          "last_utc": "2026-07-21T05:48:45.757000000",
+          "rows": 4
+        },
+        {
+          "first_utc": "2026-07-21T05:52:02.756000000",
+          "last_utc": "2026-07-21T05:52:05.757000000",
+          "rows": 4
+        }
+      ],
+      "prefix_last_utc": "2026-07-21T06:00:01.757000000",
+      "first_not_in_prefix_utc": "2026-07-21T06:00:02.756000000"
+    },
+    "STRAATT": {
+      "version": "0602",
+      "source_SHA256": "5d4cde99255e493edc9d7e7296aad241a6f127efb5731c2851a2dd6bc7d82bec",
+      "timestamp": "UTC CDF_EPOCH",
+      "CDF_attributes": {
+        "q": {
+          "DESCRIPTION": "Quaternion, transformation: ITRF <- S/C",
+          "UNITS": "-"
+        },
+        "Flags_q": {
+          "DESCRIPTION": "Flags characterizing the attitude information,",
+          "UNITS": "-"
+        },
+        "SyncStatus": {
+          "DESCRIPTION": "Synchronization status",
+          "UNITS": "-"
+        },
+        "Maneuver_Id": {
+          "DESCRIPTION": "Current maneuver identification code",
+          "UNITS": "-"
+        }
+      }
+    }
+  }
+}

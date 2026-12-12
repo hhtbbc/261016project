@@ -1,0 +1,37 @@
+{
+  "native_SHA256": "38460fe9d2ca2b8799e8b996ecb471cc0beeccfb2eb5ba196ed70541286d9a83",
+  "native_http_status": 200,
+  "native_url": "https://ds.highway.esa.int/stac/native/",
+  "matching_collections": [
+    {
+      "url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xKIN_2_",
+      "request_UTC": "2026-12-12T06:47:28.478739+00:00",
+      "http_status": 200,
+      "final_url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xKIN_2_",
+      "received_complete_UTC": "2026-12-12T06:47:29.653856+00:00",
+      "bytes": 1210,
+      "SHA256": "f9d31b1192e3771302fd9487fe1ba26a056a1035f2ad1ada386184593db1e2e6",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/stac_kin_collection.json",
+      "reused": true,
+      "collection_id": "SW_SP3xKIN_2_",
+      "title": "Precise kinematic orbit solutions",
+      "status": "METADATA_ONLY"
+    },
+    {
+      "url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xCOM_2_",
+      "request_UTC": "2026-12-12T06:47:29.654493+00:00",
+      "http_status": 200,
+      "final_url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xCOM_2_",
+      "received_complete_UTC": "2026-12-12T06:47:30.834184+00:00",
+      "bytes": 1226,
+      "SHA256": "32e051dc7116e0c99ffd8533152ace00495eaefe8e59617c26777158f6ac4147",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/stac_com_collection.json",
+      "reused": true,
+      "collection_id": "SW_SP3xCOM_2_",
+      "title": "Precise reduced-dynamic orbit solutions",
+      "status": "METADATA_ONLY"
+    }
+  ],
+  "AUX_collection_links": [],
+  "status": "REGISTRY_ADVERTISES_NO_ORBMAN_COLLECTION"
+}

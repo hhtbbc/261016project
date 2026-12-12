@@ -1,0 +1,15 @@
+{
+  "environment": ".venv310 via scripts/activate_orbit.sh, CPU single-thread settings",
+  "focused": {"V116_to_V118": 60, "V119": 7, "passed": 67, "log": "focused_regression.txt"},
+  "full_discovery_before_new_tests": {
+    "ran": 1013,
+    "wall_s": 67.811,
+    "errors": 10,
+    "failures": 0,
+    "error_classes": {"legacy_fixture_FileExistsError": 9, "legacy_MPI_mpicc_CalledProcessError": 1},
+    "raw_log_SHA256": "818aa686015b0b974c1f35aa0c48f576ff8ba54394828d9d16725c3897aa1ed7",
+    "raw_log_path": "data/raw/swarm_maneuver_external_evidence_v119/full_regression.log"
+  },
+  "V118_published_artifact_manifest_verification": "PASS",
+  "physics_validation": "NOT_PERFORMED"
+}
