@@ -1880,3 +1880,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 在 .venv310 核对两日冻结轨迹、SatChecker、原始 SP3 与 EOP/闰秒。以 run_swarm_initial_state_diagnosis_v117.py 只读复算 07-21 初始 RAC、元素、时间和独立坐标转换。两日 TLE 龄期约 10 小时，07-21 使用同一 TLE 在 04:20 初始残差约 498 m，06:00 达 14.04 km。取得当日 ESA SC_ADYN/STRAATT 0602，名义推力记录与相位漂移相符，机动类型与净冲量待官方事件证据。
 
 在逻辑 CPU 30 单线程，swarm_frame_benchmark_v117.py 顺序完成两次短弧及两条六小时性能轨迹，450.192→242.088 s，完整耗时降 46.23%，全轨迹与逐 RHS 日志 SHA 对齐 V116 B0。原 47 项与新 6 项全部通过。保留 V116 历史结果和 B4 阻塞，不新增科学六小时轨迹。更新 FAST 双产品询证稿，未发送。复现入口和验证见 experiments/swarm_initial_state_diagnosis_v117/README.md。下一步先取得事件与 FAST 产品级证据。
+
+
+## 2026-12-12 V118 Swarm-A 机动证据和参考血缘
+
+核查 ESA DISS 公开根目录、L1B 全任务和最新基线、HIGHWAY Native STAC。未找到 STRAATT 明确引用的 AUXAORBMAN 0732 原件或版本配套代码字典，正式事件及净冲量保持未知。已准备 ESOC 询证稿，未发送。复核两份 0602 平台产品，21601 对 UTC 严格起点前匹配，配对非零名义力 5576 条均对应原码 2。原码段延续至 06:15:14，但未作为机动结束时间。
+
+下载并校验同日 KIN/VAL，精确 UTC 对齐 2100 个历元，COM/KIN 三维差 RMS 2.41 cm，主名义推力时段 4.19 cm；起点两解对原 TLE 的沿轨残差均约 13.81 km。VAL SLR 图日标注 −14.6±11.9 mm，图上未见主活动窗覆盖。初次 UTC 导出亚微秒误差和平台时间戳实际抖动均完成只读修正，保留失败及中间产物。环境 .venv310 单线程，V116/V117 原 53 项与 V118 新 7 项通过，无新增传播、实际 Δv 或事件参数估算。入口见 experiments/swarm_maneuver_evidence_v118/README.md。下一步由 ESA/ESOC 提供 0732/AD05、确切执行记录和校准矢量。

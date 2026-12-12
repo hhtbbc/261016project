@@ -1,0 +1,72 @@
+{
+  "ready": false,
+  "actual_delta_v": "UNKNOWN",
+  "actual_impulse": "UNKNOWN",
+  "reconstruction": "NOT_RUN",
+  "checks": {
+    "premaneuver_state": {
+      "status": "UNQUALIFIED",
+      "required_evidence": "Valid-time, released independent pre-event P/V in verified frame/point",
+      "owner": "ESA/ESOC Flight Dynamics"
+    },
+    "executed_event_and_interval": {
+      "status": "UNKNOWN",
+      "required_evidence": "AUXAORBMAN 0732 and AD05 mapping plus command/execution log with UTC intervals",
+      "owner": "ESA/ESOC Flight Control and Product Support"
+    },
+    "calibrated_thrust_vector": {
+      "status": "UNKNOWN",
+      "required_evidence": "Actual thrust vector history with units and quality descriptor",
+      "owner": "ESA/ESOC Flight Control"
+    },
+    "thrust_reference_frame": {
+      "status": "UNKNOWN",
+      "required_evidence": "Axes, orientation, sign and point of application for force vectors",
+      "owner": "ESA/ESOC and Swarm platform calibration"
+    },
+    "attitude_transform": {
+      "status": "PARTIAL",
+      "required_evidence": "0602 quaternion convention, frame, flags, timestamps and alignment with force",
+      "owner": "ESA/Swarm Product Support"
+    },
+    "maneuver_mass": {
+      "status": "PARTIAL",
+      "required_evidence": "SC_ADYN m_SC range measured as product field; calibration and uncertainty needed for actual impulse model",
+      "owner": "ESA/ESOC platform team"
+    },
+    "thruster_calibration": {
+      "status": "UNKNOWN",
+      "required_evidence": "Thruster geometry, nominal-to-actual conversion and uncertainty",
+      "owner": "ESA/ESOC platform team"
+    },
+    "other_forces": {
+      "status": "INHERITED_HISTORICAL",
+      "required_evidence": "Freeze V117 common numerical setup; validate omitted forces for new event arc",
+      "owner": "Project"
+    },
+    "uncertainty": {
+      "status": "UNKNOWN",
+      "required_evidence": "P/V covariance and actual force/time/attitude/mass uncertainty",
+      "owner": "ESA/ESOC Flight Dynamics and platform team"
+    }
+  },
+  "plan": {
+    "scope": "Historical short arc only, up to original t0",
+    "R0": "Common verified pre-event state and inherited numerical/physical baseline",
+    "R1": "Same setup plus independently documented executed force history only",
+    "representation": "Calibrated inertial acceleration from epoch-aligned force, tested attitude and mass",
+    "numerics": "Reuse V117 exact state cache, original RK45 tolerances and max_step=15 s",
+    "scoring": "COM/KIN position comparison after propagation; SLR only where available with independent coverage",
+    "estimation_from_SP3": false
+  },
+  "source_SHA256": {
+    "acquisition.json": "d31cf07d0ac1d7dc286efc131751b98d16803bc4e596d6d662ea89a4f16b0392",
+    "telemetry_alignment.json": "dc5386d8af7aa31d8af822228e925f1f7bca57bac87fa28460162579239c69b5",
+    "reference_headers.json": "0dca0c29b693ecaadc5bb57dfbfe99c4ca581d3ab891717207d8d1ff925535c6",
+    "com_kin_comparison.json": "e0ca6eef92a593a06496506ed9042d1d1085f9c0f5cbb00414d2a5dfd94638bb",
+    "sp3val_review.json": "cf762f0cccc0126462ac9feeef1ba771b594155fac6d48430dafe0a671931974"
+  },
+  "B4": "BLOCKED_59_OF_360",
+  "FAST": "BLOCKED_FRAME_REFERENCE_POINT / BLOCKED_HIGH_QUALITY_INITIAL_STATE",
+  "prospective": "PAUSED_PENDING_EXTERNAL_EVIDENCE"
+}

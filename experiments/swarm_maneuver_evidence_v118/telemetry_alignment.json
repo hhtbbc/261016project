@@ -1,0 +1,56 @@
+{
+  "window_UTC": [
+    "2026-07-21T00:00:00.000000000",
+    "2026-07-21T06:00:02.000000000"
+  ],
+  "strictly_before_origin": true,
+  "time_system": "UTC CDF_EPOCH",
+  "SC_ADYN_rows": 21602,
+  "STRAATT_rows": 21602,
+  "SC_ADYN_dt_thr_nonzero_rows": 7006,
+  "SC_ADYN_f_thr_nonzero_rows": 5577,
+  "STRAATT_raw_code_counts": {
+    "4": 13759,
+    "2": 7843
+  },
+  "paired_rows": 21601,
+  "nominal_force_nonzero_paired_code_2": 5576,
+  "dt_thr_nonzero_paired_code_2": 6944,
+  "nominal_force_nonzero_all_paired": 5576,
+  "offset_s_range": [
+    0.24,
+    0.244
+  ],
+  "raw_code_2_daily_runs": [
+    {
+      "first_UTC": "2026-07-21T03:49:19.000000000",
+      "last_UTC": "2026-07-21T06:15:14.000000000",
+      "rows": 8756
+    }
+  ],
+  "finite_quaternion_rows": 21602,
+  "spacecraft_mass_field_kg_range": [
+    380.843,
+    382.154
+  ],
+  "SC_ADYN_thr_set_raw_counts": {
+    "1": 21602
+  },
+  "STRAATT_Flags_q_counts": {
+    "0": 13691,
+    "3": 41,
+    "6": 3674,
+    "18": 2102,
+    "2": 78,
+    "5": 1082,
+    "17": 930,
+    "19": 2,
+    "34": 2
+  },
+  "code_2_mapping": "UNKNOWN",
+  "attitude_to_force_transform": "UNKNOWN",
+  "actual_impulse": "UNKNOWN",
+  "actual_delta_v": "UNKNOWN",
+  "auxiliary_reference": "SW_OPER_AUXAORBMAN_20140115T115151_20260731T060336_0732",
+  "aligned_local_SHA256": "0f5e42bbe82d1524f1ec434bfd698d2f301ddb10b8ba55a4b444ddc63f1f3778"
+}

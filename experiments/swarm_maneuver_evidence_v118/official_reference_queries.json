@@ -1,0 +1,42 @@
+{
+  "KIN": {
+    "url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xKIN_2_",
+    "request_UTC": "2026-12-12T06:47:28.478739+00:00",
+    "http_status": 200,
+    "final_url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xKIN_2_",
+    "received_complete_UTC": "2026-12-12T06:47:29.653856+00:00",
+    "bytes": 1210,
+    "SHA256": "f9d31b1192e3771302fd9487fe1ba26a056a1035f2ad1ada386184593db1e2e6",
+    "raw_path": "data/raw/swarm_maneuver_evidence_v118/stac_kin_collection.json"
+  },
+  "COM": {
+    "url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xCOM_2_",
+    "request_UTC": "2026-12-12T06:47:29.654493+00:00",
+    "http_status": 200,
+    "final_url": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xCOM_2_",
+    "received_complete_UTC": "2026-12-12T06:47:30.834184+00:00",
+    "bytes": 1226,
+    "SHA256": "32e051dc7116e0c99ffd8533152ace00495eaefe8e59617c26777158f6ac4147",
+    "raw_path": "data/raw/swarm_maneuver_evidence_v118/stac_com_collection.json"
+  },
+  "esoc_mission": {
+    "url": "https://esoc.esa.int/content/swarm",
+    "request_UTC": "2026-12-12T06:47:30.834615+00:00",
+    "http_status": 200,
+    "final_url": "https://esoc.esa.int/content/swarm",
+    "received_complete_UTC": "2026-12-12T06:47:32.253047+00:00",
+    "bytes": 38001,
+    "SHA256": "4d4f1f792ac26f22b30396f2f8543ce6edf67b424328cb434ea9a0ced515ab53",
+    "raw_path": "data/raw/swarm_maneuver_evidence_v118/esoc_mission.html"
+  },
+  "ilrs_maneuver": {
+    "url": "https://ilrs.gsfc.nasa.gov/data_and_products/predictions/maneuver.html",
+    "request_UTC": "2026-12-12T06:47:32.253669+00:00",
+    "http_status": 200,
+    "final_url": "https://ilrs.gsfc.nasa.gov/data_and_products/predictions/maneuver.html",
+    "received_complete_UTC": "2026-12-12T06:47:33.666663+00:00",
+    "bytes": 22008,
+    "SHA256": "bce51c939b9c05ccd036e35f88419beb05f11a8633124a5c7e6a47903104680f",
+    "raw_path": "data/raw/swarm_maneuver_evidence_v118/ilrs_maneuver.html"
+  }
+}

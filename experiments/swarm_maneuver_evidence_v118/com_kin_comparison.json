@@ -1,0 +1,86 @@
+{
+  "KIN": {
+    "mode": "P only",
+    "velocity_records": 0,
+    "frame": "IGc20",
+    "satellite": "L47",
+    "time_system": "GPS",
+    "stated_cadence_s": 0.0,
+    "observed_native_gap_s_histogram": {
+      "1.0": 84461,
+      "2.0": 9,
+      "28.0": 1,
+      "13.0": 1,
+      "103.0": 1,
+      "267.0": 1,
+      "92.0": 1,
+      "16.0": 3,
+      "19.0": 2,
+      "30.0": 1,
+      "11.0": 1,
+      "3.0": 3,
+      "10.0": 1,
+      "77.0": 1,
+      "6.0": 1,
+      "76.0": 1,
+      "17.0": 2,
+      "479.0": 1,
+      "83.0": 1,
+      "48.0": 1,
+      "25.0": 1,
+      "14.0": 2,
+      "29.0": 1,
+      "270.0": 1,
+      "58.0": 1,
+      "7.0": 1,
+      "51.0": 1
+    },
+    "epochs": 84503,
+    "first_UTC": "2026-07-20T23:59:42.000",
+    "last_UTC": "2026-07-21T23:59:41.000",
+    "one_second_slots_missing": 1897
+  },
+  "COM": {
+    "mode": "P/V",
+    "frame": "IGc20",
+    "satellite": "L47",
+    "time_system": "GPS",
+    "epochs": 8640,
+    "cadence_s": 10.0
+  },
+  "matched_before_including_t0": 2100,
+  "possible_COM_anchors": 2161,
+  "native_exact_only": true,
+  "windows": {
+    "before_main_nominal_force": {
+      "n": 1521,
+      "position_RMS_m": 0.012831933656033004,
+      "RAC_RMS_m": [
+        0.01071971202541816,
+        0.00514492975332213,
+        0.004824520004966154
+      ]
+    },
+    "during_main_nominal_force": {
+      "n": 536,
+      "position_RMS_m": 0.041911255984984117,
+      "RAC_RMS_m": [
+        0.03040237776824718,
+        0.02198998634657884,
+        0.018673224273085067
+      ]
+    },
+    "after_main_nominal_force_to_t0": {
+      "n": 43,
+      "position_RMS_m": 0.02409461962351425,
+      "RAC_RMS_m": [
+        0.013398154101993449,
+        0.007438968862497883,
+        0.01859306063357674
+      ]
+    }
+  },
+  "position_RMS_m": 0.02407252832182035,
+  "max_position_m": 0.08603598045315584,
+  "TLE_along_source_SHA256": "def4fbae3f27eb13509600b01dc2f83877c8c4fec41312a8e8604ca68cc58cb1"
+}

@@ -1,0 +1,278 @@
+{
+  "SP3AKIN": {
+    "directory": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FKIN%2FSat_A&maxfiles=10000&pos=0",
+      "request_UTC": "2026-12-12T06:43:07.861100+00:00",
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FKIN%2FSat_A&maxfiles=10000&pos=0",
+      "received_complete_UTC": "2026-12-12T06:43:32.562028+00:00",
+      "bytes": 1818541,
+      "SHA256": "2f771c7062dd6e5732c058d6ef03bd1694c8385672aa49590648e00d11fd4407",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/sp3akin_catalog.json"
+    },
+    "status": "DOWNLOADED_CRC_CHECKED",
+    "matches": [
+      {
+        "mtime": 1786457853,
+        "size": 4899272,
+        "name": "SW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/KIN/Sat_A/SW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    ],
+    "download": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FKIN%2FSat_A%2FSW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.ZIP",
+      "request_UTC": "2026-12-12T06:43:32.580379+00:00",
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FKIN%2FSat_A%2FSW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.ZIP",
+      "received_complete_UTC": "2026-12-12T06:44:31.129498+00:00",
+      "bytes": 4899272,
+      "SHA256": "94951a68e6fd2c5bc0f61846554c744d7e170e93819cfd1008620889b2e444de",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/SW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.ZIP"
+    },
+    "members": [
+      {
+        "name": "SW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.sp3",
+        "bytes": 17156032,
+        "SHA256": "a2a4e9cc8498fc4e98ce0737e8ac505a3806ad421fcc576c06cedcea7a0ad965",
+        "crc32": "ce2a344f"
+      },
+      {
+        "name": "SW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203.HDR",
+        "bytes": 2625,
+        "SHA256": "5d35ddf58b3550a12e1c0f139f75955a3d9e1c4e6e1021265711549c1ff2b3ab",
+        "crc32": "21ffc6bc"
+      }
+    ]
+  },
+  "SP3AVAL": {
+    "directory": {
+      "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FVAL%2FSat_A&maxfiles=10000&pos=0",
+      "request_UTC": "2026-12-12T06:43:07.863503+00:00",
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FVAL%2FSat_A&maxfiles=10000&pos=0",
+      "received_complete_UTC": "2026-12-12T06:43:27.492970+00:00",
+      "bytes": 1812944,
+      "SHA256": "5244a932ed3abe47be87c47840df04ee293c02b808936c2c065d2c7353e069ff",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/sp3aval_catalog.json"
+    },
+    "status": "DOWNLOADED_CRC_CHECKED",
+    "matches": [
+      {
+        "mtime": 1786457877,
+        "size": 451490,
+        "name": "SW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/VAL/Sat_A/SW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.ZIP",
+        "is_dir": false,
+        "is_readable": true,
+        "is_writable": false,
+        "is_executable": false,
+        "more": 0
+      }
+    ],
+    "download": {
+      "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FVAL%2FSat_A%2FSW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.ZIP",
+      "request_UTC": "2026-12-12T06:43:27.511117+00:00",
+      "http_status": 200,
+      "final_url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FVAL%2FSat_A%2FSW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.ZIP",
+      "received_complete_UTC": "2026-12-12T06:43:28.970383+00:00",
+      "bytes": 451490,
+      "SHA256": "5a10331de7293e061524d31f70290c119a66f21336bff35a1aa639634837cf4d",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/SW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.ZIP"
+    },
+    "members": [
+      {
+        "name": "SW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.pdf",
+        "bytes": 948232,
+        "SHA256": "d9db20331a57fc8faa5786f8b708d1b5f29a4f0561f30df215904a3bb3598973",
+        "crc32": "7bcd7585"
+      },
+      {
+        "name": "SW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203.HDR",
+        "bytes": 2589,
+        "SHA256": "8c1d5b7c5c88191eb56cbbcd6e473fe8a18152f4f10f60822f4b3bd176d48c66",
+        "crc32": "da83cc4d"
+      }
+    ]
+  },
+  "AUXAORBMAN": {
+    "exact_id": "SW_OPER_AUXAORBMAN_20140115T115151_20260731T060336_0732",
+    "status": "NOT_LISTED_IN_QUERIED_PUBLIC_PATHS",
+    "raw_file_acquired": false,
+    "raw_format": null,
+    "product_Hdr": null,
+    "access_interpretation": "No matched public entry. Access restriction versus internal archive was not established.",
+    "DISS": {
+      "root": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "b2845e06dc6e4f795e7dcdd7e2379fbc01f7fb1c3ebf68fed77dd386a6aaf6a3",
+        "bytes": 1000,
+        "entries": [
+          "swarm/Advanced",
+          "swarm/Fast",
+          "swarm/Level1b",
+          "swarm/Level2daily",
+          "swarm/Level2longterm",
+          "swarm/Multimission"
+        ]
+      },
+      "l1": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel1b&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "553e7fbf386633db12c9cb93ca6c9d04372bbec044fe6d8f8e7411611c18ed81",
+        "bytes": 416,
+        "entries": [
+          "swarm/Level1b/Entire_mission_data",
+          "swarm/Level1b/Latest_baselines"
+        ]
+      },
+      "entire": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel1b%2FEntire_mission_data&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "4f2b8573852f21e28bb5800e63ae42ea172e952fea92357338b19f4e9b1c64e1",
+        "bytes": 5989,
+        "entries": [
+          "swarm/Level1b/Entire_mission_data/ASMxAUX",
+          "swarm/Level1b/Entire_mission_data/ASMxAUX.txt",
+          "swarm/Level1b/Entire_mission_data/EFIxLPI",
+          "swarm/Level1b/Entire_mission_data/EFIxLPI.txt",
+          "swarm/Level1b/Entire_mission_data/EFIx_LP",
+          "swarm/Level1b/Entire_mission_data/EFIx_LP.txt",
+          "swarm/Level1b/Entire_mission_data/GPSxNAV",
+          "swarm/Level1b/Entire_mission_data/GPSxNAV.txt",
+          "swarm/Level1b/Entire_mission_data/GPSx_RN",
+          "swarm/Level1b/Entire_mission_data/GPSx_RN.txt",
+          "swarm/Level1b/Entire_mission_data/GPSx_RO",
+          "swarm/Level1b/Entire_mission_data/GPSx_RO.txt",
+          "swarm/Level1b/Entire_mission_data/LP_x_CA",
+          "swarm/Level1b/Entire_mission_data/LP_x_CA.txt",
+          "swarm/Level1b/Entire_mission_data/MAGx_CA",
+          "swarm/Level1b/Entire_mission_data/MAGx_CA.txt",
+          "swarm/Level1b/Entire_mission_data/MAGx_HR",
+          "swarm/Level1b/Entire_mission_data/MAGx_HR.txt",
+          "swarm/Level1b/Entire_mission_data/MAGx_LR",
+          "swarm/Level1b/Entire_mission_data/MAGx_LR.txt",
+          "swarm/Level1b/Entire_mission_data/MODx_SC",
+          "swarm/Level1b/Entire_mission_data/MODx_SC.txt",
+          "swarm/Level1b/Entire_mission_data/ORBCNT",
+          "swarm/Level1b/Entire_mission_data/SC_xDYN",
+          "swarm/Level1b/Entire_mission_data/SC_xDYN.txt",
+          "swarm/Level1b/Entire_mission_data/STRxATT",
+          "swarm/Level1b/Entire_mission_data/STRxATT.txt",
+          "swarm/Level1b/Entire_mission_data/STRxEPF",
+          "swarm/Level1b/Entire_mission_data/STRxEPF.txt",
+          "swarm/Level1b/Entire_mission_data/VFMxAUX",
+          "swarm/Level1b/Entire_mission_data/VFMxAUX.txt"
+        ]
+      },
+      "latest": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel1b%2FLatest_baselines&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "b1b2d3d8aba9bee36a60d256a0615b3fdfd89f3a9352331cdc6260b653ad3fd4",
+        "bytes": 5896,
+        "entries": [
+          "swarm/Level1b/Latest_baselines/ASMxAUX",
+          "swarm/Level1b/Latest_baselines/ASMxAUX.txt",
+          "swarm/Level1b/Latest_baselines/EFIxLPI",
+          "swarm/Level1b/Latest_baselines/EFIxLPI.txt",
+          "swarm/Level1b/Latest_baselines/EFIx_LP",
+          "swarm/Level1b/Latest_baselines/EFIx_LP.txt",
+          "swarm/Level1b/Latest_baselines/GPSxNAV",
+          "swarm/Level1b/Latest_baselines/GPSxNAV.txt",
+          "swarm/Level1b/Latest_baselines/GPSx_RN",
+          "swarm/Level1b/Latest_baselines/GPSx_RN.txt",
+          "swarm/Level1b/Latest_baselines/GPSx_RO",
+          "swarm/Level1b/Latest_baselines/GPSx_RO.txt",
+          "swarm/Level1b/Latest_baselines/LP_x_CA",
+          "swarm/Level1b/Latest_baselines/LP_x_CA.txt",
+          "swarm/Level1b/Latest_baselines/MAGx_CA",
+          "swarm/Level1b/Latest_baselines/MAGx_CA.txt",
+          "swarm/Level1b/Latest_baselines/MAGx_HR",
+          "swarm/Level1b/Latest_baselines/MAGx_HR.txt",
+          "swarm/Level1b/Latest_baselines/MAGx_LR",
+          "swarm/Level1b/Latest_baselines/MAGx_LR.txt",
+          "swarm/Level1b/Latest_baselines/MODx_SC",
+          "swarm/Level1b/Latest_baselines/MODx_SC.txt",
+          "swarm/Level1b/Latest_baselines/ORBCNT",
+          "swarm/Level1b/Latest_baselines/SC_xDYN",
+          "swarm/Level1b/Latest_baselines/SC_xDYN.txt",
+          "swarm/Level1b/Latest_baselines/STRxATT",
+          "swarm/Level1b/Latest_baselines/STRxATT.txt",
+          "swarm/Level1b/Latest_baselines/STRxEPF",
+          "swarm/Level1b/Latest_baselines/STRxEPF.txt",
+          "swarm/Level1b/Latest_baselines/VFMxAUX",
+          "swarm/Level1b/Latest_baselines/VFMxAUX.txt"
+        ]
+      },
+      "pod": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "b07e92c147356403985868d643f2293ff16e77438b48bbfb979687e2cbd9bb00",
+        "bytes": 592,
+        "entries": [
+          "swarm/Level2daily/Latest_baselines/POD/KIN",
+          "swarm/Level2daily/Latest_baselines/POD/RD",
+          "swarm/Level2daily/Latest_baselines/POD/VAL"
+        ]
+      },
+      "kin": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FKIN&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "e28c8f486ba0e778afb9c4978cd95c83ee8516ca45c17521f69e4b213a744828",
+        "bytes": 621,
+        "entries": [
+          "swarm/Level2daily/Latest_baselines/POD/KIN/Sat_A",
+          "swarm/Level2daily/Latest_baselines/POD/KIN/Sat_B",
+          "swarm/Level2daily/Latest_baselines/POD/KIN/Sat_C"
+        ]
+      },
+      "val": {
+        "url": "https://swarm-diss.eo.esa.int/?do=list&file=swarm%2FLevel2daily%2FLatest_baselines%2FPOD%2FVAL&maxfiles=1000&pos=0",
+        "http_status": 200,
+        "success": true,
+        "SHA256": "b386128ffed056b7f2814e3d89de294495b46c4faf84ba3c3ee3948052873d1e",
+        "bytes": 621,
+        "entries": [
+          "swarm/Level2daily/Latest_baselines/POD/VAL/Sat_A",
+          "swarm/Level2daily/Latest_baselines/POD/VAL/Sat_B",
+          "swarm/Level2daily/Latest_baselines/POD/VAL/Sat_C"
+        ]
+      }
+    },
+    "native_STAC": {
+      "url": "https://ds.highway.esa.int/stac/native/",
+      "request_UTC": "2026-12-12T06:44:31.327468+00:00",
+      "http_status": 200,
+      "final_url": "https://ds.highway.esa.int/stac/native/",
+      "received_complete_UTC": "2026-12-12T06:44:32.779934+00:00",
+      "bytes": 21870,
+      "SHA256": "38460fe9d2ca2b8799e8b996ecb471cc0beeccfb2eb5ba196ed70541286d9a83",
+      "raw_path": "data/raw/swarm_maneuver_evidence_v118/stac_native.json"
+    },
+    "STAC_matching_collection_links": [
+      {
+        "rel": "child",
+        "type": "application/json",
+        "title": "Precise kinematic orbit solutions",
+        "href": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xKIN_2_"
+      },
+      {
+        "rel": "child",
+        "type": "application/json",
+        "title": "Precise reduced-dynamic orbit solutions",
+        "href": "https://ds.highway.esa.int/stac/native/collections/SW_SP3xCOM_2_"
+      }
+    ]
+  }
+}

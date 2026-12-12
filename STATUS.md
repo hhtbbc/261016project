@@ -1,6 +1,8 @@
 # 当前状态
 
-> 最新（V117）：官方 Swarm-A 平台遥测与 07-21 起点前的轨道相位分离同窗，支持冻结 TLE 未反映轨道变化；事件类型和净冲量未确认。共享坐标缓存第二窗口完整耗时降 46.23%，轨迹和 RHS 日志 SHA 与 V116 B0 一致。FAST 双产品询证稿未发送，正式前瞻继续暂停。见 reports/SWARM_INITIAL_STATE_DIAGNOSIS_AND_FRAME_CACHE_V117.md。
+> 最新（V118）：取得 07-21 SP3KIN/VAL 0203。2,100 个共同历元的 COM–KIN 位置差 RMS 2.41 cm，起点差 2.79 cm，两轨共享四项处理输入。VAL 的独立 SLR 观测未显示主要推力窗覆盖。AUXAORBMAN 0732 未在所查询的公开目录列出，正式事件、实际冲量和机动后初态重建尚未准入。FAST/正式前瞻门禁维持，见 reports/SWARM_MANEUVER_EVIDENCE_AND_REFERENCE_LINEAGE_V118.md。
+
+> 历史（V117）：官方 Swarm-A 平台遥测与 07-21 起点前的轨道相位分离同窗，支持冻结 TLE 未反映轨道变化；事件类型和净冲量未确认。共享坐标缓存第二窗口完整耗时降 46.23%，轨迹和 RHS 日志 SHA 与 V116 B0 一致。FAST 双产品询证稿未发送，正式前瞻继续暂停。见 reports/SWARM_INITIAL_STATE_DIAGNOSIS_AND_FRAME_CACHE_V117.md。
 
 > 历史（V116）：完成两个非相邻窗口的五条科学轨迹及两条六小时性能轨迹。7 月 7 日原 RK45 六小时 RMS 较 SGP4 降 51.89%，7 月 21 日增 1.47%。7 月 7 日密度校正使密度 RMSE 降 37.17%，轨道 RMS 增 1.72 m。共享坐标变换使同轨迹完整计时下降 46.29%，准入后续默认候选。FAST 和正式前瞻继续等待外部证据。见 reports/SWARM_NONADJACENT_DENSITY_ORBIT_V116.md。
 

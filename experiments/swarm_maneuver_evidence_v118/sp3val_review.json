@@ -1,0 +1,45 @@
+{
+  "PDF_SHA256": "d9db20331a57fc8faa5786f8b708d1b5f29a4f0561f30df215904a3bb3598973",
+  "pages": 9,
+  "review": "Manual reading of rendered official pages; individual residuals/normal-point records unavailable",
+  "page_1": "GNSS visibility, 86400 epochs shown",
+  "page_2": "Post-fit GNSS and empirical acceleration panels; shaded segment near thrust interval, no event class or exact endpoints labelled",
+  "page_6": {
+    "plot": "24h SP3K versus RDOD",
+    "reported_center_and_spread_m": {
+      "R": [
+        0.001,
+        0.013
+      ],
+      "A": [
+        0.0,
+        0.007
+      ],
+      "C": [
+        0.0,
+        0.006
+      ]
+    }
+  },
+  "page_7": "Overlap with 2026/201 previous-day RDOD",
+  "page_8": {
+    "SLR_day_label_mm": [
+      -14.6,
+      11.9
+    ],
+    "coverage": "Two visible groups near ~01 and ~15 GPS hours; none shown 04:20–06:00 UTC"
+  },
+  "page_9": {
+    "Irkutsk_IRKL_mm": [
+      -21.1,
+      7.5
+    ],
+    "Monument_P_MOBLAS_4_mm": [
+      0.7,
+      3.0
+    ]
+  },
+  "reported_plus_minus_not_relabelled_as_RMS": true,
+  "independent_SLR_observation_inside_primary_activity_window": "NOT_SHOWN",
+  "official_event_classification": "NOT_PROVIDED"
+}

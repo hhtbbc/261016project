@@ -1,0 +1,61 @@
+{
+  "products": {
+    "SP3ACOM": {
+      "name": "SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203",
+      "description": "Time series of dynamic position and velocity of the center of mass of each satellite in the ITRF (Earth-fixed) frame",
+      "raw_inputs": [
+        "SW_OPER_GPSA_RO_1B_20260721T000000_20260721T235959_0602.rnx",
+        "SW_OPER_MODA_SC_1B_20260721T000000_20260721T235959_0602.sp3",
+        "SW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602_MDR_SC_DYN.cdf",
+        "SW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602_MDR_SAT_AT.cdf"
+      ],
+      "quality_indicator": "000",
+      "product_err": "0",
+      "time_coverage": [
+        "UTC=2026-07-20T23:59:42",
+        "UTC=2026-07-21T23:59:42"
+      ],
+      "SHA256": "1910f1a73220d892a1d918399f8264ce1758635a66bd51afe17fad6ddd55866b"
+    },
+    "SP3AKIN": {
+      "name": "SW_OPER_SP3AKIN_2__20260720T235942_20260721T235942_0203",
+      "description": "Time series of kinematic position of the center of mass of each satellite in the ITRF (Earth-fixed) frame",
+      "raw_inputs": [
+        "SW_OPER_GPSA_RO_1B_20260721T000000_20260721T235959_0602.rnx",
+        "SW_OPER_MODA_SC_1B_20260721T000000_20260721T235959_0602.sp3",
+        "SW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602_MDR_SC_DYN.cdf",
+        "SW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602_MDR_SAT_AT.cdf"
+      ],
+      "quality_indicator": "000",
+      "product_err": "0",
+      "time_coverage": [
+        "UTC=2026-07-20T23:59:42",
+        "UTC=2026-07-21T23:59:42"
+      ],
+      "SHA256": "5d35ddf58b3550a12e1c0f139f75955a3d9e1c4e6e1021265711549c1ff2b3ab"
+    },
+    "SP3AVAL": {
+      "name": "SW_OPER_SP3AVAL_2__20260720T235942_20260721T235942_0203",
+      "description": "Validation report for precise orbit solutions SP3xCOM_2_ and SP3xKIN_2_",
+      "raw_inputs": [
+        "SW_OPER_GPSA_RO_1B_20260721T000000_20260721T235959_0602.rnx",
+        "SW_OPER_MODA_SC_1B_20260721T000000_20260721T235959_0602.sp3",
+        "SW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602_MDR_SC_DYN.cdf",
+        "SW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602_MDR_SAT_AT.cdf"
+      ],
+      "quality_indicator": "000",
+      "product_err": "0",
+      "time_coverage": [
+        "UTC=2026-07-20T23:59:42",
+        "UTC=2026-07-21T23:59:42"
+      ],
+      "SHA256": "8c1d5b7c5c88191eb56cbbcd6e473fe8a18152f4f10f60822f4b3bd176d48c66"
+    }
+  },
+  "identical_input_names": [
+    "SW_OPER_GPSA_RO_1B_20260721T000000_20260721T235959_0602.rnx",
+    "SW_OPER_MODA_SC_1B_20260721T000000_20260721T235959_0602.sp3",
+    "SW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602_MDR_SC_DYN.cdf",
+    "SW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602_MDR_SAT_AT.cdf"
+  ]
+}

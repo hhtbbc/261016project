@@ -55,3 +55,5 @@ V115 完成同机 RK45 步长上限单因素对照。60 s 上限在 06-23 窗口
 V116 完成两个非相邻窗口，原 RK45 相对 SGP4 的六小时累计及终点优势各为 1/2。7 月 7 日密度改善而轨道 RMS 略恶化，7 月 21 日历史密度未准入。精确共享地固变换使配对六小时完整耗时下降 46.29%，轨迹和逐 RHS 日志 SHA 相同，作为后续默认候选。保留固定数值设置、FAST 产品级门禁和正式前瞻暂停。见 reports/SWARM_NONADJACENT_DENSITY_ORBIT_V116.md。
 
 V117 在 07-21 取得 ESA 平台遥测证据，起点前名义推力活动与轨道半长轴、相位逐步分离一致；保留事件类型、冲量和独立绝对参考的缺口。共享缓存第二窗口在 361 历元数值与日志不变时降低完整耗时 46.23%，确认为默认工程候选。V116 B4/FAST/正式前瞻门禁保持。见 reports/SWARM_INITIAL_STATE_DIAGNOSIS_AND_FRAME_CACHE_V117.md。
+
+V118 取得 07-21 KIN/VAL，确认 13.81 km 沿轨相位差对两种同血缘轨道解均成立。相互差为厘米级，VAL 未显示主推力窗的独立 SLR 覆盖。AUXAORBMAN 0732 与执行级力/姿态标定尚缺，机动感知重建和前瞻业务未准入。见 reports/SWARM_MANEUVER_EVIDENCE_AND_REFERENCE_LINEAGE_V118.md。
