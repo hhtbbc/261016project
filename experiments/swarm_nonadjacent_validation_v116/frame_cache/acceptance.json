@@ -1,0 +1,29 @@
+{
+  "metrics": {
+    "position_RMS_m": 0.0,
+    "max_position_m": 0.0,
+    "terminal_position_m": 0.0,
+    "velocity_RMS_m_s": 0.0,
+    "max_velocity_m_s": 0.0
+  },
+  "thresholds_pass": {
+    "position_RMS_m": true,
+    "max_position_m": true,
+    "terminal_position_m": true,
+    "max_velocity_m_s": true
+  },
+  "historical_P0_checksums_match": true,
+  "P0_P2_trajectory_SHA_equal": true,
+  "P0_P2_journal_SHA_equal": true,
+  "RAC_delta_RMS_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "core_speedup": 1.9012135818204188,
+  "method_speedup": 1.861977485018118,
+  "method_reduction_pct": 46.29365778876379,
+  "numerical_status": "NUMERICAL_EQUIVALENCE_PASS",
+  "performance_status": "PERFORMANCE_TARGET_PASS",
+  "default_candidate_for_next_window": true
+}

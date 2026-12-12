@@ -1,0 +1,168 @@
+{
+  "day": "20260707",
+  "window": {
+    "t0": "2026-07-07T06:00:02.000",
+    "end": "2026-07-07T12:00:02.000",
+    "calibration_start": "2026-07-07T03:00:02.000",
+    "sp3": {
+      "name": "SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP",
+      "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP",
+      "mtime": 1785241661,
+      "size": 439738
+    },
+    "dns": {
+      "name": "SW_OPER_DNSAPOD_2__20260707T000000_20260707T235930_0301.ZIP",
+      "path": "swarm/Level2daily/Latest_baselines/DNS/POD/Sat_A/SW_OPER_DNSAPOD_2__20260707T000000_20260707T235930_0301.ZIP",
+      "mtime": 1787575062,
+      "size": 139599
+    },
+    "tle": {
+      "epoch": "2026-07-06T19:58:11.683",
+      "age_hours": 10.030643715555778,
+      "archive_collection": "2026-07-07 00:31:43 UTC",
+      "source": "spacetrack",
+      "official_publication_utc": null,
+      "lines": [
+        "1 39452U 13067B   26187.83207966  .00008174  00000-0  13844-3 0  9998",
+        "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+      ],
+      "archive_precedes_origin": true,
+      "availability": "AVAILABILITY_UNVERIFIED"
+    },
+    "driver": {
+      "f107_previous_day": 125.3,
+      "f107a_centered81": 132.23703703703706,
+      "ap": [
+        3.0,
+        2.0,
+        4.0,
+        0.0,
+        4.0,
+        6.375,
+        18.0
+      ]
+    }
+  },
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_ORBIT_COMPARISON",
+    "AVAILABILITY_UNVERIFIED",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "PROVISIONAL_EPHEMERIS"
+  ],
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15
+  },
+  "protocol_sha256": "ebac605e7d9252d19043a0f7f3f8a7f39e757e149d2c9584d64f320d78fb5b22",
+  "reference": "data/raw/swarm_nonadjacent_validation_v116/20260707/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.sp3",
+  "reference_info": {
+    "frame": "IGc20",
+    "center": "CoM",
+    "satellite": "L47",
+    "native_scale": "GPS",
+    "matched_epochs": 361,
+    "model": "ITRF2020-aligned IGc20 datum, IERS-B ITRS rotation",
+    "native_count": 8640,
+    "cadence_s": 10,
+    "first_label_GPS": "2026-07-07T00:00:00",
+    "last_label_GPS": "2026-07-07T23:59:50",
+    "first_UTC": "2026-07-06T23:59:42.000",
+    "last_UTC": "2026-07-07T23:59:32.000",
+    "phase_UTC_s": 2.0,
+    "GPS_minus_UTC_s": 18.0,
+    "first_evaluation_UTC": "2026-07-07T06:00:02.000",
+    "last_evaluation_UTC": "2026-07-07T12:00:02.000",
+    "read_pv_values": false
+  },
+  "eop": {
+    "ut1_utc_s_min": 0.012580725927083333,
+    "ut1_utc_s_max": 0.01284072145138889,
+    "xp_arcsec_min": 0.21064702500000002,
+    "xp_arcsec_max": 0.2110520375,
+    "yp_arcsec_min": 0.3839284890625,
+    "yp_arcsec_max": 0.3840466177083333,
+    "all_status_iers_b": true
+  },
+  "TLE": {
+    "epoch": "2026-07-06T19:58:11.683",
+    "age_hours": 10.030643715555778,
+    "archive_collection": "2026-07-07 00:31:43 UTC",
+    "source": "spacetrack",
+    "official_publication_utc": null,
+    "lines": [
+      "1 39452U 13067B   26187.83207966  .00008174  00000-0  13844-3 0  9998",
+      "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+    ],
+    "archive_precedes_origin": true,
+    "availability": "AVAILABILITY_UNVERIFIED"
+  },
+  "GCRS_si": [
+    -4498083.140269205,
+    -5016858.014124509,
+    859779.623376372,
+    -397.94648611359304,
+    -960.1692804610357,
+    -7592.0042095246035
+  ],
+  "TEME_si": [
+    -4470471.807705614,
+    -5043477.804409464,
+    847968.5869010728,
+    -372.56764378277956,
+    -962.1701783815465,
+    -7593.03867691533
+  ],
+  "initial_sha256": "e84766281a626d794eed8b100b35b02a916da6c54c580a2bb87ffbcb65a01045",
+  "frozen_driver": {
+    "f107_previous_day": 125.3,
+    "f107a_centered81": 132.23703703703706,
+    "ap": [
+      3.0,
+      2.0,
+      4.0,
+      0.0,
+      4.0,
+      6.375,
+      18.0
+    ],
+    "provenance": "GFZ / HINDCAST / d0572747a330ea8f2581f5ce1856ec67108a437905f8802b2edf8576dc29937d"
+  },
+  "driver_sha256": "d0572747a330ea8f2581f5ce1856ec67108a437905f8802b2edf8576dc29937d",
+  "required_centered81": 81,
+  "required_3h_ap_slots": 20,
+  "mass_kg": 400,
+  "cd": 2.2,
+  "area_m2": 1,
+  "wind": "zero ITRS",
+  "model": "NRLMSISE-00 version=0",
+  "propagation_s": 21600,
+  "output_step_s": 60,
+  "initial_conversion_s": 0.03446941077709198,
+  "preparation_s": 0.7900343462824821,
+  "assets": {
+    "data/raw/swarm_nonadjacent_validation_v116/20260707/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP": "23946c1d8b564f73fce905e8d32ac97bcb4173ab57b96fcbb2fc1fb59c7ca9cd",
+    "data/raw/swarm_nonadjacent_validation_v116/20260707/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.sp3": "d4dfe5ba129ece876feeaa50f22b9a5115abc30911d6cca0b819e65cb7d1e5af",
+    "data/raw/swarm_nonadjacent_validation_v116/20260707/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.HDR": "cb05d6987a9fef3f7d6b45de4568e6be7fca1125de21d83ee51bd65c6b540825",
+    "data/raw/swarm_nonadjacent_validation_v116/20260707/selected.tle": "123923484232219a9a85ca283df03ba28e3264b748d8e69f23bd0644edc0c01e",
+    "logs/20261020_frozen_time_data.json": "998f78cab6c83bb93d278f96e0cf865a7d032356b7596648742b6950ea193008",
+    "data/raw/swarm_initial_efficiency_v115/tle_candidate.json": "144f6394507a3c845fb5548f0288b7e45ea31d46ac154ee9115a4f32a8eea17f",
+    "data/raw/swarm_initial_efficiency_v115/candidate_gfz_normalized.json": "d0572747a330ea8f2581f5ce1856ec67108a437905f8802b2edf8576dc29937d",
+    "data/raw/swarm_initial_efficiency_v115/Fobs.json": "1d54fe4580913ae2ec4ba24f663209ab0d714279c9da050fb8b90bbd3069b16a",
+    "data/raw/swarm_initial_efficiency_v115/ap.json": "60e6414d813ac1a1df8f14b4303ea0d231958d73e4c6f31afa6003d91a815dc0",
+    "data/raw/swarm_initial_efficiency_v115/Ap.json": "272e6adab90dfbea08c873e4507a23a4e913cc908db250c898e209cfe33546c2",
+    "configs/provisional_common_force_model.json": "4c8c1a5b85bfc50b8cc8ced8f85e55154fda696a495c5972ecb08241854778f8",
+    "data/raw/earth_orientation/eopc04_frozen_20261020.txt": "6fc2c9d9a7cd7e9a1f597866545bb75baab292f5d51ca9358d5c64c0ce2fa64f",
+    "data/raw/earth_orientation/Leap_Second_frozen_20261020.dat": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
+  }
+}

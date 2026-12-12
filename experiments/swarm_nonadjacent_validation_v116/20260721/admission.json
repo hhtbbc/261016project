@@ -1,0 +1,6 @@
+{
+  "B0": "ADMITTED",
+  "B3": "ADMITTED",
+  "B4": "BLOCKED",
+  "reason": "Traceback (most recent call last):\n  File \"scripts/run_swarm_nonadjacent_validation_v116.py\", line 182, in prepare\n    v114.calibrate(w)\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 218, in calibrate\n    cal,mask=v113.fit_window(utc,obs,pred,good,calibration_start=cfg['window']['calibration_start'],\n  File \"scripts/run_swarm_density_initial_increment_v113.py\", line 48, in fit_window\n    raise ValueError('Insufficient paired count or temporal span')\nValueError: Insufficient paired count or temporal span\n"
+}

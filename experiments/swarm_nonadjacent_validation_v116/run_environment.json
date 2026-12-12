@@ -1,0 +1,50 @@
+{
+  "python": "3.10.19",
+  "kernel": "5.4.0-218-generic",
+  "packages": {
+    "numpy": "1.25.0",
+    "scipy": "1.15.3",
+    "astropy": "6.1.7",
+    "astropy-iers-data": "0.2026.10.19.0.52.1",
+    "pyerfa": "2.0.1.5",
+    "sgp4": "2.25",
+    "pymsis": "0.13.0",
+    "cdflib": "1.3.6"
+  },
+  "workers_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "affinity": {
+    "20260707_B0": 24,
+    "20260707_B3": 25,
+    "20260707_B4": 26,
+    "20260721_B0": 27,
+    "20260721_B3": 28,
+    "P0": 30,
+    "P2": 30
+  },
+  "SMT_siblings": {
+    "24": "24-25",
+    "25": "24-25",
+    "26": "26-27",
+    "27": "26-27",
+    "28": "28-29",
+    "30": "30-31"
+  },
+  "cpu_quota_us": 1400000,
+  "software_sha256": {
+    "scripts/run_swarm_nonadjacent_validation_v116.py": "ed5e6e3232393a90308e4116d7a8cd5cf65c6ffdd21354fbe976ce08e56bbb31",
+    "scripts/swarm_frame_benchmark_v116.py": "bfac1c71a597d28aedb3715247f5503dd06e1ed7839576ca0f88a60ea49bc001",
+    "src/orbit/shared_frame_cache.py": "e54ba80bd0ebe304cd2434599ee1dffeb0dd45b01785ee9ca3d7c63a47dfd759",
+    "scripts/run_swarm_multiday_density_orbit_v114.py": "63a99277332ff773e828f1f19f4a0702846c65dbe97948b648c2378eb8d889cd",
+    "scripts/run_swarm_density_orbit_replay_v95.py": "b093ee7458ccb4ecb9824e4487039895e8df876369f44eb02b1a4fdc1bebe0f1",
+    "src/orbit/drag.py": "29f92963bf81c40bfaa682e9d9518099e84c63c435a2664e27dbd994d0d94ab3",
+    "src/orbit/frames.py": "a5d262501e8e6f148df0a8934003622fc3c868091d50a65267e63637b3b39c8c",
+    "src/orbit/rk45_propagator.py": "b713b74e7716aad4d8aeb972da3de43749ab2516cddd61092cf88ce12c60a3fb"
+  },
+  "run_order": "Concurrent one-thread science jobs, sequential P0/P2 on logical CPU 30",
+  "timing_scope": "Shell real for full process, original RHS journal enabled in every RK45 run",
+  "external_clock": "Recorded download wall times are not trusted retrospective release times"
+}

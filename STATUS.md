@@ -1,6 +1,10 @@
 # 当前状态
 
-> 最新（V114）：6 月 22/23 日六条新增轨迹全部完成。密度校正在两个新窗口均降低留出 RMSE 和轨道 RMS；相对 SGP4 的六小时累计轨道优势仅复现一窗。正式前瞻仍暂停。见 reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。
+> 最新（V116）：完成两个非相邻窗口的五条科学轨迹及两条六小时性能轨迹。7 月 7 日原 RK45 六小时 RMS 较 SGP4 降 51.89%，7 月 21 日增 1.47%。7 月 7 日密度校正使密度 RMSE 降 37.17%，轨道 RMS 增 1.72 m。共享坐标变换使同轨迹完整计时下降 46.29%，准入后续默认候选。FAST 和正式前瞻继续等待外部证据。见 reports/SWARM_NONADJACENT_DENSITY_ORBIT_V116.md。
+
+> 历史（V115）：同窗 15/60 s 步长对照最大位置差 2.406 mm，完整耗时下降 12.85%，保留 15 s 上限。7 月 7 日和 21 日当时仅预登记。见 reports/SWARM_INITIAL_EFFICIENCY_V115.md。
+
+> 历史（V114）：6 月 22/23 日六条新增轨迹全部完成。密度校正在两个新窗口均降低留出 RMSE 和轨道 RMS；相对 SGP4 的六小时累计轨道优势仅复现一窗。正式前瞻仍暂停。见 reports/SWARM_MULTIDAY_DENSITY_ORBIT_V114.md。
 
 > 最新（V113）：同窗历史 DNSAPOD 360 对、倍率 0.948357，B4 六小时累计 RMS 681.92 m，较 B0 下降 0.376%，留出密度 RMSE 下降 13.22%；FAST MOD 六维仍阻塞。见 reports/SWARM_DENSITY_INITIAL_INCREMENT_V113.md。
 

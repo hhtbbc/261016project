@@ -1,0 +1,135 @@
+{
+  "windows": {
+    "20260707": {
+      "t0": "2026-07-07T06:00:02.000",
+      "end": "2026-07-07T12:00:02.000",
+      "calibration_start": "2026-07-07T03:00:02.000",
+      "sp3": {
+        "name": "SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.ZIP",
+        "mtime": 1785241661,
+        "size": 439738
+      },
+      "dns": {
+        "name": "SW_OPER_DNSAPOD_2__20260707T000000_20260707T235930_0301.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/DNS/POD/Sat_A/SW_OPER_DNSAPOD_2__20260707T000000_20260707T235930_0301.ZIP",
+        "mtime": 1787575062,
+        "size": 139599
+      },
+      "tle": {
+        "epoch": "2026-07-06T19:58:11.683",
+        "age_hours": 10.030643715555778,
+        "archive_collection": "2026-07-07 00:31:43 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.83207966  .00008174  00000-0  13844-3 0  9998",
+          "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "driver": {
+        "f107_previous_day": 125.3,
+        "f107a_centered81": 132.23703703703706,
+        "ap": [
+          3.0,
+          2.0,
+          4.0,
+          0.0,
+          4.0,
+          6.375,
+          18.0
+        ]
+      }
+    },
+    "20260721": {
+      "t0": "2026-07-21T06:00:02.000",
+      "end": "2026-07-21T12:00:02.000",
+      "calibration_start": "2026-07-21T03:00:02.000",
+      "sp3": {
+        "name": "SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/POD/RD/Sat_A/SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203.ZIP",
+        "mtime": 1786458472,
+        "size": 439993
+      },
+      "dns": {
+        "name": "SW_OPER_DNSAPOD_2__20260721T000000_20260721T235930_0301.ZIP",
+        "path": "swarm/Level2daily/Latest_baselines/DNS/POD/Sat_A/SW_OPER_DNSAPOD_2__20260721T000000_20260721T235930_0301.ZIP",
+        "mtime": 1787575084,
+        "size": 135980
+      },
+      "tle": {
+        "epoch": "2026-07-20T19:53:46.243",
+        "age_hours": 10.104376995555228,
+        "archive_collection": "2026-07-21 00:30:58 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.82900744  .00006641  00000-0  11161-3 0  9995",
+          "2 39452  87.3302  43.7296 0003330  91.3308 268.8334 15.51525725711463"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "driver": {
+        "f107_previous_day": 136.9,
+        "f107a_centered81": 129.77407407407406,
+        "ap": [
+          14.0,
+          15.0,
+          12.0,
+          7.0,
+          4.0,
+          2.75,
+          2.375
+        ]
+      }
+    }
+  },
+  "candidate_sha256": "f417b7bd989bfc588cda8d7c77ddda1aacc958dcb55d874305bb3e6d12008da7",
+  "inherited_assets": {
+    "data/raw/swarm_operational_initial_state_v107/swarm_Level2daily_Latest_baselines_POD_RD_Sat_A.json": "02d9668b4558b8acf78ac8c7b77edb18a6decdc4924b001104c9386cbf6bcab7",
+    "data/raw/swarm_initial_efficiency_v115/dns_catalog.json": "cc3cb2ec84e212ff8b90ff30df65d711c57115756fb9120664e22111f5751be8",
+    "data/raw/swarm_initial_efficiency_v115/candidate_gfz_normalized.json": "d0572747a330ea8f2581f5ce1856ec67108a437905f8802b2edf8576dc29937d",
+    "data/raw/swarm_initial_efficiency_v115/tle_candidate.json": "144f6394507a3c845fb5548f0288b7e45ea31d46ac154ee9115a4f32a8eea17f",
+    "data/raw/swarm_initial_efficiency_v115/Fobs.json": "1d54fe4580913ae2ec4ba24f663209ab0d714279c9da050fb8b90bbd3069b16a",
+    "data/raw/swarm_initial_efficiency_v115/Ap.json": "272e6adab90dfbea08c873e4507a23a4e913cc908db250c898e209cfe33546c2",
+    "data/raw/swarm_initial_efficiency_v115/ap.json": "60e6414d813ac1a1df8f14b4303ea0d231958d73e4c6f31afa6003d91a815dc0"
+  },
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15
+  },
+  "labels": [
+    "ENGINEERING_EXPLORATION",
+    "CONDITIONAL_HINDCAST",
+    "PROVISIONAL_ORBIT_COMPARISON",
+    "AVAILABILITY_UNVERIFIED",
+    "SYNTHETIC_AERODYNAMIC_PARAMETERS",
+    "FORCE_MODEL_INCOMPLETE",
+    "PROVISIONAL_EPHEMERIS"
+  ],
+  "stages": "Metadata-only reference admission, history-only density fit, then propagate and score",
+  "methods": [
+    "B0",
+    "B3",
+    "B4"
+  ],
+  "calibration": {
+    "hours": 3,
+    "shrinkage": 0.5,
+    "minimum_count": 288,
+    "minimum_span_s": 6000
+  },
+  "output_step_s": 60,
+  "output_count": 361
+}

@@ -1,0 +1,25 @@
+{
+  "role": "holdout",
+  "permitted_records": [
+    721,
+    1441
+  ],
+  "density_reads": [
+    {
+      "first_record": 721,
+      "exclusive_end_record": 1024,
+      "byte_offset": 18873,
+      "bytes": 2424
+    },
+    {
+      "first_record": 1024,
+      "exclusive_end_record": 1441,
+      "byte_offset": 29513,
+      "bytes": 3336
+    }
+  ],
+  "read_coordinates_s": 0.01971917599439621,
+  "read_and_query_s": 0.041573844850063324,
+  "B0_trajectory_sha256": "2cca1dc99055f029846d3a510d2d19a112005db1d8a20dd8b40eb51576b9a3c1",
+  "corrected_status": "BLOCKED"
+}

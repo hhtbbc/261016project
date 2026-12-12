@@ -1,0 +1,6 @@
+{
+  "B0": "ADMITTED",
+  "B3": "ADMITTED",
+  "B4": "BLOCKED",
+  "reason": "Traceback (most recent call last):\n  File \"scripts/run_swarm_nonadjacent_validation_v116.py\", line 179, in prepare\n    v114.calibrate(w)\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 215, in calibrate\n    utc,obs,pred,good,coords,access=pairs(w,cfg,history=True)\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 187, in pairs\n    utc,first,last=sample_window(cfg,history)\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 172, in sample_window\n    start,cutoff,end=(v113.explicit_utc(reg[key]) for key in ('calibration_start','t0','end'))\n  File \"scripts/run_swarm_multiday_density_orbit_v114.py\", line 172, in <genexpr>\n    start,cutoff,end=(v113.explicit_utc(reg[key]) for key in ('calibration_start','t0','end'))\n  File \"scripts/run_swarm_density_initial_increment_v113.py\", line 33, in explicit_utc\n    raise ValueError('Explicit UTC required')\nValueError: Explicit UTC required\n"
+}

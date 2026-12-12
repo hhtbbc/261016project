@@ -1,0 +1,47 @@
+{
+  "product": {
+    "zip_sha256": "46b627983c65bdcdb03212c02c9aaae3aa7f34e0aeb0ccce35868c6edce4bf56",
+    "cdf_sha256": "794d03cafa5554367d30fa033d37654ee625de1fc3f283ef1cdb06bc6c2c7eb9",
+    "hdr_sha256": "aaf950cacd8022addda4501fac3b7b3fd88bbf31ad196d56234fe8b596d881a4",
+    "hapi_sha256": "17ccced134a05fee2fd991acf6c1dbd44f166ed8239cf6435af11e3cef2c69ac",
+    "creation_utc": "UTC=2026-08-24T11:36:40",
+    "satellite": "Swarm-A",
+    "version": "0301",
+    "cadence_s": 30,
+    "density_unit": "kg/m3",
+    "time_system": "UTC",
+    "coordinates": "GRS80 product geodetic converted to WGS84",
+    "availability": "AVAILABILITY_UNVERIFIED"
+  },
+  "total": 360,
+  "retained": 360,
+  "coverage": 1.0,
+  "span_s": 10770.0,
+  "raw_quality_flag_histogram": {
+    "0": 360
+  },
+  "raw_positive_density_count": 360,
+  "raw_finite_height_range_m": [
+    414625.18362797424,
+    443762.16988576483
+  ],
+  "fit_minimum_count": 288,
+  "fit_minimum_span_s": 6000,
+  "access": {
+    "role": "history",
+    "permitted_records": [
+      361,
+      721
+    ],
+    "density_reads": [
+      {
+        "first_record": 361,
+        "exclusive_end_record": 721,
+        "byte_offset": 15993,
+        "bytes": 2880
+      }
+    ],
+    "read_coordinates_s": 0.042812149971723557,
+    "read_and_query_s": 0.0574897900223732
+  }
+}

@@ -1866,3 +1866,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 ## 2026-12-12 V115
 
 核验九条历史轨迹 SHA，核查 FAST MOD 产品级参考点及替代导航源，按归档收集时间审查历史 TLE。使用 .venv310 单线程，经 run_swarm_initial_efficiency_v115.py 完成 600 s 预检及 P0/P1 各一次六小时传播，后以 analyze_swarm_initial_efficiency_v115.py 核验并评分。RHS 8666→7448，完整耗时下降 12.85%，最大位置差 2.406 mm，保留 15 s 基线。10 项定向与回归测试通过。初态未准入，07-07 和 07-21 仅登记。复现命令、环境、数据和验证收据见 experiments/swarm_initial_efficiency_v115/README.md。下一轮优先完成独立初态证据及完整流程计时。
+
+
+## 2026-12-12 V116 非相邻历史窗口与坐标变换复用
+
+核验两日 ESA SP3COM/DNSAPOD、预起点归档 TLE、GFZ、IERS-B 与闰秒，两个窗口均精确匹配 361 个 SP3 历元。执行 7 月 7 日 B0/B3/B4 和 7 月 21 日 B0/B3。后者 B4 只有 59/360 有效样本、跨度 1,740 秒，按冻结门槛跳过。7 月 7 日密度 RMSE 降 37.17%，轨道累计 RMS 增 1.72 m；7 月 21 日共同初始位置残差 14.04 km。六月时间协议及既有结果未修改。
+
+在 .venv310 单线程执行 run_swarm_nonadjacent_validation_v116.py 的 probe、short、P0、P2 及独立分析。配对轨迹、RHS 日志 SHA 完全相同；RHS 完整变换 17,332→8,666，完整耗时 452.697→243.127 s。47 项定向与回归测试通过。保留 UTC 后缀预检失败收据。命令、资源、摘要和数值门槛见 experiments/swarm_nonadjacent_validation_v116/README.md 及 V116 报告。后续优先用新窗口复核缓存，并取得高质量初始状态证据。
