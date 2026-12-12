@@ -1,0 +1,22 @@
+{
+  "exact_V116_P0_P2_track_and_journal": true,
+  "equivalence": {
+    "position_RMS_m": 0.0,
+    "max_position_m": 0.0,
+    "terminal_position_m": 0.0,
+    "velocity_RMS_m_s": 0.0,
+    "max_velocity_m_s": 0.0
+  },
+  "checks": {
+    "position_RMS_m": true,
+    "max_position_m": true,
+    "terminal_position_m": true,
+    "max_velocity_m_s": true
+  },
+  "method_reduction_pct": 46.22561040622668,
+  "method_speedup": 1.8596212947357986,
+  "core_speedup": 1.8982329207728565,
+  "numeric_pass": true,
+  "performance_pass": true,
+  "default_engineering_candidate": true
+}

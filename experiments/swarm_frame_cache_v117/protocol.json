@@ -1,0 +1,53 @@
+{
+  "config_sha256": "df0a32d05a4c29ed0cc444d91faa7008275615043f4038bb41e878ce7a8e9dce",
+  "baseline_receipt_sha256": "c80a1c0871bfecfd9188d74ff179107b45cd853cc9bd5b724f923a7b69b5169c",
+  "cache_sha256": "e54ba80bd0ebe304cd2434599ee1dffeb0dd45b01785ee9ca3d7c63a47dfd759",
+  "software_sha256": {
+    "scripts/swarm_frame_benchmark_v117.py": "42d9e5bcac13383cc610002335845998fe4e7a5721de56dc61ca52d3a7fa211c",
+    "scripts/swarm_frame_benchmark_v116.py": "bfac1c71a597d28aedb3715247f5503dd06e1ed7839576ca0f88a60ea49bc001",
+    "scripts/run_swarm_density_orbit_replay_v95.py": "b093ee7458ccb4ecb9824e4487039895e8df876369f44eb02b1a4fdc1bebe0f1",
+    "src/orbit/drag.py": "29f92963bf81c40bfaa682e9d9518099e84c63c435a2664e27dbd994d0d94ab3",
+    "src/orbit/frames.py": "a5d262501e8e6f148df0a8934003622fc3c868091d50a65267e63637b3b39c8c",
+    "src/orbit/rk45_propagator.py": "b713b74e7716aad4d8aeb972da3de43749ab2516cddd61092cf88ce12c60a3fb"
+  },
+  "historical_track": "2cca1dc99055f029846d3a510d2d19a112005db1d8a20dd8b40eb51576b9a3c1",
+  "historical_journal": "3b2affe414b53fdd00c5509c42cf1812d632fc6539fd68c949f5dd237fab7b8b",
+  "limits": {
+    "position_RMS_m": 0.1,
+    "max_position_m": 0.5,
+    "terminal_position_m": 0.5,
+    "max_velocity_m_s": 0.001
+  },
+  "RK45": {
+    "rtol": 1e-12,
+    "atol": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-08,
+      1e-08,
+      1e-08
+    ],
+    "max_step": 15
+  },
+  "order": [
+    "P0",
+    "P2"
+  ],
+  "target_pct": 20,
+  "short_seconds": 600,
+  "full_seconds": 21600,
+  "cpu": 30,
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8336C CPU @ 2.30GHz",
+  "cpu_siblings": "30-31",
+  "python": "3.10.19",
+  "packages": {
+    "astropy": "6.1.7",
+    "numpy": "1.25.0",
+    "scipy": "1.15.3",
+    "pymsis": "0.13.0",
+    "sgp4": "2.25"
+  },
+  "logging": "V95 original full RHS journal; identical per arm",
+  "scope": "Existing July 21 B0, no new scientific window"
+}

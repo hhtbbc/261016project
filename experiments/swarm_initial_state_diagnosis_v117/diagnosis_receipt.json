@@ -1,0 +1,30 @@
+{
+  "classification": "Scoring-only historical diagnosis, no state adjustment or new six-hour science",
+  "raw_TLE_archive_SHA256": "144f6394507a3c845fb5548f0288b7e45ea31d46ac154ee9115a4f32a8eea17f",
+  "config_assets": {
+    "20260707": {
+      "config_SHA256": "d8ad36f6a0b321bd002623a75cce106883ab891b04137dfb08a1eec12cf92ac5",
+      "SP3_SHA256": "d4dfe5ba129ece876feeaa50f22b9a5115abc30911d6cca0b819e65cb7d1e5af",
+      "SP3_HDR_SHA256": "cb05d6987a9fef3f7d6b45de4568e6be7fca1125de21d83ee51bd65c6b540825",
+      "selected_TLE_SHA256": "123923484232219a9a85ca283df03ba28e3264b748d8e69f23bd0644edc0c01e"
+    },
+    "20260721": {
+      "config_SHA256": "df0a32d05a4c29ed0cc444d91faa7008275615043f4038bb41e878ce7a8e9dce",
+      "SP3_SHA256": "00c9ac476e5e9f22f58e01ca5a891aaca75bdc7658b044e20ed532cdb7d92f0c",
+      "SP3_HDR_SHA256": "1910f1a73220d892a1d918399f8264ce1758635a66bd51afe17fad6ddd55866b",
+      "selected_TLE_SHA256": "64e25938eebacd381596d3a183b8dc5ec2c2d3f6ffb867f060ceb83805678746"
+    }
+  },
+  "time_data": {
+    "iers_b": "6fc2c9d9a7cd7e9a1f597866545bb75baab292f5d51ca9358d5c64c0ce2fa64f",
+    "leap_seconds": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
+  },
+  "inputs_same_as_V116": true,
+  "diagnostic_continuation_seconds": 0,
+  "tools": {
+    "sgp4": "2.25",
+    "astropy": "6.1.7",
+    "pyerfa": "2.0.1.5",
+    "numpy": "1.25.0"
+  }
+}

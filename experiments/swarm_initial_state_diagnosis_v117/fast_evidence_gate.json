@@ -1,0 +1,42 @@
+{
+  "V108_receipt_SHA256": "a13426f88fc8aacb98d26f80d64f34d64668c26e37fcd420603c0fae0adc27be",
+  "sources": {
+    "GPSxNAV": {
+      "frame": "ITRF",
+      "epochs": 28561,
+      "satellite": "Swarm-A / L47 / 39452",
+      "native_time_system": "GPS",
+      "historical_formal_publication_utc": null,
+      "physical_reference_point": "UNRESOLVED",
+      "covariance": null,
+      "assets_SHA256": {
+        "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.ZIP": "8de267c78d2211046cdf247eac9ec4364096c122bf970f4d88b0141287e76d05",
+        "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.sp3": "31a92bf5ee45af568e5aaa19fa7ecdd645ce71df7e66ace83b45a2681ea91891",
+        "SW_FAST_GPSANAV_1B_20261210T192821_20261211T032421_0602.HDR": "3f7e152e18dab0192c21d8bb0015d0dc10419edb3dbc778c7dd32eedc3a72ee4"
+      }
+    },
+    "FAST_MOD": {
+      "frame": "IGS08",
+      "epochs": 28561,
+      "satellite": "Swarm-A / L47 / 39452",
+      "native_time_system": "GPS",
+      "historical_formal_publication_utc": null,
+      "physical_reference_point": "UNRESOLVED",
+      "covariance": null,
+      "assets_SHA256": {
+        "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.ZIP": "0bb679db0ce171e1af6ebeda0bd941833c46291bfabc0e6ac0882c534bd50dfb",
+        "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.sp3": "d5ee51311a46beb76626af96a695120603bebe3bd39c2f3bcbd6e5888c49dd85",
+        "SW_FAST_MODA_SC_1B_20261210T192821_20261211T032421_0602.HDR": "0dd6084e9cb651466fe08361085155bc17d9967aebf9235532f406cfff9091ca"
+      }
+    }
+  },
+  "host_clock": "TIME_ERROR",
+  "current_product_specific_evidence": "NO_NEW_OFFICIAL_REPLY_OR_TRANSFORM_DEFINITION",
+  "reference_point_status": "BLOCKED_FRAME_REFERENCE_POINT",
+  "state_status": "BLOCKED_HIGH_QUALITY_INITIAL_STATE",
+  "I0_runs": 0,
+  "I4_runs": 0,
+  "draft": "reports/SWARM_FAST_NAV_MOD_V117_ESOC_QUERY_DRAFT.md",
+  "sent": false,
+  "prospective": "PAUSED_PENDING_EXTERNAL_EVIDENCE"
+}

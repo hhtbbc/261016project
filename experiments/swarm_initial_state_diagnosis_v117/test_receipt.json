@@ -1,0 +1,9 @@
+{
+  "old_regression_passed": 47,
+  "new_passed": 6,
+  "total_passed": 53,
+  "failed": 0,
+  "raw_log_sha256": "5429060813bdd81bdd9d69444e5b04a140e1752163dfbaa6abec0ad0bcb494e4",
+  "public_log": "regression.txt",
+  "initial_read_only_failure": "Astropy Quantity lacks .rad; replaced with to_value(u.rad) before results were written"
+}

@@ -1,0 +1,45 @@
+{
+  "method": "P0",
+  "phase": "full",
+  "wall_s": 449.03888460993767,
+  "successful_rhs_density_queries": 8666,
+  "accepted_steps": 1444,
+  "nfev": 8666,
+  "peak_RSS_MiB": 162.640625,
+  "trajectory_SHA256": "2cca1dc99055f029846d3a510d2d19a112005db1d8a20dd8b40eb51576b9a3c1",
+  "query_log_SHA256": "3b2affe414b53fdd00c5509c42cf1812d632fc6539fd68c949f5dd237fab7b8b",
+  "core_s": 439.7513685412705,
+  "repeats": 8666,
+  "gravity_path": {
+    "calls": 8666,
+    "total_s": 208.44852251932025,
+    "mean_s": 0.024053602875527377,
+    "p95_s": 0.024385707452893257
+  },
+  "drag_path": {
+    "calls": 8666,
+    "total_s": 208.73498820886016,
+    "mean_s": 0.024086659151726305,
+    "p95_s": 0.024387327954173088
+  },
+  "density_rhs": {
+    "calls": 8666,
+    "total_s": 8.504405427724123,
+    "mean_s": 0.000981353038048018,
+    "p95_s": 0.0010402500629425049
+  },
+  "gravity_kernel": {
+    "count": 8666,
+    "mean_s": 9.646828802413818e-05,
+    "P95_s": 0.00010990165174007416
+  },
+  "shared_transform": null,
+  "setup_s": 0.42564303055405617,
+  "worker_s": 449.4732480458915,
+  "output_density": {
+    "calls": 361,
+    "total_s": 0.3496754392981529,
+    "mean_s": 0.0009686300257566563,
+    "p95_s": 0.0010185390710830688
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "SC_ADYN": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSC_xDYN%2FSat_A%2FSW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602.CDF.ZIP",
+    "request_start_UTC": "2026-12-12T05:56:56.307295+00:00",
+    "received_UTC": "2026-12-12T05:57:43.220373+00:00",
+    "http_status": 200,
+    "path": "data/raw/swarm_initial_state_diagnosis_v117/SW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602.CDF.ZIP",
+    "bytes": 3869468,
+    "zip_SHA256": "988170fa86c70cf19fc5776568650209f8289a146e241fa61382dff6c9580a4a",
+    "catalogue_SHA256": "fbd3b1bbef3115cba5725b5b662851ab06d2712ac9eb11c4f366441178c951c8",
+    "file_version": "0602",
+    "cdf_path": "data/raw/swarm_initial_state_diagnosis_v117/SW_OPER_SC_ADYN_1B_20260721T000000_20260721T235959_0602_MDR_SC_DYN.cdf",
+    "cdf_SHA256": "e394634af6d94d00760608a13ca510521991f1ac3f195f5f240a6af635cfa0b7",
+    "crc32": "937a39eb"
+  },
+  "STRAATT": {
+    "url": "https://swarm-diss.eo.esa.int/?do=download&file=swarm%2FLevel1b%2FLatest_baselines%2FSTRxATT%2FSat_A%2FSW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602.CDF.ZIP",
+    "request_start_UTC": "2026-12-12T05:57:43.240173+00:00",
+    "received_UTC": "2026-12-12T05:58:10.951465+00:00",
+    "http_status": 200,
+    "path": "data/raw/swarm_initial_state_diagnosis_v117/SW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602.CDF.ZIP",
+    "bytes": 2760061,
+    "zip_SHA256": "cba0c474d306e0d4e48c949d56b6188654562010eca8a1af80d3331f0fb6f4c3",
+    "catalogue_SHA256": "5ca7cc0cc7f0db6639892710f58e5761b5eb5fe518576daa8ce02e54e35a8868",
+    "file_version": "0602",
+    "cdf_path": "data/raw/swarm_initial_state_diagnosis_v117/SW_OPER_STRAATT_1B_20260721T000000_20260721T235959_0602_MDR_SAT_AT.cdf",
+    "cdf_SHA256": "5d4cde99255e493edc9d7e7296aad241a6f127efb5731c2851a2dd6bc7d82bec",
+    "crc32": "d98d11c8"
+  }
+}

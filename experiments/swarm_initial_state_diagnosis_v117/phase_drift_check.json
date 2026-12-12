@@ -1,0 +1,12 @@
+{
+  "scoring_samples_sha256": "def4fbae3f27eb13509600b01dc2f83877c8c4fec41312a8e8604ca68cc58cb1",
+  "first_UTC": "2026-07-21T04:20:02.000",
+  "last_UTC": "2026-07-21T06:00:02.000",
+  "samples": 11,
+  "model": "Mean SP3 osculating semimajor axis times integral of osculating angular-rate difference",
+  "estimated_along_change_m": 13361.969992836815,
+  "measured_along_change_m": 13367.022038178353,
+  "difference_m": 5.05204534153745,
+  "independent_event_attribution": false,
+  "use": "Scoring-only physical consistency diagnostic; uses the same SP3 and does not fit or propagate a state."
+}

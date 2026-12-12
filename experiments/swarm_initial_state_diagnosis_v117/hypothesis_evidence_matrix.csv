@@ -1,0 +1,7 @@
+hypothesis,status,evidence,limitation
+Wrong satellite or damaged source,CHECKED_NO_INDICATION,"NORAD 39452 checksums, L47, exact archive rows and frozen SHA checked",Original provider absolute accuracy not established
+GPS/UTC or TLE epoch bookkeeping,CHECKED_NO_INDICATION,GPS−UTC 18 s from ERFA; independent decimal day parse; split UTC JD equals tsince,Manual second offsets are diagnostic only
+TEME/GCRS implementation,CHECKED_NO_INDICATION,Manual GMST82/c2t06a and Astropy agree; round trip checked,Shared frozen IERS-B and standards
+Ordinary TLE age as principal cause,NOT_SUPPORTED_AS_STANDALONE,Similar 10 h ages; July 21 residual still 498 m at 04:20 then grows sharply; all pre-origin variants materially disagree at t0,Only two diagnostic dates and finite archived lookback
+Physical orbit evolution missing from pre-origin TLE,SUPPORTED,Official nominal thrust segments coincide with the emergence of about 2.5 km semimajor-axis and 13.8 km along-track differences,No official event log/class/impulse; SP3 HDR lists these platform products
+SP3 absolute orbit or remaining shared model error,UNRESOLVED,Local SP3 kinematic checks agree; no independent navigation truth for this interval,No independent absolute validation or unique residual partition

@@ -1,0 +1,92 @@
+{
+  "products": {
+    "SC_ADYN": {
+      "rows": 86400,
+      "before_origin_rows": 21602,
+      "source_SHA256": "e394634af6d94d00760608a13ca510521991f1ac3f195f5f240a6af635cfa0b7",
+      "native_first_UTC": "2026-07-21T00:00:00.756000000",
+      "native_last_UTC": "2026-07-21T23:59:59.757000000",
+      "dt_thr": {
+        "description": "Thruster on-time",
+        "units": "s",
+        "column_count": 12,
+        "pre_origin_nonzero": 7006,
+        "pre_origin_max_absolute_component": 1.0,
+        "pre_origin_segments": [
+          {
+            "first_UTC": "2026-07-21T01:50:04.757000000",
+            "last_UTC": "2026-07-21T01:50:37.756000000",
+            "nonzero_rows": 32
+          },
+          {
+            "first_UTC": "2026-07-21T03:22:32.757000000",
+            "last_UTC": "2026-07-21T03:23:00.757000000",
+            "nonzero_rows": 29
+          },
+          {
+            "first_UTC": "2026-07-21T03:50:12.756000000",
+            "last_UTC": "2026-07-21T03:50:49.756000000",
+            "nonzero_rows": 38
+          },
+          {
+            "first_UTC": "2026-07-21T03:55:24.757000000",
+            "last_UTC": "2026-07-21T03:56:09.756000000",
+            "nonzero_rows": 46
+          },
+          {
+            "first_UTC": "2026-07-21T04:00:05.757000000",
+            "last_UTC": "2026-07-21T06:00:01.757000000",
+            "nonzero_rows": 6861
+          }
+        ],
+        "grouping": "Maximum 120 s between nonzero telemetry rows, not an event or thrust-duration definition"
+      },
+      "f_thr": {
+        "description": "Nominal thrust force of activated thrusters (combined x, y, z)",
+        "units": "mN",
+        "column_count": 3,
+        "pre_origin_nonzero": 5577,
+        "pre_origin_max_absolute_component": 100.00000000000001,
+        "pre_origin_segments": [
+          {
+            "first_UTC": "2026-07-21T04:20:02.756000000",
+            "last_UTC": "2026-07-21T05:52:54.757000000",
+            "nonzero_rows": 5573
+          },
+          {
+            "first_UTC": "2026-07-21T05:59:11.756000000",
+            "last_UTC": "2026-07-21T06:00:01.757000000",
+            "nonzero_rows": 4
+          }
+        ],
+        "grouping": "Maximum 120 s between nonzero telemetry rows, not an event or thrust-duration definition"
+      }
+    },
+    "STRAATT": {
+      "rows": 86400,
+      "before_origin_rows": 21602,
+      "source_SHA256": "5d4cde99255e493edc9d7e7296aad241a6f127efb5731c2851a2dd6bc7d82bec",
+      "native_first_UTC": "2026-07-21T00:00:00.000000000",
+      "native_last_UTC": "2026-07-21T23:59:59.000000000",
+      "maneuver_code_histogram_before_origin": {
+        "4": 13759,
+        "2": 7843
+      },
+      "code_2_segments_before_origin": [
+        {
+          "first_UTC": "2026-07-21T03:49:19.000000000",
+          "last_UTC": "2026-07-21T06:00:01.000000000",
+          "nonzero_rows": 7843
+        }
+      ],
+      "ORBMAN_input": "SW_OPER_AUXAORBMAN_20140115T115151_20260731T060336_0732",
+      "ORBMAN_present_in_workspace": false,
+      "code_meaning": "No version-matched authoritative mapping available"
+    }
+  },
+  "official_telemetry": true,
+  "event_classification": "UNCONFIRMED",
+  "impulse": "UNKNOWN",
+  "official_event_log": "NOT_OBTAINED",
+  "common_processing": "V116 SP3 HDR lists both SC_ADYN and STRAATT as inputs. Not independent orbit truth."
+}

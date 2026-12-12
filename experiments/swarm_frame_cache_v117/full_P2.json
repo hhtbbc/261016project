@@ -1,0 +1,53 @@
+{
+  "method": "P2",
+  "phase": "full",
+  "wall_s": 240.9922472462058,
+  "successful_rhs_density_queries": 8666,
+  "accepted_steps": 1444,
+  "nfev": 8666,
+  "peak_RSS_MiB": 162.72265625,
+  "trajectory_SHA256": "2cca1dc99055f029846d3a510d2d19a112005db1d8a20dd8b40eb51576b9a3c1",
+  "query_log_SHA256": "3b2affe414b53fdd00c5509c42cf1812d632fc6539fd68c949f5dd237fab7b8b",
+  "core_s": 231.6635454632342,
+  "repeats": 8666,
+  "gravity_path": {
+    "calls": 8666,
+    "total_s": 208.5069526657462,
+    "mean_s": 0.024060345334150267,
+    "p95_s": 0.024328666739165783
+  },
+  "drag_path": {
+    "calls": 8666,
+    "total_s": 0.4942873530089855,
+    "mean_s": 5.7037543619776774e-05,
+    "p95_s": 6.623752415180206e-05
+  },
+  "density_rhs": {
+    "calls": 8666,
+    "total_s": 8.461107354611158,
+    "mean_s": 0.0009763567222029954,
+    "p95_s": 0.0010271808132529259
+  },
+  "gravity_kernel": {
+    "count": 8666,
+    "mean_s": 9.568189067678805e-05,
+    "P95_s": 0.0001055300235748291
+  },
+  "shared_transform": {
+    "total_calls": 17332,
+    "cache_hits": 8666,
+    "transform_calls": 8666,
+    "transform_time_s": 207.9848671257496,
+    "mean_s": 0.02400010006066808,
+    "p95_s": 0.024266364984214306,
+    "hit_rate": 0.5
+  },
+  "setup_s": 0.39994653686881065,
+  "worker_s": 241.39892846345901,
+  "output_density": {
+    "calls": 361,
+    "total_s": 0.35154981166124344,
+    "mean_s": 0.0009738221929674333,
+    "p95_s": 0.0010221153497695923
+  }
+}

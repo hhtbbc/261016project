@@ -1,0 +1,911 @@
+{
+  "archive_SHA256": "144f6394507a3c845fb5548f0288b7e45ea31d46ac154ee9115a4f32a8eea17f",
+  "source_archive_record_count": 180,
+  "three_day_candidates": {
+    "20260707": [
+      {
+        "epoch": "2026-07-07T03:42:38.185",
+        "age_hours": 2.289948675555384,
+        "archive_collection": "2026-07-07 08:31:26 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26188.15460862  .00007807  00000-0  13218-3 0  9997",
+          "2 39452  87.3308  48.8185 0003259  96.0368 264.1264 15.51348395709341"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "4b6c84d5fec3471af448d620d6a0ccb62bbe861ff3b087af846bb74dd32cd746",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 647.7491407774697,
+          "velocity_m_s": 0.6846801063045476,
+          "R_m": -114.3618133974668,
+          "A_m": 611.7155657843622,
+          "C_m": 179.73422487526105,
+          "vR_m_s": -0.6660347207777337,
+          "vA_m_s": 0.1400309183748914,
+          "vC_m_s": 0.07467222098489712,
+          "semimajor_axis_delta_m": 18.03223432227969,
+          "energy_delta_m2_s2": 77.78720267862082
+        }
+      },
+      {
+        "epoch": "2026-07-07T03:42:38.185",
+        "age_hours": 2.289948675555384,
+        "archive_collection": "2026-07-07 16:01:53 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26188.15460862  .00007807  00000+0  13218-3 0  9996",
+          "2 39452  87.3308  48.8185 0003259  96.0368 264.1264 15.51348395709341"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "672e517fa01a113486b6764420bb67628a91b3c76f22d3bb13f665ceecffe414",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 647.7491407774697,
+          "velocity_m_s": 0.6846801063045476,
+          "R_m": -114.3618133974668,
+          "A_m": 611.7155657843622,
+          "C_m": 179.73422487526105,
+          "vR_m_s": -0.6660347207777337,
+          "vA_m_s": 0.1400309183748914,
+          "vC_m_s": 0.07467222098489712,
+          "semimajor_axis_delta_m": 18.03223432227969,
+          "energy_delta_m2_s2": 77.78720267862082
+        }
+      },
+      {
+        "epoch": "2026-07-06T19:58:11.683",
+        "age_hours": 10.030643715555778,
+        "archive_collection": "2026-07-07 00:31:43 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.83207966  .00008174  00000-0  13844-3 0  9998",
+          "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "123923484232219a9a85ca283df03ba28e3264b748d8e69f23bd0644edc0c01e",
+        "role": "ORIGINAL",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 499.59934618099595,
+          "velocity_m_s": 0.5046748222814695,
+          "R_m": -75.73178948628613,
+          "A_m": 462.06953318486745,
+          "C_m": 174.2295878087364,
+          "vR_m_s": -0.48987812852972623,
+          "vA_m_s": 0.09621178439706321,
+          "vC_m_s": 0.07388767134088664,
+          "semimajor_axis_delta_m": 17.984076387248933,
+          "energy_delta_m2_s2": 77.57946019247174
+        }
+      },
+      {
+        "epoch": "2026-07-06T19:58:11.683",
+        "age_hours": 10.030643715555778,
+        "archive_collection": "2026-07-07 08:01:47 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.83207966  .00008174  00000+0  13844-3 0  9997",
+          "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "bcc9d9bb8277850b1569c9cd375078be246c480d46cfc66ca1ac319bed9459b8",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 499.59934618099595,
+          "velocity_m_s": 0.5046748222814695,
+          "R_m": -75.73178948628613,
+          "A_m": 462.06953318486745,
+          "C_m": 174.2295878087364,
+          "vR_m_s": -0.48987812852972623,
+          "vA_m_s": 0.09621178439706321,
+          "vC_m_s": 0.07388767134088664,
+          "semimajor_axis_delta_m": 17.984076387248933,
+          "energy_delta_m2_s2": 77.57946019247174
+        }
+      },
+      {
+        "epoch": "2026-07-06T07:35:05.063",
+        "age_hours": 22.415815875555595,
+        "archive_collection": "2026-07-07 00:01:19 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.31603082  .00010192  00000+0  17285-3 0  9995",
+          "2 39452  87.3307  49.1304 0003239  96.4398 263.7232 15.51336615709210"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "1bf03ff5e9e69652898685c05f310c756fdeaf27c9383c6ae3306dc13cf02d13",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 1886.1250807254482,
+          "velocity_m_s": 2.084473746887445,
+          "R_m": -17.231108963648552,
+          "A_m": 1877.319535706333,
+          "C_m": 181.2243633754028,
+          "vR_m_s": -2.0824726570799856,
+          "vA_m_s": 0.023307332220752236,
+          "vC_m_s": 0.08829044252896079,
+          "semimajor_axis_delta_m": 2.282811745069921,
+          "energy_delta_m2_s2": 9.847584504634142
+        }
+      },
+      {
+        "epoch": "2026-07-06T06:02:11.718",
+        "age_hours": 23.963967315555653,
+        "archive_collection": "2026-07-06 16:31:34 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.25152451  .00010281  00000-0  17436-3 0  9995",
+          "2 39452  87.3306  49.1544 0003236  96.4835 263.6795 15.51335645709202"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "a5b768f7376eb59c19d78ae568119afa4ef2d429a5df75f6758cdeaa760044fd",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 2110.205551345793,
+          "velocity_m_s": 2.339470981152121,
+          "R_m": -10.160139090499456,
+          "A_m": 2102.5528391376015,
+          "C_m": 179.26460648626698,
+          "vR_m_s": -2.337222552819746,
+          "vA_m_s": 0.014817885481087645,
+          "vC_m_s": 0.10146743572933192,
+          "semimajor_axis_delta_m": 0.9355760496109724,
+          "energy_delta_m2_s2": 4.035885155200958
+        }
+      },
+      {
+        "epoch": "2026-07-05T14:33:18.085",
+        "age_hours": 39.4455318755553,
+        "archive_collection": "2026-07-06 00:01:31 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26186.60645932  .00013288  00000+0  22563-3 0  9990",
+          "2 39452  87.3305  49.3943 0003221  96.2822 263.8807 15.51324002709104"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "052e4dd25ac50be2c8cced0f6a7222a54f85ddc5189aa23302a02b1c8b97b94b",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 6587.5620331636765,
+          "velocity_m_s": 7.389596089202533,
+          "R_m": 65.62826281880416,
+          "A_m": 6584.94208681589,
+          "C_m": 173.7935130542362,
+          "vR_m_s": -7.388212958027326,
+          "vA_m_s": -0.08637532916768498,
+          "vC_m_s": 0.11392519872992324,
+          "semimajor_axis_delta_m": -29.294196093454957,
+          "energy_delta_m2_s2": -126.36977726966143
+        }
+      },
+      {
+        "epoch": "2026-07-05T14:33:18.085",
+        "age_hours": 39.4455318755553,
+        "archive_collection": "2026-07-06 00:31:41 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26186.60645932  .00013288  00000-0  22563-3 0  9991",
+          "2 39452  87.3305  49.3943 0003221  96.2822 263.8807 15.51324002709104"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "1522fca9ad2dbcd25ba651cc1740612857c4e9f0cc52b972b8c766b811fabad6",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 6587.5620331636765,
+          "velocity_m_s": 7.389596089202533,
+          "R_m": 65.62826281880416,
+          "A_m": 6584.94208681589,
+          "C_m": 173.7935130542362,
+          "vR_m_s": -7.388212958027326,
+          "vA_m_s": -0.08637532916768498,
+          "vC_m_s": 0.11392519872992324,
+          "semimajor_axis_delta_m": -29.294196093454957,
+          "energy_delta_m2_s2": -126.36977726966143
+        }
+      },
+      {
+        "epoch": "2026-07-05T03:43:04.252",
+        "age_hours": 50.282707875555694,
+        "archive_collection": "2026-07-05 16:01:11 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26186.15491032  .00016539  00000+0  28106-3 0  9991",
+          "2 39452  87.3304  49.5623 0003213  96.4152 263.7475 15.51314015709034"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "69f9deb3771e8cef5299aa633bd1b41f67b477f4ddc10a986a8bde7f06fbba8f",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 14472.556661260294,
+          "velocity_m_s": 16.286934612992866,
+          "R_m": 82.76208290928275,
+          "A_m": 14471.257954865434,
+          "C_m": 175.32813455384326,
+          "vR_m_s": -16.285817703468535,
+          "vA_m_s": -0.14211761133863443,
+          "vC_m_s": 0.12721400018581175,
+          "semimajor_axis_delta_m": -69.20594688225538,
+          "energy_delta_m2_s2": -298.5434868596494
+        }
+      },
+      {
+        "epoch": "2026-07-05T03:43:04.252",
+        "age_hours": 50.282707875555694,
+        "archive_collection": "2026-07-05 16:31:30 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26186.15491032  .00016539  00000-0  28106-3 0  9992",
+          "2 39452  87.3304  49.5623 0003213  96.4152 263.7475 15.51314015709034"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "c232de301a1259d9aa6ed24b4abf634c885334b238163d497c3f2238620fda68",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 14472.556661260294,
+          "velocity_m_s": 16.286934612992866,
+          "R_m": 82.76208290928275,
+          "A_m": 14471.257954865434,
+          "C_m": 175.32813455384326,
+          "vR_m_s": -16.285817703468535,
+          "vA_m_s": -0.14211761133863443,
+          "vC_m_s": 0.12721400018581175,
+          "semimajor_axis_delta_m": -69.20594688225538,
+          "energy_delta_m2_s2": -298.5434868596494
+        }
+      },
+      {
+        "epoch": "2026-07-04T21:31:30.515",
+        "age_hours": 56.47541251555551,
+        "archive_collection": "2026-07-05 08:31:29 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26185.89688096  .00016955  00000-0  28821-3 0  9996",
+          "2 39452  87.3304  49.6583 0003199  96.2773 263.8852 15.51305736708994"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "7cc279f602d909b4efc37a64051f7f990338706c526792d450687ad100179259",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 15679.186167272132,
+          "velocity_m_s": 17.65411695116403,
+          "R_m": 120.16183748576827,
+          "A_m": 15677.705075966687,
+          "C_m": 178.89536550213165,
+          "vR_m_s": -17.652618033962185,
+          "vA_m_s": -0.1913786851984245,
+          "vC_m_s": 0.12765606629485227,
+          "semimajor_axis_delta_m": -74.77969057485461,
+          "energy_delta_m2_s2": -322.5879983343184
+        }
+      },
+      {
+        "epoch": "2026-07-04T13:47:03.116",
+        "age_hours": 64.21635667555552,
+        "archive_collection": "2026-07-05 00:01:36 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26185.57434162  .00016762  00000+0  28500-3 0  9993",
+          "2 39452  87.3303  49.7783 0003205  96.5471 263.6155 15.51298579708947"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "09c6878d5925bfa67b15b265eeaa8b78176fab57791b2422f063a543022a8c30",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 19876.921927771637,
+          "velocity_m_s": 22.384225577369577,
+          "R_m": 145.37671854214364,
+          "A_m": 19875.59772542431,
+          "C_m": 177.49926631609105,
+          "vR_m_s": -22.382494612743947,
+          "vA_m_s": -0.2401869470955582,
+          "vC_m_s": 0.14071190247977583,
+          "semimajor_axis_delta_m": -79.84916558396071,
+          "energy_delta_m2_s2": -344.45718493685126
+        }
+      },
+      {
+        "epoch": "2026-07-04T13:47:03.116",
+        "age_hours": 64.21635667555552,
+        "archive_collection": "2026-07-05 00:31:36 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26185.57434162  .00016762  00000-0  28500-3 0  9994",
+          "2 39452  87.3303  49.7783 0003205  96.5471 263.6155 15.51298579708947"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "a7ea1335a1a135497698463bb386812b39f66de905ef854f22bf4b6252914b72",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260707",
+          "initial": "candidate",
+          "position_m": 19876.921927771637,
+          "velocity_m_s": 22.384225577369577,
+          "R_m": 145.37671854214364,
+          "A_m": 19875.59772542431,
+          "C_m": 177.49926631609105,
+          "vR_m_s": -22.382494612743947,
+          "vA_m_s": -0.2401869470955582,
+          "vC_m_s": 0.14071190247977583,
+          "semimajor_axis_delta_m": -79.84916558396071,
+          "energy_delta_m2_s2": -344.45718493685126
+        }
+      }
+    ],
+    "20260721": [
+      {
+        "epoch": "2026-07-21T03:38:09.477",
+        "age_hours": 2.3645896355559417,
+        "archive_collection": "2026-07-21 14:58:16 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26202.15149858  .00007690  00000-0  12932-3 0  9995",
+          "2 39452  87.3303  43.6096 0003324  91.0473 269.1169 15.51531605711514"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "6a099c5a2645deb605bd0a0f44a7659a4b3a36b86a932adad15ea34b33bbde01",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 14272.754176749204,
+          "velocity_m_s": 15.868443909497538,
+          "R_m": -2601.255260807102,
+          "A_m": 14032.704193055639,
+          "C_m": 167.91631318588634,
+          "vR_m_s": -15.796621564012856,
+          "vA_m_s": 1.503248254607048,
+          "vC_m_s": 0.12043237627130132,
+          "semimajor_axis_delta_m": -2511.7712162584066,
+          "energy_delta_m2_s2": -10833.945250634104
+        }
+      },
+      {
+        "epoch": "2026-07-21T03:38:09.477",
+        "age_hours": 2.3645896355559417,
+        "archive_collection": "2026-07-21 16:03:33 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26202.15149858  .00007690  00000-0  12932-3 0  9995",
+          "2 39452  87.3303  43.6096 0003324  91.0473 269.1169 15.51531605711514"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "6a099c5a2645deb605bd0a0f44a7659a4b3a36b86a932adad15ea34b33bbde01",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 14272.754176749204,
+          "velocity_m_s": 15.868443909497538,
+          "R_m": -2601.255260807102,
+          "A_m": 14032.704193055639,
+          "C_m": 167.91631318588634,
+          "vR_m_s": -15.796621564012856,
+          "vA_m_s": 1.503248254607048,
+          "vC_m_s": 0.12043237627130132,
+          "semimajor_axis_delta_m": -2511.7712162584066,
+          "energy_delta_m2_s2": -10833.945250634104
+        }
+      },
+      {
+        "epoch": "2026-07-20T21:26:38.893",
+        "age_hours": 8.556418515555562,
+        "archive_collection": "2026-07-21 08:03:50 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.89350571  .00007251  00000-0  12192-3 0  9992",
+          "2 39452  87.3302  43.7056 0003323  91.1864 268.9778 15.51527840711478"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "caabf82eab9183ae212d256d21da0bacbca800caab97ead1ec9fc89faffd5c03",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 14305.66487892975,
+          "velocity_m_s": 15.916378022555039,
+          "R_m": -2566.7167541124145,
+          "A_m": 14072.488304971339,
+          "C_m": 170.54512261474292,
+          "vR_m_s": -15.848308798425908,
+          "vA_m_s": 1.464370789015223,
+          "vC_m_s": 0.1334757614245481,
+          "semimajor_axis_delta_m": -2511.4455119110644,
+          "energy_delta_m2_s2": -10832.539880987257
+        }
+      },
+      {
+        "epoch": "2026-07-20T21:26:38.893",
+        "age_hours": 8.556418515555562,
+        "archive_collection": "2026-07-21 08:30:54 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.89350571  .00007251  00000-0  12192-3 0  9992",
+          "2 39452  87.3302  43.7056 0003323  91.1864 268.9778 15.51527840711478"
+        ],
+        "archive_precedes_origin": false,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "caabf82eab9183ae212d256d21da0bacbca800caab97ead1ec9fc89faffd5c03",
+        "role": "POST_ORIGIN_DIAGNOSTIC_ONLY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 14305.66487892975,
+          "velocity_m_s": 15.916378022555039,
+          "R_m": -2566.7167541124145,
+          "A_m": 14072.488304971339,
+          "C_m": 170.54512261474292,
+          "vR_m_s": -15.848308798425908,
+          "vA_m_s": 1.464370789015223,
+          "vC_m_s": 0.1334757614245481,
+          "semimajor_axis_delta_m": -2511.4455119110644,
+          "energy_delta_m2_s2": -10832.539880987257
+        }
+      },
+      {
+        "epoch": "2026-07-20T19:53:46.243",
+        "age_hours": 10.104376995555228,
+        "archive_collection": "2026-07-21 00:30:58 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.82900744  .00006641  00000-0  11161-3 0  9995",
+          "2 39452  87.3302  43.7296 0003330  91.3308 268.8334 15.51525725711463"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "64e25938eebacd381596d3a183b8dc5ec2c2d3f6ffb867f060ceb83805678746",
+        "role": "ORIGINAL",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 14042.295890503357,
+          "velocity_m_s": 15.612349401700515,
+          "R_m": -2556.3843373305467,
+          "A_m": 13806.586160793968,
+          "C_m": 170.7383403662402,
+          "vR_m_s": -15.54368637664316,
+          "vA_m_s": 1.4565240688628214,
+          "vC_m_s": 0.13343650984435484,
+          "semimajor_axis_delta_m": -2506.231451745145,
+          "energy_delta_m2_s2": -10810.041943900287
+        }
+      },
+      {
+        "epoch": "2026-07-20T12:09:22.909",
+        "age_hours": 17.844191955555644,
+        "archive_collection": "2026-07-20 20:53:24 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.50651515  .00006358  00000-0  10682-3 0  9991",
+          "2 39452  87.3301  43.8496 0003326  91.5217 268.6425 15.51521277711413"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "68fc8e3287f1c4903c9de8e9275f460d227b1ec96ad1de249d93282e9ddd7c58",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13914.829507573097,
+          "velocity_m_s": 15.482862603131279,
+          "R_m": -2512.8957702904836,
+          "A_m": 13684.957250263264,
+          "C_m": 172.56920626257943,
+          "vR_m_s": -15.417924450060198,
+          "vA_m_s": 1.4089487283285353,
+          "vC_m_s": 0.1466407877037419,
+          "semimajor_axis_delta_m": -2504.3472483539954,
+          "energy_delta_m2_s2": -10801.91187946871
+        }
+      },
+      {
+        "epoch": "2026-07-20T12:09:22.909",
+        "age_hours": 17.844191955555644,
+        "archive_collection": "2026-07-21 00:02:55 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.50651515  .00006358  00000-0  10682-3 0  9991",
+          "2 39452  87.3301  43.8496 0003326  91.5217 268.6425 15.51521277711413"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "68fc8e3287f1c4903c9de8e9275f460d227b1ec96ad1de249d93282e9ddd7c58",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13914.829507573097,
+          "velocity_m_s": 15.482862603131279,
+          "R_m": -2512.8957702904836,
+          "A_m": 13684.957250263264,
+          "C_m": 172.56920626257943,
+          "vR_m_s": -15.417924450060198,
+          "vA_m_s": 1.4089487283285353,
+          "vC_m_s": 0.1466407877037419,
+          "semimajor_axis_delta_m": -2504.3472483539954,
+          "energy_delta_m2_s2": -10801.91187946871
+        }
+      },
+      {
+        "epoch": "2026-07-20T05:57:52.182",
+        "age_hours": 24.03606043555567,
+        "archive_collection": "2026-07-20 16:02:41 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.24852063  .00006007  00000-0  10090-3 0  9997",
+          "2 39452  87.3301  43.9456 0003325  91.8846 268.2796 15.51517495711379"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "809b656bc5d55c13ac8b5a6f784c67046493d0c5e03d0813053f590261c26599",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13572.907435104582,
+          "velocity_m_s": 15.101679564558964,
+          "R_m": -2483.7612350474446,
+          "A_m": 13342.59476706271,
+          "C_m": 172.94869511962747,
+          "vR_m_s": -15.037838957306056,
+          "vA_m_s": 1.3793637832548824,
+          "vC_m_s": 0.14656301781461334,
+          "semimajor_axis_delta_m": -2500.4444585591555,
+          "energy_delta_m2_s2": -10785.071921739727
+        }
+      },
+      {
+        "epoch": "2026-07-20T05:57:52.182",
+        "age_hours": 24.03606043555567,
+        "archive_collection": "2026-07-20 16:32:16 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.24852063  .00006007  00000-0  10090-3 0  9997",
+          "2 39452  87.3301  43.9456 0003325  91.8846 268.2796 15.51517495711379"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "809b656bc5d55c13ac8b5a6f784c67046493d0c5e03d0813053f590261c26599",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13572.907435104582,
+          "velocity_m_s": 15.101679564558964,
+          "R_m": -2483.7612350474446,
+          "A_m": 13342.59476706271,
+          "C_m": 172.94869511962747,
+          "vR_m_s": -15.037838957306056,
+          "vA_m_s": 1.3793637832548824,
+          "vC_m_s": 0.14656301781461334,
+          "semimajor_axis_delta_m": -2500.4444585591555,
+          "energy_delta_m2_s2": -10785.071921739727
+        }
+      },
+      {
+        "epoch": "2026-07-19T19:07:43.301",
+        "age_hours": 34.871860755555744,
+        "archive_collection": "2026-07-20 00:32:18 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26200.79702895  .00005815  00000-0  97671-4 0  9990",
+          "2 39452  87.3300  44.1135 0003338  92.0320 268.1324 15.51511977711307"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "1c0057dd2612372f3fe0e26df710dc1839f18acf0f5510214acf78fed3464947",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13305.018252467182,
+          "velocity_m_s": 14.80900098451458,
+          "R_m": -2416.3581782185993,
+          "A_m": 13082.758016625561,
+          "C_m": 161.76072286121234,
+          "vR_m_s": -14.750458451825487,
+          "vA_m_s": 1.305416422264046,
+          "vC_m_s": 0.16239946061217303,
+          "semimajor_axis_delta_m": -2498.2364761391655,
+          "energy_delta_m2_s2": -10775.544814426452
+        }
+      },
+      {
+        "epoch": "2026-07-19T19:07:43.301",
+        "age_hours": 34.871860755555744,
+        "archive_collection": "2026-07-20 08:02:35 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26200.79702895  .00005815  00000-0  97671-4 0  9990",
+          "2 39452  87.3300  44.1135 0003338  92.0320 268.1324 15.51511977711307"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "1c0057dd2612372f3fe0e26df710dc1839f18acf0f5510214acf78fed3464947",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13305.018252467182,
+          "velocity_m_s": 14.80900098451458,
+          "R_m": -2416.3581782185993,
+          "A_m": 13082.758016625561,
+          "C_m": 161.76072286121234,
+          "vR_m_s": -14.750458451825487,
+          "vA_m_s": 1.305416422264046,
+          "vC_m_s": 0.16239946061217303,
+          "semimajor_axis_delta_m": -2498.2364761391655,
+          "energy_delta_m2_s2": -10775.544814426452
+        }
+      },
+      {
+        "epoch": "2026-07-19T14:29:05.160",
+        "age_hours": 39.51578875555553,
+        "archive_collection": "2026-07-19 20:47:07 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26200.60353195  .00005792  00000-0  97281-4 0  9996",
+          "2 39452  87.3300  44.1856 0003335  92.1285 268.0358 15.51509798711275"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "9f55e48d43a56e7cef58d90acfd5898f4334bdfbdaa77192dcb2370f62e42bd2",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13325.433673933163,
+          "velocity_m_s": 14.843985239875936,
+          "R_m": -2391.0695927201987,
+          "A_m": 13108.00862879781,
+          "C_m": 173.43179790009754,
+          "vR_m_s": -14.788101558932066,
+          "vA_m_s": 1.2768468106226747,
+          "vC_m_s": 0.16003845340507805,
+          "semimajor_axis_delta_m": -2498.2167091062292,
+          "energy_delta_m2_s2": -10775.459522720426
+        }
+      },
+      {
+        "epoch": "2026-07-19T14:29:05.160",
+        "age_hours": 39.51578875555553,
+        "archive_collection": "2026-07-20 00:02:15 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26200.60353195  .00005792  00000-0  97281-4 0  9996",
+          "2 39452  87.3300  44.1856 0003335  92.1285 268.0358 15.51509798711275"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "9f55e48d43a56e7cef58d90acfd5898f4334bdfbdaa77192dcb2370f62e42bd2",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13325.433673933163,
+          "velocity_m_s": 14.843985239875936,
+          "R_m": -2391.0695927201987,
+          "A_m": 13108.00862879781,
+          "C_m": 173.43179790009754,
+          "vR_m_s": -14.788101558932066,
+          "vA_m_s": 1.2768468106226747,
+          "vC_m_s": 0.16003845340507805,
+          "semimajor_axis_delta_m": -2498.2167091062292,
+          "energy_delta_m2_s2": -10775.459522720426
+        }
+      },
+      {
+        "epoch": "2026-07-19T06:44:41.561",
+        "age_hours": 47.25567763555588,
+        "archive_collection": "2026-07-19 16:03:00 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26200.28103658  .00005600  00000-0  94050-4 0  9996",
+          "2 39452  87.3299  44.3056 0003345  92.2781 267.8863 15.51505516711226"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "c870dad99a4481f6e43654ad3c3467236772820f82e44d31a96d2db2fb06961c",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 12449.589169278057,
+          "velocity_m_s": 13.853575335772934,
+          "R_m": -2341.696671544163,
+          "A_m": 12226.159929048903,
+          "C_m": 172.45454938452713,
+          "vR_m_s": -13.798096119592124,
+          "vA_m_s": 1.2263293798642911,
+          "vC_m_s": 0.1738082579010909,
+          "semimajor_axis_delta_m": -2493.5051808888093,
+          "energy_delta_m2_s2": -10755.130018029362
+        }
+      },
+      {
+        "epoch": "2026-07-19T06:44:41.561",
+        "age_hours": 47.25567763555588,
+        "archive_collection": "2026-07-19 16:32:35 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26200.28103658  .00005600  00000-0  94050-4 0  9996",
+          "2 39452  87.3299  44.3056 0003345  92.2781 267.8863 15.51505516711226"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "c870dad99a4481f6e43654ad3c3467236772820f82e44d31a96d2db2fb06961c",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 12449.589169278057,
+          "velocity_m_s": 13.853575335772934,
+          "R_m": -2341.696671544163,
+          "A_m": 12226.159929048903,
+          "C_m": 172.45454938452713,
+          "vR_m_s": -13.798096119592124,
+          "vA_m_s": 1.2263293798642911,
+          "vC_m_s": 0.1738082579010909,
+          "semimajor_axis_delta_m": -2493.5051808888093,
+          "energy_delta_m2_s2": -10755.130018029362
+        }
+      },
+      {
+        "epoch": "2026-07-18T19:54:32.381",
+        "age_hours": 58.09156075555521,
+        "archive_collection": "2026-07-19 00:32:45 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26199.82954145  .00005797  00000-0  97405-4 0  9992",
+          "2 39452  87.3298  44.4737 0003340  92.4204 267.7439 15.51500932711156"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "69233bd91fbbfbaffcef34f6048dddd2af6ec2910944e849f079186c76a6de68",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13308.40043555157,
+          "velocity_m_s": 14.864711626908207,
+          "R_m": -2284.5119955329583,
+          "A_m": 13109.596726395555,
+          "C_m": 181.66113104944543,
+          "vR_m_s": -14.818487008119739,
+          "vA_m_s": 1.15657955575735,
+          "vC_m_s": 0.18552162281160278,
+          "semimajor_axis_delta_m": -2498.491182359867,
+          "energy_delta_m2_s2": -10776.643832597882
+        }
+      },
+      {
+        "epoch": "2026-07-18T19:54:32.381",
+        "age_hours": 58.09156075555521,
+        "archive_collection": "2026-07-19 08:02:03 UTC",
+        "source": "celestrak",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26199.82954145  .00005797  00000-0  97405-4 0  9992",
+          "2 39452  87.3298  44.4737 0003340  92.4204 267.7439 15.51500932711156"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "69233bd91fbbfbaffcef34f6048dddd2af6ec2910944e849f079186c76a6de68",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 13308.40043555157,
+          "velocity_m_s": 14.864711626908207,
+          "R_m": -2284.5119955329583,
+          "A_m": 13109.596726395555,
+          "C_m": 181.66113104944543,
+          "vR_m_s": -14.818487008119739,
+          "vA_m_s": 1.15657955575735,
+          "vC_m_s": 0.18552162281160278,
+          "semimajor_axis_delta_m": -2498.491182359867,
+          "energy_delta_m2_s2": -10776.643832597882
+        }
+      },
+      {
+        "epoch": "2026-07-18T13:43:01.366",
+        "age_hours": 64.28350939555507,
+        "archive_collection": "2026-07-18 20:23:43 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26199.57154359  .00005632  00000-0  94623-4 0  9990",
+          "2 39452  87.3298  44.5697 0003337  92.3870 267.7773 15.51497909711112"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED",
+        "row_SHA256": "50b0a999fb6befbb667151ee15741638c1238054613dfce285b247d6e91955b5",
+        "role": "PRE_ORIGIN_ARCHIVE_SENSITIVITY",
+        "residual": {
+          "date": "20260721",
+          "initial": "candidate",
+          "position_m": 12747.05566186049,
+          "velocity_m_s": 14.244515451974145,
+          "R_m": -2242.1720134500592,
+          "A_m": 12547.005082529116,
+          "C_m": 180.98665050039494,
+          "vR_m_s": -14.199808052663023,
+          "vA_m_s": 1.1122965276172185,
+          "vC_m_s": 0.18565603601080483,
+          "semimajor_axis_delta_m": -2495.2397045427933,
+          "energy_delta_m2_s2": -10762.614212051034
+        }
+      }
+    ]
+  },
+  "no_official_publication_or_reselection": true,
+  "library": "sgp4 2.25 WGS72"
+}

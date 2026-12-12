@@ -1873,3 +1873,10 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 核验两日 ESA SP3COM/DNSAPOD、预起点归档 TLE、GFZ、IERS-B 与闰秒，两个窗口均精确匹配 361 个 SP3 历元。执行 7 月 7 日 B0/B3/B4 和 7 月 21 日 B0/B3。后者 B4 只有 59/360 有效样本、跨度 1,740 秒，按冻结门槛跳过。7 月 7 日密度 RMSE 降 37.17%，轨道累计 RMS 增 1.72 m；7 月 21 日共同初始位置残差 14.04 km。六月时间协议及既有结果未修改。
 
 在 .venv310 单线程执行 run_swarm_nonadjacent_validation_v116.py 的 probe、short、P0、P2 及独立分析。配对轨迹、RHS 日志 SHA 完全相同；RHS 完整变换 17,332→8,666，完整耗时 452.697→243.127 s。47 项定向与回归测试通过。保留 UTC 后缀预检失败收据。命令、资源、摘要和数值门槛见 experiments/swarm_nonadjacent_validation_v116/README.md 及 V116 报告。后续优先用新窗口复核缓存，并取得高质量初始状态证据。
+
+
+## 2026-12-12 V117 初态溯源与缓存跨窗口复验
+
+在 .venv310 核对两日冻结轨迹、SatChecker、原始 SP3 与 EOP/闰秒。以 run_swarm_initial_state_diagnosis_v117.py 只读复算 07-21 初始 RAC、元素、时间和独立坐标转换。两日 TLE 龄期约 10 小时，07-21 使用同一 TLE 在 04:20 初始残差约 498 m，06:00 达 14.04 km。取得当日 ESA SC_ADYN/STRAATT 0602，名义推力记录与相位漂移相符，机动类型与净冲量待官方事件证据。
+
+在逻辑 CPU 30 单线程，swarm_frame_benchmark_v117.py 顺序完成两次短弧及两条六小时性能轨迹，450.192→242.088 s，完整耗时降 46.23%，全轨迹与逐 RHS 日志 SHA 对齐 V116 B0。原 47 项与新 6 项全部通过。保留 V116 历史结果和 B4 阻塞，不新增科学六小时轨迹。更新 FAST 双产品询证稿，未发送。复现入口和验证见 experiments/swarm_initial_state_diagnosis_v117/README.md。下一步先取得事件与 FAST 产品级证据。
