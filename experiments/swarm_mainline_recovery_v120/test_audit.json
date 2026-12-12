@@ -1,0 +1,82 @@
+{
+  "V119_full": {
+    "ran": 1013,
+    "errors": 10,
+    "log_sha256": "818aa686015b0b974c1f35aa0c48f576ff8ba54394828d9d16725c3897aa1ed7"
+  },
+  "V120_full": {
+    "ran": 1022,
+    "errors": 10,
+    "assertion_failures": 0,
+    "runtime_s": 66.554,
+    "log_sha256": "3a93f868299502c0c8769391038bd0c5ea358e5a41d0ead62c4c1c8819226af1",
+    "local_log": "data/raw/swarm_mainline_recovery_v120/full_with_v120.log"
+  },
+  "legacy_errors": [
+    {
+      "test": "test_extra_zip_members (test_autumn_acquisition_v21.Contracts)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_extract_budget (test_autumn_acquisition_v21.Contracts)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_path_traversal (test_autumn_acquisition_v21.Contracts)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "setUpClass (test_autumn_gpi_v22.Contracts)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_no_overwrite (test_density_verification_v19.Verification)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_reservation_once (test_density_verification_v19.Verification)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_sha_mismatch (test_density_verification_v19.Verification)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_tiegcm_autumn_v23 (unittest.loader._FailedTest)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    },
+    {
+      "test": "test_rank_wrapper_real_MPI_initialization_CPU_only (test_tiegcm_mar25_execution_review.Review)",
+      "V119": "subprocess.CalledProcessError",
+      "V120": "subprocess.CalledProcessError"
+    },
+    {
+      "test": "test_resume_rejects_existing_completion (test_v19_serialization.Serialization)",
+      "V119": "FileExistsError",
+      "V120": "FileExistsError"
+    }
+  ],
+  "legacy_mpi_probe": {
+    "compiler": "x86_64-conda-linux-gnu-cc",
+    "result": "Open MPI wrapper compiler could not find configured compiler on current PATH",
+    "log_sha256": "c4c63e2b68edba0b93273df610e4aa4d2bc0150fad61873415e2f0f01615cdb4"
+  },
+  "V120_focused": {
+    "passed": 2,
+    "log": "focused_tests.txt",
+    "first_attempt": "test looked up GPS offset under the wrong field; fixed and independently checked exact raw GPS label",
+    "first_failure_log_sha256": "fac143e89986dff439a16ce2271ccd168eb6557e88b5af95c5fd706acd5c91fa"
+  },
+  "historical_manifests": {
+    "V118": "PASS",
+    "V119": "PASS"
+  }
+}

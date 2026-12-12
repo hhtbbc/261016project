@@ -1,6 +1,8 @@
 # 当前状态
 
-> 最新（V119）：Swarm DISS 53 个公开分支与 Native STAC 定向查证结束。0732 未列出，AD05 编码 2、正式执行事件与实际 Δv 仍未知，独立合格六维状态 0 个。重建 BLOCKED，等待 ESA/ESOC 外部证据。见 reports/SWARM_MANEUVER_EXTERNAL_EVIDENCE_V119.md。
+> 最新（V120）：原始数据复算 07-21 初态残差 14.042 km，沿轨 +13.807 km、地心半径差 −2.542 km。原生时间与转换复核通过，物理归因未知。现有候选无正式事前六维初态，新对照未运行。见 reports/SWARM_MAINLINE_RECOVERY_V120.md。
+
+> 历史（V119）：Swarm DISS 53 个公开分支与 Native STAC 定向查证结束。0732 未列出，AD05 编码 2、正式执行事件与实际 Δv 仍未知，独立合格六维状态 0 个。重建 BLOCKED，等待 ESA/ESOC 外部证据。见 reports/SWARM_MANEUVER_EXTERNAL_EVIDENCE_V119.md。
 
 > 历史（V118）：取得 07-21 SP3KIN/VAL 0203。2,100 个共同历元的 COM–KIN 位置差 RMS 2.41 cm，起点差 2.79 cm，两轨共享四项处理输入。VAL 的独立 SLR 观测未显示主要推力窗覆盖。AUXAORBMAN 0732 未在所查询的公开目录列出，正式事件、实际冲量和机动后初态重建尚未准入。FAST/正式前瞻门禁维持，见 reports/SWARM_MANEUVER_EVIDENCE_AND_REFERENCE_LINEAGE_V118.md。
 

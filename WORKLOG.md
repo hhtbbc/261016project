@@ -1894,3 +1894,9 @@ A–E 六小时累计 RMS 为 1761.88 / 2231.47 / 2214.21 / 2205.89 / 2216.45 m�
 - 命令与环境：使用 .venv310 和 CPU，执行 scripts/audit_swarm_maneuver_catalogue_v119.py、scripts/assess_swarm_maneuver_evidence_v119.py、unittest discover 和 V116–V119 定向回归。
 - 验证：定向 67 项通过，旧全量 1,013 项有 10 个环境或夹具错误，V118 已发布哈希清单通过。新增传播 0 次。结果与收据见 experiments/swarm_maneuver_external_evidence_v119/。
 - 决策：机动重建保留 BLOCKED，准备未发送的英文询证稿及附件，等待 ESA/ESOC 补齐执行记录、标定和独立六维状态。
+
+## 2026-12-12 V120 Swarm 轨道预测主线
+
+- 在 .venv310 单线程用 scripts/diagnose_swarm_mainline_v120.py 重算两日冻结起点 GCRS/RAC，核验原始 TLE、SP3 与初态 SHA、GPS 原生历元和 EOP。07-21 残差 14.042 km，沿轨占平方范数 96.67%，实际机动归因保持 UNKNOWN。
+- 提交来源和窗口准入矩阵。无合格新窗口，未开展正式轨道对照。V119、FAST、B4 门禁保留。
+- unittest discover 全量 1,022 项，复现 V119 同一组 10 个历史错误，V120 定向 2 项通过。MPI 独立编译探针确认包装器在当前 PATH 找不到配置编译器。V118/V119 哈希均通过。执行入口、收据与最小输入见 V120 报告和实验目录。

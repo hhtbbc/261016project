@@ -1,0 +1,752 @@
+{
+  "method": "Scoring-only exact native epoch, SGP4 minus SP3COM, GCRS, RAC based on SP3COM",
+  "frozen_time_inputs": {
+    "cache": "/workspace/data/20261016/.cache/astropy",
+    "config": "/workspace/data/20261016/.config/astropy",
+    "versions": {
+      "numpy": "1.25.0",
+      "scipy": "1.15.3",
+      "astropy": "6.1.7",
+      "astropy-iers-data": "0.2026.10.19.0.52.1",
+      "pyerfa": "2.0.1.5",
+      "sgp4": "2.25",
+      "matplotlib": "3.10.0"
+    },
+    "iers_b": {
+      "path": "data/raw/earth_orientation/eopc04_frozen_20261020.txt",
+      "package_source": "/workspace/data/20261016/.venv310/lib/python3.10/site-packages/astropy_iers_data/data/eopc04.1962-now",
+      "sha256": "6fc2c9d9a7cd7e9a1f597866545bb75baab292f5d51ca9358d5c64c0ce2fa64f",
+      "bytes": 5175699
+    },
+    "leap_seconds": {
+      "path": "data/raw/earth_orientation/Leap_Second_frozen_20261020.dat",
+      "package_source": "/workspace/data/20261016/.venv310/lib/python3.10/site-packages/astropy_iers_data/data/Leap_Second.dat",
+      "sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+      "bytes": 1352
+    },
+    "ut1": "[<Quantity [-0.0220007, -0.0238876] s>, array([0, 0])]",
+    "pm": "[<Quantity [-0.035517, -0.032507] arcsec>, <Quantity [0.373919, 0.380234] arcsec>, array([0, 0])]",
+    "leap_expiry": "2027-06-28",
+    "mjd_range": [
+      37665.0,
+      61294.0
+    ]
+  },
+  "windows": {
+    "20260707": {
+      "position_xyz_m": [
+        156.8488310230896,
+        -116.92234195861965,
+        -459.70329220278654
+      ],
+      "velocity_xyz_m_s": [
+        0.37473478075116873,
+        0.3008805336430669,
+        -0.15408252598808758
+      ],
+      "position_RAC_m": [
+        -75.73178948628615,
+        462.06953318486745,
+        174.2295878087364
+      ],
+      "velocity_RAC_m_s": [
+        -0.48987812852972634,
+        0.09621178439706321,
+        0.07388767134088663
+      ],
+      "position_norm_m": 499.59934618099595,
+      "velocity_norm_m_s": 0.5046748222814695,
+      "squared_position_share_along": 0.8554033472128263,
+      "projected_phase_rad": 6.802438107491079e-05,
+      "radius_difference_m": -75.71383903641254,
+      "speed_difference_m_s": 0.09548074156919029,
+      "origin_UTC": "2026-07-07T06:00:02.000",
+      "reference_epoch_difference_s": 4.796163466380676e-12,
+      "native_interpolation": false,
+      "GPS_minus_UTC_s": 18,
+      "native_GPS_calendar_label": "2026-07-07T06:00:20",
+      "reference_metadata": {
+        "frame": "IGc20",
+        "center": "CoM",
+        "satellite": "L47",
+        "native_scale": "GPS",
+        "matched_epochs": 361,
+        "model": "ITRF2020-aligned IGc20 datum, IERS-B ITRS rotation"
+      },
+      "tle_epoch_UTC": "2026-07-06T19:58:11.683",
+      "independent_tle_epoch_difference_s": -7.961631354191923e-10,
+      "EOP_UT1_IERS_B": true,
+      "UT1_minus_UTC_s": 0.012754058951388888,
+      "pole_arcsec": [
+        0.210782025,
+        0.3840072427083333
+      ],
+      "independent_TEME_chain_position_m": 9.313225746154785e-10,
+      "independent_TEME_chain_velocity_m_s": 8.168985266779669e-10,
+      "model_GCRS_SI": [
+        -4498083.140269205,
+        -5016858.014124509,
+        859779.623376372,
+        -397.94648611359304,
+        -960.1692804610357,
+        -7592.0042095246035
+      ],
+      "reference_GCRS_SI": [
+        -4498239.989100228,
+        -5016741.09178255,
+        860239.3266685748,
+        -398.3212208943442,
+        -960.4701609946787,
+        -7591.850126998615
+      ],
+      "semimajor_axis_difference_m": 17.98407623078674,
+      "fixed_reference_offsets": [
+        {
+          "offset_s": -2.0,
+          "position_xyz_m": [
+            964.1874424321577,
+            1816.1861326536164,
+            14722.117347368388
+          ],
+          "velocity_xyz_m_s": [
+            -11.080496109090689,
+            -12.474212006665766,
+            2.0612877527009914
+          ],
+          "position_RAC_m": [
+            -115.40749879209656,
+            -14863.55631881491,
+            174.0785710887381
+          ],
+          "velocity_RAC_m_s": [
+            16.811352101611046,
+            0.07168403829762786,
+            0.0746212072046047
+          ],
+          "position_norm_m": 14865.023669078782,
+          "velocity_norm_m_s": 16.81167054192573,
+          "squared_position_share_along": 0.9998025865448601,
+          "projected_phase_rad": -0.002188173943692629,
+          "radius_difference_m": -99.14323839079589,
+          "speed_difference_m_s": 0.11575867905412451
+        },
+        {
+          "offset_s": -1.0,
+          "position_xyz_m": [
+            557.6543266708031,
+            846.4381180722266,
+            7131.7608644688735
+          ],
+          "velocity_xyz_m_s": [
+            -5.3531286856159,
+            -6.087271085008979,
+            0.9487536475053275
+          ],
+          "position_RAC_m": [
+            -91.24433269789455,
+            -7200.749518486142,
+            174.15426357758562
+          ],
+          "velocity_RAC_m_s": [
+            8.1607342285465,
+            0.08884080653347418,
+            0.07425384117271923
+          ],
+          "position_norm_m": 7203.433130372637,
+          "velocity_norm_m_s": 8.161555579104077,
+          "squared_position_share_along": 0.9992550463221679,
+          "projected_phase_rad": -0.0010600730625762505,
+          "radius_difference_m": -87.42543951794505,
+          "speed_difference_m_s": 0.10562971167473734
+        },
+        {
+          "offset_s": -0.5,
+          "position_xyz_m": [
+            356.53559519257396,
+            363.9593683099374,
+            3336.1666392155457
+          ],
+          "velocity_xyz_m_s": [
+            -2.489258567802551,
+            -2.893346033990383,
+            0.39612323325127363
+          ],
+          "position_RAC_m": [
+            -82.40673366541546,
+            -3369.3409124612676,
+            174.19197138763136
+          ],
+          "velocity_RAC_m_s": [
+            3.835426663877801,
+            0.09374951274956557,
+            0.07407051088087974
+          ],
+          "position_norm_m": 3374.8469442383075,
+          "velocity_norm_m_s": 3.8372872065702524,
+          "squared_position_share_along": 0.9967396801408678,
+          "projected_phase_rad": -0.0004960239109494715,
+          "radius_difference_m": -81.56886333040893,
+          "speed_difference_m_s": 0.10055772285522835
+        },
+        {
+          "offset_s": -0.1,
+          "position_xyz_m": [
+            196.67162333149463,
+            -20.87377011217177,
+            299.49269248568453
+          ],
+          "velocity_xyz_m_s": [
+            -0.19807366654271163,
+            -0.33798889070749283,
+            -0.044235355105229246
+          ],
+          "position_RAC_m": [
+            -76.89376600525412,
+            -304.21264451611063,
+            174.22207156646263
+          ],
+          "velocity_RAC_m_s": [
+            0.3751825457708863,
+            0.09591504789198592,
+            0.07392425310678123
+          ],
+          "position_norm_m": 358.90293193963447,
+          "velocity_norm_m_s": 0.39424159377295614,
+          "squared_position_share_along": 0.7184565533182781,
+          "projected_phase_rad": -4.4785208567559815e-05,
+          "radius_difference_m": -76.88471963163465,
+          "speed_difference_m_s": 0.0964965405573821
+        },
+        {
+          "offset_s": 0.0,
+          "position_xyz_m": [
+            156.8488310230896,
+            -116.92234195861965,
+            -459.70329220278654
+          ],
+          "velocity_xyz_m_s": [
+            0.37473478075116873,
+            0.3008805336430669,
+            -0.15408252598808758
+          ],
+          "position_RAC_m": [
+            -75.73178948628615,
+            462.06953318486745,
+            174.2295878087364
+          ],
+          "velocity_RAC_m_s": [
+            -0.48987812852972634,
+            0.09621178439706321,
+            0.07388767134088663
+          ],
+          "position_norm_m": 499.59934618099595,
+          "velocity_norm_m_s": 0.5046748222814695,
+          "squared_position_share_along": 0.8554033472128263,
+          "projected_phase_rad": 6.802438107491079e-05,
+          "radius_difference_m": -75.71383903641254,
+          "speed_difference_m_s": 0.09548074156919029
+        },
+        {
+          "offset_s": 0.1,
+          "position_xyz_m": [
+            117.08331955224276,
+            -212.90702592302114,
+            -1218.9102565781213
+          ],
+          "velocity_xyz_m_s": [
+            0.9475481109693646,
+            0.9397619804367423,
+            -0.26383270462974906
+          ],
+          "position_RAC_m": [
+            -74.65631908691128,
+            1228.3517354584699,
+            174.23709998923513
+          ],
+          "velocity_RAC_m_s": [
+            -1.3549386322830277,
+            0.09641066464152445,
+            0.07385110018561547
+          ],
+          "position_norm_m": 1242.8918372071241,
+          "velocity_norm_m_s": 1.3603704269456345,
+          "squared_position_share_along": 0.9767396456295563,
+          "projected_phase_rad": 0.00018083393631151742,
+          "radius_difference_m": -74.54302060231566,
+          "speed_difference_m_s": 0.09446474378000858
+        },
+        {
+          "offset_s": 0.5,
+          "position_xyz_m": [
+            -41.40590526163578,
+            -596.2068615499884,
+            -4255.847717492608
+          ],
+          "velocity_xyz_m_s": [
+            3.2388497199863764,
+            3.4954082295298576,
+            -0.7018634608248249
+          ],
+          "position_RAC_m": [
+            -71.21949840439935,
+            4293.480595268832,
+            174.26711202602246
+          ],
+          "velocity_RAC_m_s": [
+            -4.81517875434251,
+            0.09622758546011874,
+            0.07370436138322714
+          ],
+          "position_norm_m": 4297.605945783869,
+          "velocity_norm_m_s": 4.816704113536754,
+          "squared_position_share_along": 0.9980810848796438,
+          "projected_phase_rad": 0.0006320718132650997,
+          "radius_difference_m": -69.86036891303957,
+          "speed_difference_m_s": 0.09039872597986687
+        },
+        {
+          "offset_s": 1.0,
+          "position_xyz_m": [
+            -238.22855266090482,
+            -1073.8940405389294,
+            -8052.265424122219
+          ],
+          "velocity_xyz_m_s": [
+            6.103086615912673,
+            6.6902348641305025,
+            -1.2472194049041718
+          ],
+          "position_RAC_m": [
+            -68.8698579854694,
+            8124.891050505809,
+            174.30454438650304
+          ],
+          "velocity_RAC_m_s": [
+            -9.14047381780535,
+            0.09379700441252796,
+            0.07352231298939882
+          ],
+          "position_norm_m": 8127.052338586366,
+          "velocity_norm_m_s": 9.141250736224732,
+          "squared_position_share_along": 0.9994681956983325,
+          "projected_phase_rad": 0.001196118385374102,
+          "radius_difference_m": -64.00845525227487,
+          "speed_difference_m_s": 0.08531175795906165
+        },
+        {
+          "offset_s": 2.0,
+          "position_xyz_m": [
+            -627.5773390457034,
+            -2024.4757797941566,
+            -15645.915831404738
+          ],
+          "velocity_xyz_m_s": [
+            11.831919583492038,
+            13.080783540382981,
+            -2.3306556382449344
+          ],
+          "position_RAC_m": [
+            -70.6585158716898,
+            15787.70524788956,
+            174.37913508654944
+          ],
+          "velocity_RAC_m_s": [
+            -17.791041697517464,
+            0.08159653587764615,
+            0.07315796051898268
+          ],
+          "position_norm_m": 15788.82635609304,
+          "velocity_norm_m_s": 17.791379226036963,
+          "squared_position_share_along": 0.9998579921806406,
+          "projected_phase_rad": 0.002324208948445719,
+          "radius_difference_m": -52.30930642411113,
+          "speed_difference_m_s": 0.07512277398654987
+        }
+      ],
+      "selected_TLE": {
+        "epoch": "2026-07-06T19:58:11.683",
+        "age_hours": 10.030643715555778,
+        "archive_collection": "2026-07-07 00:31:43 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26187.83207966  .00008174  00000-0  13844-3 0  9998",
+          "2 39452  87.3308  48.9384 0003255  96.2937 263.8695 15.51343056709290"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "common_initial_sha256": "e84766281a626d794eed8b100b35b02a916da6c54c580a2bb87ffbcb65a01045",
+      "inputs_sha256": {
+        "data/raw/swarm_nonadjacent_validation_v116/20260707/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.sp3": "d4dfe5ba129ece876feeaa50f22b9a5115abc30911d6cca0b819e65cb7d1e5af",
+        "data/raw/swarm_nonadjacent_validation_v116/20260707/SW_OPER_SP3ACOM_2__20260706T235942_20260707T235942_0203.HDR": "cb05d6987a9fef3f7d6b45de4568e6be7fca1125de21d83ee51bd65c6b540825",
+        "data/raw/swarm_nonadjacent_validation_v116/20260707/selected.tle": "123923484232219a9a85ca283df03ba28e3264b748d8e69f23bd0644edc0c01e",
+        "experiments/swarm_nonadjacent_validation_v116/20260707/config.json": "d8ad36f6a0b321bd002623a75cce106883ab891b04137dfb08a1eec12cf92ac5"
+      },
+      "reference_point": {
+        "SP3": "CoM",
+        "TLE_derived": "no product-level CoM/APC bridge or offset specified",
+        "contribution": "UNKNOWN"
+      },
+      "physical_cause": "UNKNOWN"
+    },
+    "20260721": {
+      "position_xyz_m": [
+        4104.444382639602,
+        2817.010283161886,
+        -13130.272778995335
+      ],
+      "velocity_xyz_m_s": [
+        11.388185109943151,
+        10.603234997950494,
+        1.2751867787446827
+      ],
+      "position_RAC_m": [
+        -2556.3843373305467,
+        13806.586160793968,
+        170.73834036624032
+      ],
+      "velocity_RAC_m_s": [
+        -15.54368637664316,
+        1.4565240688628216,
+        0.13343650984435512
+      ],
+      "position_norm_m": 14042.295890503357,
+      "velocity_norm_m_s": 15.612349401700515,
+      "squared_position_share_along": 0.966710364824582,
+      "projected_phase_rad": 0.002031799300095931,
+      "radius_difference_m": -2542.356081461534,
+      "speed_difference_m_s": 1.4529955094112665,
+      "origin_UTC": "2026-07-21T06:00:02.000",
+      "reference_epoch_difference_s": 4.796163466380676e-12,
+      "native_interpolation": false,
+      "GPS_minus_UTC_s": 18,
+      "native_GPS_calendar_label": "2026-07-21T06:00:20",
+      "reference_metadata": {
+        "frame": "IGc20",
+        "center": "CoM",
+        "satellite": "L47",
+        "native_scale": "GPS",
+        "matched_epochs": 361,
+        "model": "ITRF2020-aligned IGc20 datum, IERS-B ITRS rotation"
+      },
+      "tle_epoch_UTC": "2026-07-20T19:53:46.243",
+      "independent_tle_epoch_difference_s": 1.1798562127296464e-09,
+      "EOP_UT1_IERS_B": true,
+      "UT1_minus_UTC_s": 0.009205399444444444,
+      "pole_arcsec": [
+        0.21622377738425927,
+        0.3712147370138889
+      ],
+      "independent_TEME_chain_position_m": 1.3170890159654386e-09,
+      "independent_TEME_chain_velocity_m_s": 3.4775512161504345e-09,
+      "model_GCRS_SI": [
+        -4836421.658650263,
+        -4621349.893029724,
+        -1194843.0834571966,
+        1206.7216028021649,
+        671.0083051314577,
+        -7533.988163025118
+      ],
+      "reference_GCRS_SI": [
+        -4840526.103032903,
+        -4624166.903312886,
+        -1181712.8106782013,
+        1195.3334176922217,
+        660.4050701335073,
+        -7535.263349803863
+      ],
+      "semimajor_axis_difference_m": -2506.231449911371,
+      "fixed_reference_offsets": [
+        {
+          "offset_s": -2.0,
+          "position_xyz_m": [
+            1703.2973031671718,
+            1486.7454189974815,
+            1940.7546448863577
+          ],
+          "velocity_xyz_m_s": [
+            -0.9176571434363723,
+            -1.1541288420557976,
+            -1.7538021330256015
+          ],
+          "position_RAC_m": [
+            -2561.59842341526,
+            -1512.3874425096526,
+            170.46986956671864
+          ],
+          "velocity_RAC_m_s": [
+            1.7434054667713679,
+            1.4807615520337392,
+            0.13346364006855718
+          ],
+          "position_norm_m": 2979.624512507328,
+          "velocity_norm_m_s": 2.291272558813117,
+          "squared_position_share_along": 0.2576339241815145,
+          "projected_phase_rad": -0.00022256582814794283,
+          "radius_difference_m": -2561.427982271649,
+          "speed_difference_m_s": 1.4831247342290226
+        },
+        {
+          "offset_s": -1.0,
+          "position_xyz_m": [
+            2900.794386694208,
+            2148.9385128086433,
+            -5595.516315342393
+          ],
+          "velocity_xyz_m_s": [
+            5.236049355939031,
+            4.724996335804462,
+            -0.24410825944505632
+          ],
+          "position_RAC_m": [
+            -2554.6696121574228,
+            6147.105420473344,
+            170.60411272427018
+          ],
+          "velocity_RAC_m_s": [
+            -6.9001666995653865,
+            1.4735272950127258,
+            0.13345000032158183
+          ],
+          "position_norm_m": 6659.005003825403,
+          "velocity_norm_m_s": 7.05701013698609,
+          "squared_position_share_along": 0.8521629336444551,
+          "projected_phase_rad": 0.00090461863443891,
+          "radius_difference_m": -2551.887077284977,
+          "speed_difference_m_s": 1.4680675802128462
+        },
+        {
+          "offset_s": -0.5,
+          "position_xyz_m": [
+            3501.85036879126,
+            2482.239618945867,
+            -9363.084459284553
+          ],
+          "velocity_xyz_m_s": [
+            8.312313854694366,
+            7.664227174594998,
+            0.5143392451573163
+          ],
+          "position_RAC_m": [
+            -2554.4465360617514,
+            9976.847916509763,
+            170.67122839198308
+          ],
+          "velocity_RAC_m_s": [
+            -11.221933792001371,
+            1.466246778224468,
+            0.13344292839053742
+          ],
+          "position_norm_m": 10300.088355104723,
+          "velocity_norm_m_s": 11.318104287461454,
+          "squared_position_share_along": 0.9382202533032044,
+          "projected_phase_rad": 0.001468209441915398,
+          "radius_difference_m": -2547.1203402793035,
+          "speed_difference_m_s": 1.4605333926274398
+        },
+        {
+          "offset_s": -0.1,
+          "position_xyz_m": [
+            3983.802546640858,
+            2749.938591157086,
+            -12376.865558528807
+          ],
+          "velocity_xyz_m_s": [
+            10.773042384535074,
+            10.015451295301318,
+            1.1228252821601927
+          ],
+          "position_RAC_m": [
+            -2555.823907246589,
+            13040.638910618998,
+            170.72491807093198
+          ],
+          "velocity_RAC_m_s": [
+            -14.679337083754808,
+            1.4586639860872517,
+            0.13343777198782455
+          ],
+          "position_norm_m": 13289.83243083425,
+          "velocity_norm_m_s": 14.752235202904004,
+          "squared_position_share_along": 0.9628502095342756,
+          "projected_phase_rad": 0.001919081404396232,
+          "radius_difference_m": -2543.3087349310517,
+          "speed_difference_m_s": 1.4545033824606435
+        },
+        {
+          "offset_s": 0.0,
+          "position_xyz_m": [
+            4104.444382639602,
+            2817.010283161886,
+            -13130.272778995335
+          ],
+          "velocity_xyz_m_s": [
+            11.388185109943151,
+            10.603234997950494,
+            1.2751867787446827
+          ],
+          "position_RAC_m": [
+            -2556.3843373305467,
+            13806.586160793968,
+            170.73834036624032
+          ],
+          "velocity_RAC_m_s": [
+            -15.54368637664316,
+            1.4565240688628216,
+            0.13343650984435512
+          ],
+          "position_norm_m": 14042.295890503357,
+          "velocity_norm_m_s": 15.612349401700515,
+          "squared_position_share_along": 0.966710364824582,
+          "projected_phase_rad": 0.002031799300095931,
+          "radius_difference_m": -2542.356081461534,
+          "speed_difference_m_s": 1.4529955094112665
+        },
+        {
+          "offset_s": 0.1,
+          "position_xyz_m": [
+            4225.147731765173,
+            2884.140753298998,
+            -13883.664758437546
+          ],
+          "velocity_xyz_m_s": [
+            12.003312315791845,
+            11.191009470261633,
+            1.427644266281277
+          ],
+          "position_RAC_m": [
+            -2557.0312022134945,
+            14572.53319198117,
+            170.75176214271363
+          ],
+          "velocity_RAC_m_s": [
+            -16.408035026423534,
+            1.4542864799987196,
+            0.13343564262574567
+          ],
+          "position_norm_m": 14796.157891992136,
+          "velocity_norm_m_s": 16.47289797409586,
+          "squared_position_share_along": 0.9700010227989352,
+          "projected_phase_rad": 0.0021445171578102786,
+          "radius_difference_m": -2541.403527162038,
+          "speed_difference_m_s": 1.4514875039167237
+        },
+        {
+          "offset_s": 0.5,
+          "position_xyz_m": [
+            4708.576231243089,
+            3153.2503938497975,
+            -16897.080074529396
+          ],
+          "velocity_xyz_m_s": [
+            14.46366187557578,
+            13.542019126936907,
+            2.038434080546722
+          ],
+          "position_RAC_m": [
+            -2560.4830083638244,
+            17636.31893223029,
+            170.80544878661738
+          ],
+          "velocity_RAC_m_s": [
+            -19.865423058997127,
+            1.4443591687327713,
+            0.13343037437776645
+          ],
+          "position_norm_m": 17822.03673031788,
+          "velocity_norm_m_s": 19.918308421802383,
+          "squared_position_share_along": 0.9792672243114061,
+          "projected_phase_rad": 0.0025953882089142463,
+          "radius_difference_m": -2537.5943017341197,
+          "speed_difference_m_s": 1.4454539152111465
+        },
+        {
+          "offset_s": 1.0,
+          "position_xyz_m": [
+            5314.245717095211,
+            3490.959838920273,
+            -20663.50514603732
+          ],
+          "velocity_xyz_m_s": [
+            17.538743294775486,
+            16.48057849239558,
+            2.8040808876967276
+          ],
+          "position_RAC_m": [
+            -2566.742540853343,
+            21466.045009695306,
+            170.8725537902396
+          ],
+          "velocity_RAC_m_s": [
+            -24.18714245596171,
+            1.4297521088288303,
+            0.13342470200063536
+          ],
+          "position_norm_m": 21619.631196182094,
+          "velocity_norm_m_s": 24.229730774996032,
+          "squared_position_share_along": 0.9858424368293767,
+          "projected_phase_rad": 0.0031589761682987738,
+          "radius_difference_m": -2532.8350019855425,
+          "speed_difference_m_s": 1.4379086230810572
+        },
+        {
+          "offset_s": 2.0,
+          "position_xyz_m": [
+            6530.196808152832,
+            4170.786281552166,
+            -28195.203818658832
+          ],
+          "velocity_xyz_m_s": [
+            23.687715373001993,
+            22.357019981369376,
+            4.342571964254603
+          ],
+          "position_RAC_m": [
+            -2585.7441535307958,
+            29125.472198710184,
+            171.00675410134184
+          ],
+          "velocity_RAC_m_s": [
+            -32.83052384128213,
+            1.39321154830412,
+            0.1334136166659491
+          ],
+          "position_norm_m": 29240.52747361625,
+          "velocity_norm_m_s": 32.86034286650756,
+          "squared_position_share_along": 0.9921459066731593,
+          "projected_phase_rad": 0.00428614923854621,
+          "radius_difference_m": -2523.323845991865,
+          "speed_difference_m_s": 1.4228069078553744
+        }
+      ],
+      "selected_TLE": {
+        "epoch": "2026-07-20T19:53:46.243",
+        "age_hours": 10.104376995555228,
+        "archive_collection": "2026-07-21 00:30:58 UTC",
+        "source": "spacetrack",
+        "official_publication_utc": null,
+        "lines": [
+          "1 39452U 13067B   26201.82900744  .00006641  00000-0  11161-3 0  9995",
+          "2 39452  87.3302  43.7296 0003330  91.3308 268.8334 15.51525725711463"
+        ],
+        "archive_precedes_origin": true,
+        "availability": "AVAILABILITY_UNVERIFIED"
+      },
+      "common_initial_sha256": "b10eed81a2d5d9df33ed9be016754ff45abf0a9e3b12fe1ebaa822882461896e",
+      "inputs_sha256": {
+        "data/raw/swarm_nonadjacent_validation_v116/20260721/SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203.sp3": "00c9ac476e5e9f22f58e01ca5a891aaca75bdc7658b044e20ed532cdb7d92f0c",
+        "data/raw/swarm_nonadjacent_validation_v116/20260721/SW_OPER_SP3ACOM_2__20260720T235942_20260721T235942_0203.HDR": "1910f1a73220d892a1d918399f8264ce1758635a66bd51afe17fad6ddd55866b",
+        "data/raw/swarm_nonadjacent_validation_v116/20260721/selected.tle": "64e25938eebacd381596d3a183b8dc5ec2c2d3f6ffb867f060ceb83805678746",
+        "experiments/swarm_nonadjacent_validation_v116/20260721/config.json": "df0a32d05a4c29ed0cc444d91faa7008275615043f4038bb41e878ce7a8e9dce"
+      },
+      "reference_point": {
+        "SP3": "CoM",
+        "TLE_derived": "no product-level CoM/APC bridge or offset specified",
+        "contribution": "UNKNOWN"
+      },
+      "physical_cause": "UNKNOWN"
+    }
+  },
+  "new_scientific_propagations": 0
+}

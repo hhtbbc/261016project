@@ -1,0 +1,38 @@
+{
+  "source_sha256": {
+    "experiments/swarm_maneuver_external_evidence_v119/admission.json": "7c6beb235297ccf174be211d887167cbd85f883059ca821fe243caf8af434c11",
+    "experiments/swarm_maneuver_external_evidence_v119/initial_state_admission.json": "b4e376a1bdf829c0de0574096d47557d970e8294768c810178ccc3326c69455b"
+  },
+  "inherited": {
+    "AUXAORBMAN_0732": "NOT_LISTED_IN_CHECKED_BRANCHES",
+    "Maneuver_Id_2": "UNKNOWN",
+    "official_event_id": "UNKNOWN",
+    "official_execution_times": "UNKNOWN",
+    "actual_force": "UNKNOWN",
+    "delta_v": "UNKNOWN",
+    "fields": {
+      "official_event": "UNKNOWN",
+      "calibrated_force": "UNKNOWN",
+      "force_frame": "UNKNOWN",
+      "attitude_transform": "CONFLICTING_DIRECTIONS",
+      "maneuver_mass_uncertainty": "PARTIAL",
+      "qualified_pre_state": "BLOCKED",
+      "uncertainty": "UNKNOWN"
+    },
+    "reconstruction": "BLOCKED",
+    "propagation_runs": 0,
+    "B4": "BLOCKED_59_OF_360",
+    "formal_forecast": "PAUSED_PENDING_EXTERNAL_EVIDENCE",
+    "contact_sent": false,
+    "inheritance_SHA256": {
+      "telemetry_alignment.json": "dc5386d8af7aa31d8af822228e925f1f7bca57bac87fa28460162579239c69b5",
+      "com_kin_comparison.json": "e0ca6eef92a593a06496506ed9042d1d1085f9c0f5cbb00414d2a5dfd94638bb",
+      "orbit_reference_lineage.csv": "0d1f4dc500cc23feef79c64d987b87e7bd2e18457cf512552f0639c954d5b566",
+      "reconstruction_readiness.json": "94c7eae454cd1b7829f2cdb668c82c50bf9894829445237083b0ef9a2b3d1fbb"
+    }
+  },
+  "eligible_pre_event": 0,
+  "eligible_post_event": 0,
+  "FAST": "BLOCKED_FRAME_REFERENCE_POINT / BLOCKED_HIGH_QUALITY_INITIAL_STATE",
+  "new_external_evidence": false
+}
